@@ -49,6 +49,10 @@ etiqueta: fecha
 - adoracion-hoo -> caida-simon : jurisdicción
 - adoracion-hoo -> alquimista-brueghel : el oro ofrecido, el oro buscado
 - adoracion-hoo -> belline : el mago oriental
+- prestidigitador -> juglar : plaza cercada
+- houdin -> caida-simon : levitación
+- eusapia -> holmes
+- pocion -> holmes
 
 ## mago
 
@@ -84,7 +88,7 @@ En esta versión, el mago mira fuera de la mesa de 4 patas, aunque se eleva más
 
 Nicolas Conver, Le Bateleur, 1760. 
 
-Carta utilizada como juego. En esta bajara se comenzó a incluir el nombre de los "triunfos". Si bien el origen era italiano, el tarot de Marsella fue el más conocido fuera de ese país. La baraja fue sinónimo de tarot mucho tiempo, y cualquier mención a las características de esta baraja así, es herencia de la tradición ocultista francesa, que le dio el salto del juego a lo místico (Decker, 36-37)
+Carta utilizada como juego. En esta baraja se comenzó a incluir el nombre de los "triunfos". Si bien el origen era italiano, el tarot de Marsella fue el más conocido fuera de ese país. La baraja fue sinónimo de tarot mucho tiempo, y cualquier mención a las características de esta baraja así, es herencia de la tradición ocultista francesa, que le dio el salto del juego a lo místico (Decker, 36-37)
 
 La carta aparece con tres patas, con otra variedad de objetos sobre la mesa que el de Raider Waite. El sombrero se comienza a asemejar a la lemniscata
 
@@ -152,7 +156,9 @@ Herón de Alejandría fue un proto científico griego del siglo primero, interes
 
 ![eusapia aplicando espiritismo con científicos](./imagenes/eusapia.png)
 
-Enrico Morselli,  Psicologia e spiritismo: Impressioni e note critiche sui fenomeni medianici di Eusapia Paladino, 1908
+Enrico Morselli,  Psicologia e spiritismo: Impressioni e note critiche sui fenomeni medianici di Eusapia Paladino, 1908.
+
+Giovanni Damiani, espiritista, conoció a Eusapia Palladino en Nápoles, lo que le sirvió para llevar la historia de la médium a la revista *Human Nature* y poder reingresar el debate por el espiritualismo en la ciencia (Ceglia y Leporiere, p. 447)
 
 ## holmes
 
@@ -172,6 +178,8 @@ Holmes también es una mujer que no solo cometió fraude y fue castigada por ell
 
 Evelyn De Morgan, La poción de amor (The Love Potion), 1903
 
+Durante la ilustración, la alquimia fue separada de su aspecto esotérico y reemplazado por la química (Gannon, p. 57). A finales del siglo XIX, era habitual la producción de imágenes de hechiceras. Las mujeres aquí representadas eran leídas como brujas, cuyo potencial como independencia material e intelectual era capaz de amenazar al poder de los hombres (Gannon, 59.). En esta pintura, y al contrario de los otros alquimistas de esta serie, la creadora es autónoma, no ocupando ni un lugar secundario en la imagen ni estando al servicio de otro tutor. Erudita, posee grandes obras de la ciencia alquímica en su librero. Esto es producto también de una época donde mujeres salieron a la disputa de los espacios masculinos, siendo De Morgan partícipe de movimientos sufragistas (Gannon, p. 73).
+
 ## caida-simon
 
 ![Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus](./buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg)
@@ -184,11 +192,15 @@ Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1
 
 Pieter Brueghel el Joven (atribuido), El alquimista, según el dibujo de Pieter Bruegel el Viejo (1558).
 
+Imagen hecha inicialmente como grabado, cuyo colorido es atribuido al hijo. El alquimista está descentrado de la imagen, vestido de negro guiando por medio de la interpretación de textos, mientras alrededor sus asistentes intervienen y combinan materiales para lograr el objetivo que les hará millonarios. Una escena desenfrenada, donde una mujer ocupa el centro de la escena, padeciendo la quiebra producto de los experimentos del alquimista (Gannon, p. 67). A Brueghel se le ha atribuido erróneamente un componente místico y hermético en su pintura, pero nuevas lecturas han llevado a comprender que el pintor producía cuadros como comedia, para poder ser vendidos en los mercados de Amberes, y que fueran contemplados y apreciados por personas sin erudición (Gibson, p. 7).
+
 ## alquimista-teniers
 
 ![David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/](./buscador-magos/magos-img/28-mago-barroco-el-alquimista-david-teniers.jpg)
 
-David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/
+David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. 
+
+Al contrario del alquimista que se ve en Brueghel, el personaje acá se ve templado. Si bien son materiales similares que tiene a disposición, y está también en un lugar parecido a un laboratorio, el ambiente lúgubre habla de cautela y cuidado. La mirada nos lleva primero al sabio y viejo como figura protagónica, que al mismo tiempo, y con aspecto casi melancólico, lee, mezcla y guía, construyendo una versión del alquimista/transmutador/mago que conecta conocimiento, lo practica y lo enseña.
 
 ## houdin
 
@@ -200,15 +212,15 @@ Suspension aerienne du fils de Robert Houdin. Illustration for L'Illustration, J
 
 ![Juan Downey Juan Downey in his studio on East 20th Street. (Courtesy Bermudez) https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/](./imagenes/juandowney.jpg)
 
-Juan Downey Juan Downey in his studio on East 20th Street. (Courtesy Bermudez) https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/
+Bermudez, Juan Downey in his studio on East 20th Street.
 
 ## juglar
 
 ![Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307](./imagenes/varo.png)
 
-Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307
+Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. 
 
-Varo, en una carta parafraseada por la curadora Cara Manes (MoMA, 2019), describía a las figuras de la capa gris como una masa indiferenciada de seres no iluminados que esperan que el mago les transfiera la iluminación para "despertar" (en la línea de Gurdjieff y Ouspensky). El mago hace malabares con esferas de luz, no con los aros de circo tirados al pie del carro; su rostro está pintado sobre nácar incrustado, para Varo signo de iluminación. De cerca, cada figura de la multitud tiene rasgos propios. https://www.moma.org/magazine/articles/27
+El mago de Remedios Varo aparece realizando juegos de manos y manipulando pequeños orbes luminosos, sobre un estrado con ruedas donde traslada también sus objetos. Aparece también un muro que cerca la plaza del resto del territorio. Aparece también un animal acompañando. La masa de espectadores está indiferenciada, homogeneizada, atenta a la provocación de la iluminación. Varo sigue el misticismo de Georgii Giurdzhiev, quien sugería que las personas vivían dormidas hasta que eran despertadas por medio de la iluminación (Barbiero, 2023). El mago, sus materiales y el asombro que provoca produce una especie de hipnosis inversa, según la cual la masa uniforme es sacada del letargo.
 
 ## melissa
 
@@ -218,11 +230,7 @@ Dosso Dossi, Melissa (o Circe), ca. 1518–1531. Óleo sobre lienzo, Galleria Bo
 
 Una mujer sentada dentro de un círculo inscrito con signos, una antorcha en la mano y una tablilla a sus pies. Alrededor, un perro, una armadura vacía en el suelo y pequeñas figuras humanas atrapadas en los árboles. Es la misma escena del mago: alguien frente a sus materiales, en el borde entre lo que se ve y lo que se conjura. Lo que cambia es el nombre.
 
-Durante siglos el cuadro se catalogó como Circe, la hechicera que convierte a los hombres en animales. Hoy se lee como Melissa, la maga buena del *Orlando furioso* de Ariosto, que deshace los encantamientos de Alcina y devuelve a los caballeros su forma humana. Mismo cuadro, dos títulos, y cada título trae su propio juicio moral: con el mismo gesto, ella transforma o restituye, castiga o salva. La imagen no cambia; cambia el marco que decide si lo que vemos es virtud o amenaza.
-
-Bajo mi lectura, la pregunta es a quién sirve la maga. En el poema, Melissa guía a Bradamante en la cueva de Merlín y le revela la descendencia de la casa de Este, la misma familia que encargaba los cuadros a Dosso en Ferrara. Su virtud, entonces, coincide con la obediencia: es buena porque su poder trabaja para el linaje del mecenas. Circe, en cambio, usa su saber para sí misma, y por eso es castigada en el relato. Si la mujer, como escribe Ferreira da Silva, solo existe como "la que debe ser protegida o la causa de algún tipo de castigo", Melissa abre una fisura: no es protegida ni castigada, es ella la que protege. Pero esa fisura solo se tolera mientras su magia esté al servicio de otros.
-
-Hay también algo que se cruza con mi hipótesis: los hombres encantados están convertidos en árboles. Si en la carta del mago lo posible está rodeado por la flora, aquí la flora es un encierro, y la magia virtuosa no abre lo posible sino que lo devuelve a su forma conocida: los árboles vuelven a ser caballeros.
+Durante un tiempo el cuadro se catalogó como Circe, la hechicera que convierte a los hombres en animales, mostrando su aspecto virtual. Desde 1900 se lee como Melissa, la maga buena del *Orlando furioso* de Ariosto, que deshace los encantamientos de Alcina liberando a los caballeros de su padecimiento (Scanu). Según la lectura, tanto Circe como Melissa son transmutadoras, pero mientras la revisión actual la ve como una hechicera virtuosa servil al poder de su época, en el mito griego es una figura autónoma e independiente y que habita de manera no servil en la isla de Eea. Posterior a su encuentro con Odiseo, quien logró resistir su encantamiento gracias a la ayuda de los dioses, éste es entendido como un igual a ella y lo deja ir, y ella se mantiene en la isla sin ver disminuido su poder (Yarnall, p. 52). Pero Yarnall, además, propone una tercera alternativa, y que correspondería a Alcina, personaje que actúa de manera siniestra y su aparente bondad en el rostro es solo una máscara (p. 118). La imagen aquí opera como relación para intereses específicos.
 
 ## adoracion-hoo
 
@@ -240,4 +248,4 @@ El oro también cambia de sentido. En el alquimista de Brueghel, buscarlo arruin
 
 Cuatro siglos después, el *Mage* de Belline recupera lo que esta miniatura borró: un sabio barbado, con túnica y tocado a la egipcia, que ya no se arrodilla ante nadie y le habla directamente a quien consulta. El ocultismo francés devuelve al mago su Oriente inventado, y con él su autoridad propia.
 
-<!-- posiciones: {"mago":[725,-596],"bagatto":[-559,-365],"le-bateleur":[-42,-257],"bateleur":[-119,100],"belline":[414,157],"wirth":[406,-218],"faraday":[777,-232],"prestidigitador":[-567,-1157],"pepito":[1355,-1146],"charlatan":[-151,-1006],"heron":[-1126,80],"eusapia":[862,183],"holmes":[1373,-1481],"pocion":[577,-918],"caida-simon":[-746,-1555],"alquimista-brueghel":[-612,-694],"alquimista-teniers":[-263,-691],"houdin":[197,-484],"downey":[1319,-278],"juglar":[985,-976],"melissa":[-881,-151],"adoracion-hoo":[-1050,-950]} -->
+<!-- posiciones: {"mago":[725,-596],"bagatto":[-615,-515],"le-bateleur":[-141,70],"bateleur":[-195,-201],"belline":[414,157],"wirth":[406,-218],"faraday":[253,-83],"prestidigitador":[-567,-1157],"pepito":[1355,-1146],"charlatan":[-151,-1006],"heron":[-209,299],"eusapia":[862,183],"holmes":[1373,-1481],"pocion":[535,-550],"caida-simon":[-746,-1555],"alquimista-brueghel":[-472,-866],"alquimista-teniers":[-260,-572],"houdin":[197,-484],"downey":[1319,-278],"juglar":[985,-976],"melissa":[-552,-172],"adoracion-hoo":[-1072,-503]} -->

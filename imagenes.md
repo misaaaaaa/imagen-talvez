@@ -62,7 +62,7 @@ fecha: 1910
 
 ![pepito paga doble](./imagenes/pepito.jpg)
 
-*s-xxi* *s-xx* *charlatan* *mesa* *cosas* *vicioso* *manos* *circulo*
+*s-xxi* *s-xx* *charlatan* *mesa* *cosas* *vicioso* *manos* *circulo* *pared* *mercado*
 
 fecha: ca. 2000
 
@@ -70,7 +70,7 @@ fecha: ca. 2000
 
 ![Hieronymus Bosch (El Bosco) o seguidor, El prestidigitador (L'Escamoteur / The Conjurer), ca. 1496–1502. Óleo sobre tabla, Musée municipal de Saint-Germain-en-Laye, Francia. Obra emblemática del Renacimiento flamenco que retrata el ilusionismo profano y callejero: un prestidigitador realiza el truco de manos con cubiletes y bolitas ante la muchedumbre asombrada, mientras un cómplice aprovecha la distracción del público para sustraer la bolsa de monedas a un espectador embelesado. https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_(follower)_-_The_Conjurer_(Mus%C3%A9e_Saint-Germain-en-Laye).jpg](./buscador-magos/magos-img/03-mago-renacimiento-el-prestidigitador-bosch.jpg)
 
-*s-xvi* *charlatan* *mesa* *vicioso* *manos* *2plano* *animal* *transgresor* *biblia* *asombro* *mercado*
+*s-xvi* *charlatan* *mesa* *vicioso* *manos* *2plano* *animal* *transgresor* *biblia* *asombro* *mercado* *pared*
 
 fecha: ca. 1496–1502
 
@@ -102,7 +102,7 @@ fecha: ca. 1496–1502
 
 ![Dosso Dossi (Giovanni di Niccolò de Lutero), Melissa (o Circe), ca. 1518–1531. Óleo sobre lienzo (176 × 174 cm), Galleria Borghese, Roma (Inv. 217). Pintura cumbre del Renacimiento ferrarense inspirada en el Orlando Furioso de Ludovico Ariosto: representa a la maga benevolente Melissa sentada dentro de un círculo mágico de protección decorado con símbolos astrológicos y cabalísticos. Con una antorcha encendida en la mano y una tablilla de conjuros a sus pies, disuelve los encantamientos de la hechicera Alcina para restituir a los caballeros petrificados o convertidos en árboles a su forma humana original. https://collezionegalleriaborghese.it/opere/melissa](./buscador-magos/magos-img/12-mago-renacimiento-maga-melissa-dosso-dossi.jpg)
 
-*s-xvi* *hechicera* *mujer* *manos* *circulo* *libro* *animal* *ciencia*
+*s-xvi* *hechicera* *mujer* *manos* *circulo* *libro* *animal* *ciencia* *fauna*
 
 fecha: 1518
 
@@ -148,7 +148,7 @@ fecha: 1760
 
 ![Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus](./buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg)
 
-*s-xv* *transgresor* *sobrenatural* *2plano* *mito* *charlatan* *biblia*
+*s-xv* *transgresor* *sobrenatural* *2plano* *mito* *charlatan* *biblia* *pared*
 
 fecha: 1461
 
@@ -162,7 +162,7 @@ fecha: 1461
 
 ![David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/](./buscador-magos/magos-img/28-mago-barroco-el-alquimista-david-teniers.jpg)
 
-*s-xvii* *mesa* *cosas* *ciencia* *libro* *alquimia* *pocima*
+*s-xvii* *mesa* *cosas* *ciencia* *libro* *alquimia* *pocima* *educacion*
 
 fecha: 1650
 
@@ -280,7 +280,7 @@ fecha: ca. 1980
 
 *s-xix* *ciencia* *libro* *manos* *educacion* *asombro*
 
-fecha: S. I
+fecha: 1867
 
 ## filosofia-oculta
 
@@ -302,7 +302,7 @@ fecha: S. I
 
 ![Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307](./imagenes/varo.png)
 
-*s-xx* *espectaculo* *sobrenatural* *asombro* *educacion* *manos* *ciencia*
+*s-xx* *espectaculo* *sobrenatural* *asombro* *educacion* *manos* *ciencia* *pared* *cosas* *animal*
 
 fecha: 1956
 
@@ -364,7 +364,7 @@ fecha: S. XX-XXI
 
 ![elizabeth holmes posando con una cápsula de sangre](./imagenes/holmes.jpg)
 
-*mujer* *cosas* *charlatan* *mercado* *libro* 
+*mujer* *cosas* *charlatan* *mercado* *libro* *ciencia* *manos* 
 
 fecha: 2014
 
@@ -372,7 +372,7 @@ fecha: 2014
 
 ![eusapia aplicando espiritismo con científicos](./imagenes/eusapia.png)
 
-*mujer* *mesa* *asombro* *ciencia*
+*mujer* *mesa* *asombro* *ciencia* *charlatan* *sobrenatural* *ocultismo* *manos* *cosas*
 
 fecha: 1908
 

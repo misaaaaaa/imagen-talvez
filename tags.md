@@ -47,3 +47,4 @@ Vocabulario de tags de imagenes.md. editor.html lo lee para mostrar los disponib
 - vicioso
 - animal
 - mercado
+- pared
