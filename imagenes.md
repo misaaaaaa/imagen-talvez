@@ -70,7 +70,7 @@ fecha: ca. 2000
 
 ![Hieronymus Bosch (El Bosco) o seguidor, El prestidigitador (L'Escamoteur / The Conjurer), ca. 1496–1502. Óleo sobre tabla, Musée municipal de Saint-Germain-en-Laye, Francia. Obra emblemática del Renacimiento flamenco que retrata el ilusionismo profano y callejero: un prestidigitador realiza el truco de manos con cubiletes y bolitas ante la muchedumbre asombrada, mientras un cómplice aprovecha la distracción del público para sustraer la bolsa de monedas a un espectador embelesado. https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_(follower)_-_The_Conjurer_(Mus%C3%A9e_Saint-Germain-en-Laye).jpg](./buscador-magos/magos-img/03-mago-renacimiento-el-prestidigitador-bosch.jpg)
 
-*s-xvi* *charlatan* *mesa* *vicioso* *manos* *2plano*
+*s-xvi* *charlatan* *mesa* *vicioso* *manos* *2plano* *animal* *transgresor* *biblia* *asombro* *mercado*
 
 fecha: ca. 1496–1502
 
@@ -102,7 +102,9 @@ fecha: ca. 1496–1502
 
 ![Dosso Dossi (Giovanni di Niccolò de Lutero), Melissa (o Circe), ca. 1518–1531. Óleo sobre lienzo (176 × 174 cm), Galleria Borghese, Roma (Inv. 217). Pintura cumbre del Renacimiento ferrarense inspirada en el Orlando Furioso de Ludovico Ariosto: representa a la maga benevolente Melissa sentada dentro de un círculo mágico de protección decorado con símbolos astrológicos y cabalísticos. Con una antorcha encendida en la mano y una tablilla de conjuros a sus pies, disuelve los encantamientos de la hechicera Alcina para restituir a los caballeros petrificados o convertidos en árboles a su forma humana original. https://collezionegalleriaborghese.it/opere/melissa](./buscador-magos/magos-img/12-mago-renacimiento-maga-melissa-dosso-dossi.jpg)
 
-*s-xvi* *hechicera* *mujer* *manos* *circulo* *libro*
+*s-xvi* *hechicera* *mujer* *manos* *circulo* *libro* *animal* *ciencia*
+
+fecha: 1518
 
 ## stregozzo
 
@@ -146,7 +148,9 @@ fecha: 1760
 
 ![Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus](./buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg)
 
-*s-xv* *transgresor* *sobrenatural* *2plano*
+*s-xv* *transgresor* *sobrenatural* *2plano* *mito* *charlatan* *biblia*
+
+fecha: 1461
 
 ## brujas
 
@@ -158,7 +162,9 @@ fecha: 1760
 
 ![David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/](./buscador-magos/magos-img/28-mago-barroco-el-alquimista-david-teniers.jpg)
 
-*s-xvii* *mesa* *cosas* *ciencia* *libro*
+*s-xvii* *mesa* *cosas* *ciencia* *libro* *alquimia* *pocima*
+
+fecha: 1650
 
 ## familia-astrologo
 
@@ -170,7 +176,7 @@ fecha: 1760
 
 ![Pietro Longhi, El charlatán (Il Ciarlatano), 1757. Óleo sobre lienzo (62 × 50 cm), Ca' Rezzonico, Museo del Settecento Veneziano, Venecia. Documento pictórico del siglo XVIII veneciano que muestra la figura popular del embaucador y mago de plaza pública: subido a un estrado con máscara y capa, realiza pases de manos y ofrece remedios prodigiosos ante caballeros y damas con la tradicional _bauta_ veneciana. https://carezzonico.visitmuve.it/](./buscador-magos/magos-img/31-mago-ilustracion-el-charlatan-pietro-longhi.jpg)
 
-*s-xviii* *espectaculo* *manos* *charlatan* *2plano* *asombro*
+*s-xviii* *espectaculo* *manos* *charlatan* *2plano* *asombro* *animal* *mercado*
 
 fecha: 1757
 
@@ -210,7 +216,9 @@ fecha: 1757
 
 ![Evelyn De Morgan, La poción de amor (The Love Potion), 1903. Óleo sobre lienzo (104,1 × 52,1 cm), The De Morgan Centre / Wightwick Manor (National Trust), Reino Unido. Pintura simbolista victoriana que muestra a una hechicera y sabia con túnica dorada mezclando un filtro amoroso en un matraz de vidrio, rodeada de libros de invocación y un gato negro familiar a sus pies, mientras a través de la ventana se divisan caballeros que acuden al castillo. https://www.demorgan.org.uk/collection/the-love-potion/](./buscador-magos/magos-img/44-mago-prerrafaelismo-pocion-amor-de-morgan.jpg)
 
-*s-xx* *hechicera* *manos* *cosas* *pocima*
+*s-xx* *hechicera* *manos* *cosas* *pocima* *animal* *mujer* *ocultismo* *alquimia* *ciencia* *libro*
+
+fecha: 1903
 
 ## aparicion
 
@@ -258,6 +266,8 @@ fecha: 1757
 
 *s-xx* *cosas* *arte* *manos* *hacker*
 
+fecha: ca. 1980
+
 ## gottfrid
 
 ![Gottfrid Svartholm, one of the co-founders of the pirate bay website, at his work station ](./imagenes/gottfrid.webp)
@@ -292,13 +302,37 @@ fecha: S. I
 
 ![Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307](./imagenes/varo.png)
 
-*s-xx* *espectaculo* *sobrenatural* *asombro*
+*s-xx* *espectaculo* *sobrenatural* *asombro* *educacion* *manos* *ciencia*
+
+fecha: 1956
+
+Notas. Varo, en una carta parafraseada por la curadora Cara Manes (MoMA, 2019), describía a las figuras de la capa gris como una masa indiferenciada de seres no iluminados que esperan que el mago les transfiera la iluminación para "despertar". La entrevista no da destinatario ni fecha de la carta; quizás esté en Remedios Varo, Cartas, sueños y otros textos (ed. Isabel Castells), sin confirmar. Según Manes, el cuadro sigue a Gurdjieff y Ouspensky: las personas nacen "dormidas" y viven como autómatas hipnotizados hasta despertar su conciencia. El mago no hace malabares con los aros de circo (tirados al pie del carro) sino con esferas de luz. Su rostro está pintado sobre una pieza de nácar de cinco lados incrustada; para Varo el nácar era signo de iluminación. De cerca, cada figura de la multitud tiene rasgos propios. Una lectura las ve como autorretratos cifrados en distintas etapas de iluminación: la mujer del carro tiene los ojos cerrados, aún dormida; el mago sería el autorretrato ideal, la artista ya despierta. Pintado en el exilio mexicano. https://www.moma.org/magazine/articles/27
+
+Daniel Barbiero (Arteidolia, 2023) lo vincula con el Bagatto o Bateleur del tarot y con la palabra bagatelle (cosas sin valor, trucos de manos); cita a Janet Kaplan, que lo relaciona con El prestidigitador de El Bosco. Lo compara con Roulotte (1956) y Carta de tarot (1957). https://www.arteidolia.com/remedios-varos-the-juggler-the-magician-by-daniel-barbiero/
+
+Bibliografía: Janet A. Kaplan, Remedios Varo: Unexpected Journeys (Abbeville, 2000). Ricki O'Rawe, "Ruedas metafísicas: 'Personality' and 'Essence' in Remedios Varo's Paintings", Hispanic Research Journal 15(5), 445–462. Remedios Varo, Cartas, sueños y otros textos (ed. Isabel Castells). Ronald Decker y Michael Dummett, A History of the Occult Tarot 1870–1970 (Duckworth, 2002).
 
 ## melancolia
 
 ![en la melancolía de cranach, se ve una mujer trabajando en una mesa. hay diversas variaciones de este cuadro con la misma mujer](./imagenes/cranach-melancolia.jpg)
 
 *s-xvi* *mesa* *manos*
+
+## melancolia-1528
+
+![Lucas Cranach el Viejo, Melancolía (Melencolia), 1528. Óleo sobre tabla. Una mujer de vestido anaranjado, sentada en el suelo, talla una vara con un cuchillo, absorta; a sus pies, un compás, un taladro y una esfera. Junto a la mesa con frutas y copas, tres niños desnudos juegan sobre un perro tendido. Arriba a la izquierda, entre nubes oscuras, pasa la cacería salvaje: brujas y figuras desnudas montadas en jabalíes, cabras y caballos, imagen de las visiones que el temperamento saturnino deja entrar.](./imagenes/cranach-melancolia-1528.jpg)
+
+*s-xvi* *mesa* *manos* *cosas* *mujer* *animal* *sobrenatural*
+
+fecha: 1528
+
+## melancolia-copenhague
+
+![Lucas Cranach el Viejo, Melancolía, 1532. Óleo sobre tabla, Statens Museum for Kunst, Copenhague. Versión apaisada: la mujer, ahora alada, sentada a la derecha, talla una vara con un cuchillo; frente a ella, cuatro niños juegan con una gran esfera y un aro, y dos perdices picotean el suelo. Un perro duerme sobre el muro, bajo la ventana que abre a un paisaje; arriba a la izquierda, la cacería salvaje cruza el cielo entre nubes.](./imagenes/cranach-melancolia-1532-copenhague.jpg)
+
+*s-xvi* *manos* *cosas* *mujer* *animal* *sobrenatural*
+
+fecha: 1532
 
 ## behistun
 
@@ -316,7 +350,7 @@ fecha: S. I
 
 ![ave que recolecta objetos azules](./imagenes/satin-bowerbird.jpg)
 
-*fauna* *asombro* *cosas*
+*fauna* *asombro* *cosas* *animal*
 
 fecha: S. XX-XXI
 
@@ -330,7 +364,9 @@ fecha: S. XX-XXI
 
 ![elizabeth holmes posando con una cápsula de sangre](./imagenes/holmes.jpg)
 
-*mujer* *cosas* *charlatan* 
+*mujer* *cosas* *charlatan* *mercado* *libro* 
+
+fecha: 2014
 
 ## eusapia
 
@@ -346,6 +382,8 @@ fecha: 1908
 
 *s-xix* *asombro* *educacion* *cosas*
 
+fecha: 1847
+
 ## magician-nextworldtarot
 
 ![carta del mago del "tarot del nuevo mundo", creado pensado en le presente y con los preceptos éticos de nuestra época. La imagen muestra a una mujer con Hiyab investigando de diversas fuentes a la vez, consumiendo pócimas como café, y mirando hacia el horizonte.](./imagenes/next-world-tarot.jpeg)
@@ -356,7 +394,7 @@ fecha: 1908
 
 ![The Magician card from a 15th-century tarot deck. Pierpont Morgan, Visconti Sforza](./imagenes/bagatto.jpg)
 
-*s-xvi* *charlatan* *tarot* *cosas* *mesa* *manos*
+*s-xvi* *charlatan* *tarot* *cosas* *mesa* *manos* *mercado*
 
 fecha: S. XVI
 
@@ -382,3 +420,12 @@ fecha: ca. 1863–1870
 *s-xix* *tarot* *ocultismo* *mesa* *cosas* *manos*
 
 fecha: 1889
+
+
+## alquimista-brueghel
+
+![Pieter Brueghel el Joven (atribuido), El alquimista, según el dibujo de Pieter Bruegel el Viejo (1558). Óleo sobre tabla. Escena flamenca y satírica sobre la ruina que trae la búsqueda del oro: el alquimista, con la ropa hecha jirones, alimenta el fuego del horno rodeado de alambiques, crisoles y fuelles, mientras su mujer sacude un monedero vacío y los niños buscan comida en una alacena vacía. A la derecha, un erudito señala un libro abierto que sostiene la empresa; en la hoja clavada en la pared se lee "Al ghemist", juego de palabras con "todo perdido" en flamenco. Al fondo, por la ventana, la familia es conducida al hospicio.](./imagenes/alquimista-brueghel.jpg)
+
+*s-xvi* *alquimia* *vicioso* *cosas* *manos* *libro* *mesa* *2plano* *mercado*
+
+fecha: 1558

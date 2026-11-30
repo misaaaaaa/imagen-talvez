@@ -141,6 +141,7 @@
     .nodo.cuadro img { display: block; pointer-events: none; }
     #editor.original .catalogo li img { border-radius: 2px; object-fit: contain; background: transparent; }
     .nodo.sel { outline: 3px solid #f6c445; outline-offset: 4px; }
+    .react-flow__node.tenue { opacity: 0.2; }
 
     .nodo-titulo {
       position: absolute;
@@ -537,7 +538,8 @@
       const path = "M" + p1.x + "," + p1.y + " Q" + c.x + "," + c.y + " " + p2.x + "," + p2.y;
       const lx = 0.25 * p1.x + 0.5 * c.x + 0.25 * p2.x;
       const ly = 0.25 * p1.y + 0.5 * c.y + 0.25 * p2.y;
-      const color = selected ? "#f6c445" : "#bbb";
+      const fuerte = selected || data?.destacada;
+      const color = fuerte ? "#f6c445" : "#bbb";
       return html`
         <${BaseEdge}
           id=${id}
@@ -545,9 +547,9 @@
           markerStart=${markerStart}
           markerEnd=${markerEnd}
           interactionWidth=${24}
-          style=${{ stroke: color, strokeWidth: selected ? 2.5 : 1.5 }}
+          style=${{ stroke: color, strokeWidth: fuerte ? 2.5 : 1.5, opacity: data?.tenue ? 0.08 : 1 }}
         />
-        ${label && html`
+        ${label && !data?.tenue && html`
           <${EdgeLabelRenderer}>
             <div
               className=${"arista-texto nodrag nopan" + (selected ? " sel" : "")}
@@ -839,6 +841,8 @@
       };
 
       // Aristas para dibujar: marcadores según la flecha y desvío para las paralelas.
+      // Con una imagen elegida, sus aristas se destacan y las demás se apagan.
+      const nodoElegido = sel?.tipo === "nodo" ? sel.id : null;
       const visibles = useMemo(() => {
         const pares = {};
         for (const e of edges) (pares[[e.source, e.target].sort().join("|")] ??= []).push(e.id);
@@ -846,27 +850,33 @@
           const lista = pares[[e.source, e.target].sort().join("|")];
           const i = lista.indexOf(e.id);
           const signo = e.source < e.target ? 1 : -1;
-          const color = e.selected ? "#f6c445" : "#bbb";
+          const toca = !nodoElegido || e.source === nodoElegido || e.target === nodoElegido;
+          const color = e.selected || (nodoElegido && toca) ? "#f6c445" : "#bbb";
           const marca = { type: MarkerType.ArrowClosed, color, width: 18, height: 18 };
           return {
             ...e,
             label: e.data.texto,
             markerStart: e.data.flecha.startsWith("<") ? marca : undefined,
             markerEnd: e.data.flecha.endsWith(">") ? marca : undefined,
-            data: { ...e.data, desvio: (i - (lista.length - 1) / 2) * 70 * signo, elegir: elegirArista, forma: meta.forma },
+            data: { ...e.data, desvio: (i - (lista.length - 1) / 2) * 70 * signo, elegir: elegirArista, forma: meta.forma, destacada: nodoElegido && toca, tenue: !toca },
+            zIndex: nodoElegido && toca ? 2 : 0,
           };
         });
-      }, [edges, meta.forma]);
+      }, [edges, meta.forma, nodoElegido]);
 
       // Los nodos se dibujan con la forma de toda la constelación.
       const nodosVista = useMemo(() => {
         const fechas = new Map(catalogo.map((c) => [c.slug, c.fecha]));
+        const vecinas = new Set(nodoElegido ? [nodoElegido] : []);
+        for (const e of edges) if (e.source === nodoElegido || e.target === nodoElegido) vecinas.add(e.source).add(e.target);
         return nodes.map((n) => {
           const extra = { forma: meta.forma, etiqueta: meta.etiqueta, fecha: fechas.get(n.id) ?? "" };
           const igual = Object.entries(extra).every(([k, v]) => n.data[k] === v);
-          return igual ? n : { ...n, data: { ...n.data, ...extra } };
+          const m = igual ? n : { ...n, data: { ...n.data, ...extra } };
+          const className = nodoElegido && !vecinas.has(n.id) ? "tenue" : "";
+          return (n.className ?? "") === className ? m : { ...m, className };
         });
-      }, [nodes, meta.forma, meta.etiqueta, catalogo]);
+      }, [nodes, edges, meta.forma, meta.etiqueta, catalogo, nodoElegido]);
 
       const alCambiarNodos = (cambios) => {
         onNodesChange(cambios);

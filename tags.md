@@ -45,3 +45,5 @@ Vocabulario de tags de imagenes.md. editor.html lo lee para mostrar los disponib
 - tarot
 - transgresor
 - vicioso
+- animal
+- mercado

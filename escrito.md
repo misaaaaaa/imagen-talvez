@@ -8,9 +8,9 @@
 
 ## 1. introducción
 
-la búsqueda de otro concepto de naturaleza (barad), la figura del mago en el tarot raider waite, por qué genealogía (soto calderón), por qué enredar esta historia (ferrereira da silva)
+la búsqueda de otro concepto de naturaleza (barad), la figura del mago en el tarot raider waite, por qué genealogía (soto calderón), por qué enredar esta historia (ferrereira da silva). cómo aparecen los sedimentos de la historia en cada imagen (steyerl/leibniz)
 
-hipótesis: si mi investigación tiene que ver con proponer un nuevo concepto inmanente de Naturaleza (sin nada trascendente o fuera a ella), la figura del mago nos invita a considerar como lo oculto, la imaginación y las apariencias tienen cabida dentro de este marco
+hipótesis: si mi investigación tiene que ver con proponer una aproximación inmanente al concepto de Naturaleza (sin nada trascendente o fuera a ella), la figura del mago nos invita a considerar como lo oculto, la imaginación y las apariencias tienen cabida dentro de este marco
 
 ## 2. matices
 

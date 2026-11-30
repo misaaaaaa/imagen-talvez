@@ -6,7 +6,6 @@ etiqueta: fecha
 
 ## Conexiones
 
-- le-bateleur -> mago
 - mago <-> faraday : actitud
 - bateleur -> le-bateleur : reinterpretación ocultista
 - bagatto -> bateleur : de italia a francia
@@ -16,9 +15,37 @@ etiqueta: fecha
 - charlatan -> bateleur
 - prestidigitador -- charlatan
 - heron -> faraday : ciencia y asombro
-- mago -> satin-bowerbird
 - eusapia -> faraday : comunidad científica
 - pepito -> bateleur : prestidigitador
+- bateleur -> wirth
+- belline -> wirth
+- wirth -> mago
+- bateleur -> belline
+- charlatan -> holmes : salud
+- holmes -> pepito
+- prestidigitador -> alquimista-brueghel
+- alquimista-brueghel -> wirth
+- alquimista-brueghel -> holmes
+- charlatan -> faraday
+- alquimista-brueghel -> alquimista-teniers
+- alquimista-teniers -> pocion
+- alquimista-brueghel -> charlatan
+- alquimista-brueghel -> bagatto
+- charlatan -> pepito
+- houdin -> faraday
+- caida-simon -> holmes : castigo
+- caida-simon -> prestidigitador
+- downey -> faraday
+- mago -> juglar
+- mago -> prestidigitador
+- heron -> melissa
+- melissa -> alquimista-teniers
+- melissa -> pocion
+- juglar -> charlatan
+- juglar -> faraday
+- juglar -> eusapia
+- juglar -> pepito : plaza pública
+- caida-simon -> mago
 
 ## mago
 
@@ -62,11 +89,11 @@ La carta aparece con tres patas, con otra variedad de objetos sobre la mesa que 
 
 ![Edmond (Edmond Billaudot), Le Mage (Arcano I), ca. 1863–1870. Grand Tarot Belline](./imagenes/belline.png)
 
-Edmond, Le Mage, ca. 1863–1870. Publicado por Grimaud como Grand Tarot Belline.
+Edmond, Le Mage, ca. 1863–1870. Grand Tarot Belline.
 
-Mazo dibujado a mano, en tinta, por el cartomante parisino Edmond Billaudot para su propio uso. Lo encontró Marcel Belline, otro cartomante que trabajaba en la misma calle donde había vivido Edmond, y se lo pasó a Grimaud para que lo comercializara. Belline donó los originales al Musée des Arts et Traditions populaires (Decker, 162). Una carta extra afirma que Napoleón III mandó llamar a Edmond a las Tullerías para conocer su futuro, y que Edmond le leyó las cartas con este mazo. Los nombres y la numeración siguen a Paul Christian, así que el mazo es posterior a 1863 y, si la historia de Napoleón es cierta, anterior a 1870 (Decker, 202-203). Aquí el bateleur ya no es un timador de plaza: es "le Mage", y la carta se titula "la volonté".
+Mazo dibujado a mano, en tinta, por el cartomante parisino Edmond Billaudot para su propio uso. Lo encontró Marcel Belline, otro cartomante que trabajaba en la misma calle donde había vivido Edmond, y se lo pasó a Grimaud para que lo comercializara. Belline donó los originales al Musée des Arts et Traditions populaires (Decker, 162). Una carta extra afirma que Napoleón III mandó llamar a Edmond a las Tullerías para conocer su futuro, y que Edmond le leyó las cartas con este mazo. El mazo es posterior a 1863 y, si la historia de Napoleón es cierta, anterior a 1870 (Decker, 202-203). El bateleur es reemplazado por "le Mage", y la carta se titula "la volonté".
 
-El mago es una figura imponente, barbada y con túnica, con un tocado a la egipcia. Sostiene un bastón y apunta hacia abajo con la otra mano. La mesa se transformó en una piedra cúbica, y sobre ella hay una espada, una moneda y una copa (Decker, 203). La carta además le habla a quien consulta: "une ferme volonté et la foi en toi-même… te conduiront au but que tu veux atteindre". El mago ya no engaña a la masa, sino que aconseja.
+El mago es una figura barbada y con túnica, con un tocado similar a lo egipcio. Sostiene un bastón y apunta hacia abajo con la otra mano. La mesa ed una piedra cúbica, y sobre ella hay una espada, una moneda y una copa (Decker, 203). La carta además le habla a quien consulta: "une ferme volonté et la foi en toi-même… te conduiront au but que tu veux atteindre" (Una voluntad firme y la fe en tí mismo… te conducirán a la meta que quieres alcanzar). Este mago tiene virtud de consejero y es asociado a la voluntad.
 
 ## wirth
 
@@ -76,7 +103,7 @@ Oswald Wirth, Le Bateleur, Les 22 Arcanes du Tarot Kabbalistique (1889).
 
 Wirth era un suizo que comenzó como sanador por hipnosis y era masón desde 1884. Stanislas de Guaita lo introdujo en el ocultismo y le encargó cumplir el proyecto que Eliphas Lévi había dejado pendiente: "restituir los veintidós Arcanos del Tarot a su pureza jeroglífica". Wirth no sabía nada de tarot y siguió las instrucciones de De Guaita. El mazo tenía solo los 22 arcanos mayores y se publicó en una edición de 350 ejemplares "para uso de los iniciados". Fue el primer tarot ocultista publicado que no derivaba de Etteilla (Decker, 238). Cada carta lleva su número, su nombre y una letra hebrea, según la atribución de Lévi. En su ensayo para Papus, Wirth sostiene que los arcanos mayores son "reproducciones desfiguradas de un modelo primitivo"; Decker ironiza que, a juzgar por la restitución de Wirth, la desfiguración fue sorprendentemente leve para tanto tiempo (Decker, 239).
 
-El dibujo sigue de cerca al de Marsella, pero con cambios para acomodar las ideas ocultistas: por primera vez aparecen sobre la mesa los cuatro palos (Decker, 239), copa, espada, monedas y la varita en la mano. La mesa vuelve a tener cuatro patas y aparece la letra alef. A sus pies crece una flor, quizás un anticipo del follaje que rodea al mago de Rider-Waite. La carta de Wirth es la que media entre Conver y Rider-Waite.
+El dibujo sigue de cerca al de Marsella, pero con cambios para acomodar las ideas ocultistas: por primera vez aparecen sobre la mesa los cuatro palos (Decker, 239), copa, espada, monedas y la varita en la mano. La mesa vuelve a tener tres patas y aparece la letra alef. A sus pies crece una flor, quizás un anticipo del follaje que rodea al mago de Rider-Waite. La carta de Wirth es la que media entre Conver y Rider-Waite.
 
 ## faraday
 
@@ -92,19 +119,23 @@ La actitud es similar a la del mago, en la postura, la mesa, los materiales, rod
 
 Hieronymus Bosch (El Bosco) o seguidor, El prestidigitador (L'Escamoteur / The Conjurer), ca. 1496–1502. Óleo sobre tabla, Musée municipal de Saint-Germain-en-Laye, Francia.
  
-En esta imagen aparece el ilusionismo profano y callejero, un prestidigitador realiza el truco de manos con cubiletes y bolitas ante la muchedumbre asombrada, mientras un cómplice aprovecha la distracción del público para sustraer la bolsa de monedas a un espectador embelesado. Se repite la mesa, los objetos, y la lógica de espectáculo
+En la época de realización de este cuadro, la idea de perspectiva y de horizonte lineal ya se encontraba presente (Steyerl, p. 19). El mago representado se encuentra en un lugar público, una plaza cercada por un muro, y hace brotar de la boca de una espectadora una rana. La situación es aprovechada por un sujeto para robarle la valija. El mago aquí presente, figura realizando rituales similares a la misa como la comunión a través de la hostia. Este personaje es analizado no solo como un ataque a los locos y tontos que caen en estas trampas, sino como un "hechizero cuyas performances parodian el rito central [o perspectiva única] de la iglesia católica" (Hamburger, p. 22). El mago es un ser profano, que al encontrar contacto con lo oculto de manera desautorizada corresponde a una figura negativa asociada a lo diabólico, cuyo único propósito puede ser el engaño y la manipulación del prójimo.
 
 ## pepito
 
 ![pepito paga doble](./imagenes/pepito.jpg)
 
-pepito paga doble
+Pepito paga doble
+
+https://www.biobiochile.cl/noticias/2011/06/01/bicrim-de-rancagua-detiene-a-banda-dedicada-a-practicar-juego-pepito-paga-doble.shtml
 
 ## charlatan
 
 ![Pietro Longhi, El charlatán (Il Ciarlatano), 1757. Óleo sobre lienzo (62 × 50 cm), Ca' Rezzonico, Museo del Settecento Veneziano, Venecia. Documento pictórico del siglo XVIII veneciano que muestra la figura popular del embaucador y mago de plaza pública: subido a un estrado con máscara y capa, realiza pases de manos y ofrece remedios prodigiosos ante caballeros y damas con la tradicional _bauta_ veneciana. https://carezzonico.visitmuve.it/](./buscador-magos/magos-img/31-mago-ilustracion-el-charlatan-pietro-longhi.jpg)
 
-Pietro Longhi, El charlatán (Il Ciarlatano), 1757. Óleo sobre lienzo (62 × 50 cm), Ca' Rezzonico, Museo del Settecento Veneziano, Venecia. Documento pictórico del siglo XVIII veneciano que muestra la figura popular del embaucador y mago de plaza pública: subido a un estrado con máscara y capa, realiza pases de manos y ofrece remedios prodigiosos ante caballeros y damas con la tradicional _bauta_ veneciana. https://carezzonico.visitmuve.it/
+Pietro Longhi, El charlatán (Il Ciarlatano), 1757. Óleo sobre lienzo (62 × 50 cm), 
+
+El charlatán se encuentra sobre una mesa: un saltimbanco, que salta sobre el mobiliario para transformarlo en escenario. Sostiene un frasquito, un pequeño elemento de medicina que ofrece al público presente, quizá prometiendo alguna clase de cura milagrosa a un malestar. La composición de la pintura es extraña, ya que traslada el punctum hacia las espectadoras. De éstas, un grupo vestida de color participa asombrada, el otro, de vestimenta aristocrática, no se deja atraer. La palabra viene del italiano, que alude tanto a un oficio de vendedor legalizado en Venecia, con la característica de ser una actividad eminentemente performática para mejorar la comercialización. (Gentilcore, p. 7)
 
 ## heron
 
@@ -112,13 +143,7 @@ Pietro Longhi, El charlatán (Il Ciarlatano), 1757. Óleo sobre lienzo (62 × 50
 
 Herón de Alejandría según Louis Figuier (1819–1894)
 
-Herón de Alejandría fue un proto científico griego del siglo primero, interesado en las propiedades del aire. Tenían un interés particular en los aspectos materiales de la investigación de las fuerzas de la Naturaleza, como de su utilidad y de su estética: "Pues, por la unión del aire, la tierra, el fuego y el agua, y por el concurso de tres o cuatro principios elementales, se producen diversas combinaciones, algunas de las cuales satisfacen las necesidades más apremiantes de la vida humana, mientras que otras provocan asombro y alarma." (Woodcroft, 1; traducción propia)
-
-## satin-bowerbird
-
-![ave que recolecta objetos azules](./imagenes/satin-bowerbird.jpg)
-
-ave que recolecta objetos azules
+Herón de Alejandría fue un proto científico griego del siglo primero, interesado en las propiedades del aire. Tenían un interés particular en los aspectos materiales de la investigación de las fuerzas de la Naturaleza, como de su utilidad y de su estética: "Pues, por la unión del aire, la tierra, el fuego y el agua, y por el concurso de tres o cuatro principios elementales, se producen diversas combinaciones, algunas de las cuales satisfacen las necesidades más apremiantes de la vida humana, mientras que otras provocan asombro y alarma." (Woodcroft, 1; traducción propia). En su labor así, vemos una intención pedagógica sobre lo posible en la naturaleza, con artefactos que invocan la sensación de asombro.
 
 ## eusapia
 
@@ -126,4 +151,74 @@ ave que recolecta objetos azules
 
 Enrico Morselli,  Psicologia e spiritismo: Impressioni e note critiche sui fenomeni medianici di Eusapia Paladino, 1908
 
-<!-- posiciones: {"mago":[375,-567],"bagatto":[-383,-451],"le-bateleur":[22,-340],"bateleur":[-33,-85],"belline":[141,-114],"wirth":[159,88],"faraday":[350,-294],"prestidigitador":[-344,-828],"pepito":[1009,-1004],"charlatan":[-108,-815],"heron":[-675,-105],"satin-bowerbird":[970,-563],"eusapia":[373,-7]} -->
+## holmes
+
+![elizabeth holmes posando con una cápsula de sangre](./imagenes/holmes.jpg)
+
+Elizabeth Holmes en portada de revista Forbes (Octubre, 2014)
+
+La imagen aparece en Forbes, revista norteamericana de negocios cuyo lema es "la herramienta del capitalista", hasta que abandonaron su lema en 2012 por "change the world" (McClellan, 2012). En 2023 (Matlins) publicó un pequeño brief donde se invitaba a crear campañas a agencias para invitar a los jóvenes a reconsiderar su percepción del capitalismo. La apariencia de la revista (en este caso la mesa) participa también de la performatividad de los relatos que quiere construir.
+
+En esta portada aparece Elizabeth Holmes sosteniendo una cápsula. Su proyecto de simplificar el proceso de toma de sangre y diagnóstico por medio de una máquina sencilla gracias a su empresa llegó a acumular una fortuna de USD $ 45000 millones.. En sus charlas, impostaba una voz más grave y se vestía de cuello de tortuga negro como Steve Jobs. A sus nuevos empleados, les regalaba una copia de "El alquimista" de Paulo Coelho (Dundes, p. 9). La máquina que construyó nunca funcionó realmente, y fue demandada y encarcelada en 2023 por fraude a inversionistas.
+
+Holmes también es una mujer que no solo cometió fraude y fue castigada por ello, sino que su figura parece "irrumpir y apropiarse del poder de los hombres", y su castigo la volvió blanco del schadenfreude, el acoso público y festivo de ver caer a alguien (Dundes, p. 12).
+
+## pocion
+
+![Evelyn De Morgan, La poción de amor (The Love Potion), 1903. Óleo sobre lienzo (104,1 × 52,1 cm), The De Morgan Centre / Wightwick Manor (National Trust), Reino Unido. Pintura simbolista victoriana que muestra a una hechicera y sabia con túnica dorada mezclando un filtro amoroso en un matraz de vidrio, rodeada de libros de invocación y un gato negro familiar a sus pies, mientras a través de la ventana se divisan caballeros que acuden al castillo. https://www.demorgan.org.uk/collection/the-love-potion/](./buscador-magos/magos-img/44-mago-prerrafaelismo-pocion-amor-de-morgan.jpg)
+
+Evelyn De Morgan, La poción de amor (The Love Potion), 1903
+
+## caida-simon
+
+![Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus](./buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg)
+
+Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus
+
+## alquimista-brueghel
+
+![Pieter Brueghel el Joven (atribuido), El alquimista, según el dibujo de Pieter Bruegel el Viejo (1558). Óleo sobre tabla. Escena flamenca y satírica sobre la ruina que trae la búsqueda del oro: el alquimista, con la ropa hecha jirones, alimenta el fuego del horno rodeado de alambiques, crisoles y fuelles, mientras su mujer sacude un monedero vacío y los niños buscan comida en una alacena vacía. A la derecha, un erudito señala un libro abierto que sostiene la empresa; en la hoja clavada en la pared se lee "Al ghemist", juego de palabras con "todo perdido" en flamenco. Al fondo, por la ventana, la familia es conducida al hospicio.](./imagenes/alquimista-brueghel.jpg)
+
+Pieter Brueghel el Joven (atribuido), El alquimista, según el dibujo de Pieter Bruegel el Viejo (1558).
+
+## alquimista-teniers
+
+![David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/](./buscador-magos/magos-img/28-mago-barroco-el-alquimista-david-teniers.jpg)
+
+David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/
+
+## houdin
+
+![Suspension aerienne du fils de Robert Houdin. Illustration for L'Illustration, Journal Universel, 16 October 1847.](./imagenes/houdin.jpeg)
+
+Suspension aerienne du fils de Robert Houdin. Illustration for L'Illustration, Journal Universel, 16 October 1847.
+
+## downey
+
+![Juan Downey Juan Downey in his studio on East 20th Street. (Courtesy Bermudez) https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/](./imagenes/juandowney.jpg)
+
+Juan Downey Juan Downey in his studio on East 20th Street. (Courtesy Bermudez) https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/
+
+## juglar
+
+![Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307](./imagenes/varo.png)
+
+Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307
+
+Varo, en una carta parafraseada por la curadora Cara Manes (MoMA, 2019), describía a las figuras de la capa gris como una masa indiferenciada de seres no iluminados que esperan que el mago les transfiera la iluminación para "despertar" (en la línea de Gurdjieff y Ouspensky). El mago hace malabares con esferas de luz, no con los aros de circo tirados al pie del carro; su rostro está pintado sobre nácar incrustado, para Varo signo de iluminación. De cerca, cada figura de la multitud tiene rasgos propios. https://www.moma.org/magazine/articles/27
+
+## melissa
+
+![Dosso Dossi (Giovanni di Niccolò de Lutero), Melissa (o Circe), ca. 1518–1531. Óleo sobre lienzo (176 × 174 cm), Galleria Borghese, Roma (Inv. 217). Pintura cumbre del Renacimiento ferrarense inspirada en el Orlando Furioso de Ludovico Ariosto: representa a la maga benevolente Melissa sentada dentro de un círculo mágico de protección decorado con símbolos astrológicos y cabalísticos. Con una antorcha encendida en la mano y una tablilla de conjuros a sus pies, disuelve los encantamientos de la hechicera Alcina para restituir a los caballeros petrificados o convertidos en árboles a su forma humana original. https://collezionegalleriaborghese.it/opere/melissa](./buscador-magos/magos-img/12-mago-renacimiento-maga-melissa-dosso-dossi.jpg)
+
+Dosso Dossi, Melissa (o Circe), ca. 1518–1531. Óleo sobre lienzo, Galleria Borghese, Roma. https://collezionegalleriaborghese.it/opere/melissa
+
+Una mujer sentada dentro de un círculo inscrito con signos, una antorcha en la mano y una tablilla a sus pies. Alrededor, un perro, una armadura vacía en el suelo y pequeñas figuras humanas atrapadas en los árboles. Es la misma escena del mago: alguien frente a sus materiales, en el borde entre lo que se ve y lo que se conjura. Lo que cambia es el nombre.
+
+Durante siglos el cuadro se catalogó como Circe, la hechicera que convierte a los hombres en animales. Hoy se lee como Melissa, la maga buena del *Orlando furioso* de Ariosto, que deshace los encantamientos de Alcina y devuelve a los caballeros su forma humana. Mismo cuadro, dos títulos, y cada título trae su propio juicio moral: con el mismo gesto, ella transforma o restituye, castiga o salva. La imagen no cambia; cambia el marco que decide si lo que vemos es virtud o amenaza.
+
+Bajo mi lectura, la pregunta es a quién sirve la maga. En el poema, Melissa guía a Bradamante en la cueva de Merlín y le revela la descendencia de la casa de Este, la misma familia que encargaba los cuadros a Dosso en Ferrara. Su virtud, entonces, coincide con la obediencia: es buena porque su poder trabaja para el linaje del mecenas. Circe, en cambio, usa su saber para sí misma, y por eso es castigada en el relato. Si la mujer, como escribe Ferreira da Silva, solo existe como "la que debe ser protegida o la causa de algún tipo de castigo", Melissa abre una fisura: no es protegida ni castigada, es ella la que protege. Pero esa fisura solo se tolera mientras su magia esté al servicio de otros.
+
+Hay también algo que se cruza con mi hipótesis: los hombres encantados están convertidos en árboles. Si en la carta del mago lo posible está rodeado por la flora, aquí la flora es un encierro, y la magia virtuosa no abre lo posible sino que lo devuelve a su forma conocida: los árboles vuelven a ser caballeros.
+
+<!-- posiciones: {"mago":[725,-596],"bagatto":[-559,-365],"le-bateleur":[-42,-257],"bateleur":[-119,100],"belline":[414,157],"wirth":[406,-218],"faraday":[777,-232],"prestidigitador":[-567,-1157],"pepito":[1355,-1146],"charlatan":[-151,-1006],"heron":[-1126,80],"eusapia":[862,183],"holmes":[1373,-1481],"pocion":[577,-918],"caida-simon":[-746,-1555],"alquimista-brueghel":[-612,-694],"alquimista-teniers":[-263,-691],"houdin":[197,-484],"downey":[1319,-278],"juglar":[985,-976],"melissa":[-881,-151]} -->

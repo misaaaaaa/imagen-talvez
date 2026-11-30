@@ -53,6 +53,11 @@
       cursor: pointer;
     }
 
+    .react-flow__node.tenue {
+      opacity: 0.15;
+      transition: opacity 0.2s ease;
+    }
+
     .burbuja:hover,
     .burbuja:focus-visible {
       border-color: #fff;
@@ -274,6 +279,7 @@
     const SIZE_ORIGEN = 200;
     const SEPARACION = SIZE + 90;
     const COLOR = "#e0e0e0";
+    const CURVA = 0.08; // desvío máximo de las líneas, en fracción de su largo (0 = rectas)
     const ORIGEN = "mago"; // toda constelación parte de la carta de Rider-Waite
 
     // Propuestas de constelación. "constelacion.md" es la de trabajo.
@@ -332,12 +338,14 @@
       for (const { titulo, cuerpo } of bloques(md.replace(/<[!]--|-->/g, ""))) {
         const img = cuerpo.match(/!\[([\s\S]*?)\]\(([^)]*)\)/);
         if (!img) continue;
+        const resto = cuerpo.slice(img.index + img[0].length);
         catalogo.set(norm(titulo), {
           titulo,
           alt: img[1].trim(),
           src: sinBarra(img[2]),
           texto: img[1].trim(),
           fecha: cuerpo.match(/^fecha:\s*(.+)$/m)?.[1].trim() ?? "",
+          tags: [...resto.matchAll(/\*([a-z0-9-]+)\*/g)].map((m) => m[1]),
         });
       }
       return catalogo;
@@ -415,13 +423,15 @@
         else if (n !== ORIGEN) console.warn("Nombre desconocido:", n);
       }
 
+      // Los tags también vienen siempre de imagenes.md.
+      const tags = (id) => catalogo.get(id)?.tags ?? [];
       const edges = [];
       for (const { a, flecha, b, texto, linea } of conexiones) {
         if (!items.has(a) || !items.has(b)) {
           console.warn("Conexión con nombre desconocido:", linea);
           continue;
         }
-        const marca = { type: MarkerType.ArrowClosed, color: COLOR };
+        const marca = { type: MarkerType.ArrowClosed, color: COLOR, markerUnits: "userSpaceOnUse", width: 16, height: 16 };
         edges.push({
           id: a + "-" + b + "-" + edges.length,
           source: a,
@@ -430,6 +440,7 @@
           label: texto,
           markerStart: flecha.startsWith("<") ? marca : undefined,
           markerEnd: flecha.endsWith(">") ? marca : undefined,
+          data: { comunes: tags(a).filter((t) => tags(b).includes(t)).length },
         });
       }
       // La fecha es de la imagen: siempre viene de imagenes.md.
@@ -464,7 +475,7 @@
             id: m + ":" + e.id,
             markerStart: marca(e.markerStart),
             markerEnd: marca(e.markerEnd),
-            data: { mirada: m, color },
+            data: { ...e.data, mirada: m, color },
           });
         }
       }
@@ -652,12 +663,22 @@
 
     // --- Arista (portada de proyectoD/diagrama/src/Arista.jsx) ---
 
-    function formaAleatoria() {
-      const n = 1 + Math.floor(Math.random() * 2);
-      return Array.from({ length: n }, (_, i) => ({
-        t: (i + 1) / (n + 1),
-        off: (Math.random() * 0.5 - 0.25) * (i % 2 ? -1 : 1),
-      }));
+    // Desvío del arco (fracción del largo, en el punto medio): apenas se arquea.
+    const formaAleatoria = () => (Math.random() * 2 - 1) * CURVA;
+
+    // Una línea por cada tag que comparten los extremos (al menos una). Las
+    // líneas forman un haz: salen juntas de cada extremo (donde va la flecha),
+    // se abren y vuelven a juntarse.
+    const SEPARACION_LINEAS = 4; // px entre líneas en la parte abierta del haz
+    const TRAMO_COMUN = 22; // px junto a cada extremo en que van todas juntas
+    const APERTURA = 0.14; // fracción del largo que tarda el haz en abrirse
+
+    // Puntos de una línea del haz, corrida `k` px de la central.
+    function haz(arco, k, d) {
+      const e = Math.min(TRAMO_COMUN / d, 0.18);
+      const a = Math.min(APERTURA, 0.45 - e);
+      const p = (t, k) => ({ t, off: arco * 4 * t * (1 - t) + k / d });
+      return [p(e, 0), p(e + a, k), p(0.5, k), p(1 - e - a, k), p(1 - e, 0)];
     }
 
     // Curva suave (Catmull-Rom convertida a bézier cúbico) por todos los puntos.
@@ -726,9 +747,23 @@
       if (!s?.measured?.width || !t?.measured?.width) return null;
       const p1 = borde(s, t);
       const p2 = borde(t, s);
-      const [path, lx, ly] = curva(p1, p2, forma);
+      // La central es la arista (flechas, texto y clic); las demás solo se dibujan.
+      const n = Math.max(1, data?.comunes ?? 0);
+      const d = Math.hypot(p2.x - p1.x, p2.y - p1.y) || 1;
+      const [path, lx, ly] = curva(p1, p2, haz(forma, 0, d));
+      const paralelas = [];
+      for (let i = 0; i < n; i++) {
+        const k = (i - (n - 1) / 2) * SEPARACION_LINEAS;
+        if (Math.abs(k) < 1e-6) continue;
+        paralelas.push(curva(p1, p2, haz(forma, k, d))[0]);
+      }
+      const ancho = style?.strokeWidth ?? 1;
+      const estilo = { ...style, strokeWidth: ancho };
+      // Con n par no hay línea en el centro: la arista va invisible por el medio.
+      const central = n % 2 ? estilo : { ...estilo, strokeOpacity: 0 };
       return html`
-        <${BaseEdge} id=${id} path=${path} markerStart=${markerStart} markerEnd=${markerEnd} style=${style} />
+        ${paralelas.map((d, i) => html`<path key=${i} d=${d} className="react-flow__edge-path" style=${estilo} fill="none" />`)}
+        <${BaseEdge} id=${id} path=${path} markerStart=${markerStart} markerEnd=${markerEnd} style=${central} />
         ${label && !data?.sinTexto && html`
           <${EdgeLabelRenderer}>
             <div
@@ -795,7 +830,10 @@
     const nodeTypes = { burbuja: Burbuja, etiqueta: Etiqueta };
     const edgeTypes = { flotante: Arista };
 
+    // Un clic en una imagen destaca sus conexiones y sus vecinas; un segundo
+    // clic sobre la misma la abre; un clic en el fondo quita el destacado.
     function Diagrama({ nodes: iniciales, edges }) {
+      const [sel, setSel] = useState(null);
       const [nodes, , onNodesChange] = useNodesState(
         iniciales.map((n) => n.origin ? n : ({
           ...n,
@@ -805,10 +843,34 @@
           },
         }))
       );
+      const vecinas = new Set(sel ? [sel] : []);
+      for (const e of edges) if (e.source === sel || e.target === sel) vecinas.add(e.source).add(e.target);
+      const nodosVista = sel
+        ? nodes.map((n) => n.type === "burbuja" ? { ...n, className: vecinas.has(n.id) ? "" : "tenue" } : n)
+        : nodes;
+      const aristasVista = sel
+        ? edges.map((e) => {
+            const toca = e.source === sel || e.target === sel;
+            const opacidad = e.style?.opacity ?? 1;
+            return {
+              ...e,
+              style: { ...e.style, opacity: toca ? opacidad : 0.05 },
+              data: { ...e.data, sinTexto: !toca || (e.data?.sinTexto && opacidad < 1) },
+              zIndex: toca ? 2 : 0,
+            };
+          })
+        : edges;
+      const clic = (_, n) => {
+        if (n.type !== "burbuja") return;
+        if (sel === n.id) abrir(n.data);
+        else setSel(n.id);
+      };
       return html`
         <${ReactFlow}
-          nodes=${nodes}
-          edges=${edges}
+          nodes=${nodosVista}
+          edges=${aristasVista}
+          onNodeClick=${clic}
+          onPaneClick=${() => setSel(null)}
           nodeTypes=${nodeTypes}
           edgeTypes=${edgeTypes}
           onNodesChange=${onNodesChange}
@@ -864,7 +926,7 @@
             type: "burbuja",
             position: pos.get(it.id),
             origin: [0.5, 0.5], // la posición es el centro, sea cual sea la forma
-            data: { ...it, origen, forma, etiqueta, size: tamano(it), onClick: () => abrir(it) },
+            data: { ...it, origen, forma, etiqueta, size: tamano(it) },
           };
         }),
         ...etiquetas.map((e, i) => ({
@@ -909,7 +971,7 @@
             const enFoco = !foco || e.data.mirada === foco;
             return {
               ...e,
-              style: { stroke: e.data.color, strokeWidth: enFoco && foco ? 2.5 : 1.5, opacity: enFoco ? 1 : 0.06 },
+              style: { stroke: e.data.color, strokeWidth: enFoco && foco ? 1.6 : 1, opacity: enFoco ? 1 : 0.06 },
               data: { ...e.data, sinTexto: !foco || !enFoco },
               zIndex: enFoco ? 1 : 0,
             };
