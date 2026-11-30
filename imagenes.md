@@ -429,3 +429,11 @@ fecha: 1889
 *s-xvi* *alquimia* *vicioso* *cosas* *manos* *libro* *mesa* *2plano* *mercado*
 
 fecha: 1558
+
+## adoracion-hoo
+
+![Maestro de Thomas Hoo, Hoja de un Libro de Horas: Adoración de los Magos, c. 1440–50. Tinta, témpera y oro sobre vitela. Cleveland Museum of Art (2011.60), CC0. Bajo un establo de madera, María sostiene al Niño mientras tres reyes, en las tres edades del hombre, le ofrecen sus regalos; el más viejo, arrodillado, le tiende un cofre de oro en el que el Niño mete la mano. Arriba, la estrella lanza sus rayos dorados. Los márgenes se llenan de zarcillos, acantos y flores, y bajo la miniatura comienza el texto de la hora Sexta. https://clevelandart.org/art/2011.60](./buscador-magos/magos-img/65-mago-leaf-from-a-book-of-hours-adoration-of-the-magi-master-of-thomas-hoo-french.jpg)
+
+*s-xv* *biblia* *oriente* *cosas* *manos* *libro*
+
+fecha: ca. 1440–1450

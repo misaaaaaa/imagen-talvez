@@ -46,6 +46,9 @@ etiqueta: fecha
 - juglar -> eusapia
 - juglar -> pepito : plaza pública
 - caida-simon -> mago
+- adoracion-hoo -> caida-simon : jurisdicción
+- adoracion-hoo -> alquimista-brueghel : el oro ofrecido, el oro buscado
+- adoracion-hoo -> belline : el mago oriental
 
 ## mago
 
@@ -221,4 +224,20 @@ Bajo mi lectura, la pregunta es a quién sirve la maga. En el poema, Melissa gu�
 
 Hay también algo que se cruza con mi hipótesis: los hombres encantados están convertidos en árboles. Si en la carta del mago lo posible está rodeado por la flora, aquí la flora es un encierro, y la magia virtuosa no abre lo posible sino que lo devuelve a su forma conocida: los árboles vuelven a ser caballeros.
 
-<!-- posiciones: {"mago":[725,-596],"bagatto":[-559,-365],"le-bateleur":[-42,-257],"bateleur":[-119,100],"belline":[414,157],"wirth":[406,-218],"faraday":[777,-232],"prestidigitador":[-567,-1157],"pepito":[1355,-1146],"charlatan":[-151,-1006],"heron":[-1126,80],"eusapia":[862,183],"holmes":[1373,-1481],"pocion":[577,-918],"caida-simon":[-746,-1555],"alquimista-brueghel":[-612,-694],"alquimista-teniers":[-263,-691],"houdin":[197,-484],"downey":[1319,-278],"juglar":[985,-976],"melissa":[-881,-151]} -->
+## adoracion-hoo
+
+![Maestro de Thomas Hoo, Hoja de un Libro de Horas: Adoración de los Magos, c. 1440–50. Tinta, témpera y oro sobre vitela. Cleveland Museum of Art (2011.60), CC0. https://clevelandart.org/art/2011.60](./buscador-magos/magos-img/65-mago-leaf-from-a-book-of-hours-adoration-of-the-magi-master-of-thomas-hoo-french.jpg)
+
+Maestro de Thomas Hoo, Hoja de un Libro de Horas: Adoración de los Magos, c. 1440–50. Tinta, témpera y oro sobre vitela. Cleveland Museum of Art (2011.60).
+
+Hoja arrancada de un Libro de Horas francés. La miniatura abre la hora Sexta de las Horas de la Virgen, con el versículo "Deus in adiutorium meum intende". Bajo un establo de madera, María sostiene al Niño mientras tres reyes, en las tres edades del hombre, le ofrecen sus regalos. El más viejo, arrodillado y sin corona, le tiende un cofre de oro en el que el Niño mete la mano. Arriba, la estrella lanza sus rayos dorados sobre el techo. Alrededor, los márgenes se llenan de zarcillos, acantos y flores que encierran la escena.
+
+Es la única imagen de la constelación en la que los magos están del lado correcto. En el evangelio de Mateo son *magoi* venidos de Oriente, la misma palabra que nombraba a los sacerdotes persas, y la tradición cristiana terminó convirtiéndolos en reyes. Aquí no queda nada del sacerdote extranjero: hay coronas, armiño y oro. Su saber consistió en leer una estrella, pero esa lectura de la naturaleza se tolera porque conduce al Niño, y su gesto final es arrodillarse.
+
+Por eso la pongo frente a la caída de Simón, pintada por Gozzoli apenas unos años después. En las mismas décadas y con la misma técnica de témpera y oro, un mago se postra y otro se estrella contra el suelo. La diferencia no está en el poder de cada uno, sino en quién lo autoriza. Como Melissa, estos magos son buenos porque su saber está al servicio de otro.
+
+El oro también cambia de sentido. En el alquimista de Brueghel, buscarlo arruina a la familia, y aquí el oro ya está hecho y solo se entrega. La transmutación, que es la parte peligrosa, queda fuera del cuadro.
+
+Cuatro siglos después, el *Mage* de Belline recupera lo que esta miniatura borró: un sabio barbado, con túnica y tocado a la egipcia, que ya no se arrodilla ante nadie y le habla directamente a quien consulta. El ocultismo francés devuelve al mago su Oriente inventado, y con él su autoridad propia.
+
+<!-- posiciones: {"mago":[725,-596],"bagatto":[-559,-365],"le-bateleur":[-42,-257],"bateleur":[-119,100],"belline":[414,157],"wirth":[406,-218],"faraday":[777,-232],"prestidigitador":[-567,-1157],"pepito":[1355,-1146],"charlatan":[-151,-1006],"heron":[-1126,80],"eusapia":[862,183],"holmes":[1373,-1481],"pocion":[577,-918],"caida-simon":[-746,-1555],"alquimista-brueghel":[-612,-694],"alquimista-teniers":[-263,-691],"houdin":[197,-484],"downey":[1319,-278],"juglar":[985,-976],"melissa":[-881,-151],"adoracion-hoo":[-1050,-950]} -->

@@ -125,9 +125,12 @@
       pointer-events: none;
     }
 
+    /* El lienzo empieza bajo la barra de controles, para que fitView no deje
+       imágenes debajo de ella. */
     .lienzo {
       width: 100%;
-      height: 100%;
+      height: calc(100% - 56px);
+      margin-top: 56px;
     }
 
     .lienzo.con-lectura {
@@ -152,7 +155,7 @@
     @media (max-width: 760px) {
       .lienzo.con-lectura {
         width: 100%;
-        height: 55%;
+        height: calc(55% - 56px);
       }
 
       .lectura {
@@ -211,6 +214,22 @@
       border-radius: 50%;
     }
 
+    /* Diagrama topológico: solo quién se conecta con quién. */
+    .topologia {
+      position: fixed;
+      left: 12px;
+      bottom: 12px;
+      z-index: 10;
+      width: 160px;
+      height: 160px;
+      background: rgba(0, 0, 0, 0.75);
+      border: 1px solid #333;
+    }
+
+    .topologia circle.punto {
+      cursor: pointer;
+    }
+
     .bisagras {
       margin-bottom: 12px;
       color: #aaa;
@@ -258,7 +277,7 @@
   </div>
 
   <script type="module">
-    import { createElement, useState } from "react";
+    import { createElement, useState, useMemo } from "react";
     import { createRoot } from "react-dom/client";
     import {
       ReactFlow,
@@ -285,12 +304,12 @@
     // Propuestas de constelación. "constelacion.md" es la de trabajo.
     const PROPUESTAS = [
       { id: "inicial", nombre: "Inicial", archivo: "constelacion.md" },
-      { id: "manos", nombre: "Manos", archivo: "constelaciones/manos.md" },
-      { id: "castigo", nombre: "Castigo", archivo: "constelaciones/castigo.md" },
-      { id: "genero", nombre: "Género", archivo: "constelaciones/genero.md" },
-      { id: "virtud", nombre: "Virtud y vicio", archivo: "constelaciones/virtud.md" },
-      { id: "aparecer", nombre: "Contra la línea", archivo: "constelaciones/aparecer.md" },
-      { id: "mesa", nombre: "Mesa", archivo: "constelaciones/mesa.md" },
+      { id: "manos", nombre: "Manos (AI)", archivo: "constelaciones/manos.md" },
+      { id: "castigo", nombre: "Castigo (AI)", archivo: "constelaciones/castigo.md" },
+      { id: "genero", nombre: "Género (AI)", archivo: "constelaciones/genero.md" },
+      { id: "virtud", nombre: "Virtud y vicio (AI)", archivo: "constelaciones/virtud.md" },
+      { id: "aparecer", nombre: "Contra la línea (AI)", archivo: "constelaciones/aparecer.md" },
+      { id: "mesa", nombre: "Mesa (AI)", archivo: "constelaciones/mesa.md" },
       { id: "todas", nombre: "Todas", archivo: "constelaciones/todas.md" },
     ];
 
@@ -832,8 +851,7 @@
 
     // Un clic en una imagen destaca sus conexiones y sus vecinas; un segundo
     // clic sobre la misma la abre; un clic en el fondo quita el destacado.
-    function Diagrama({ nodes: iniciales, edges }) {
-      const [sel, setSel] = useState(null);
+    function Diagrama({ nodes: iniciales, edges, sel, setSel }) {
       const [nodes, , onNodesChange] = useNodesState(
         iniciales.map((n) => n.origin ? n : ({
           ...n,
@@ -881,6 +899,109 @@
           elementsSelectable=${false}
           proOptions=${{ hideAttribution: true }}
         />
+      `;
+    }
+
+    // --- Topología ---
+
+    // Disposición por fuerzas (Fruchterman-Reingold), independiente de dónde
+    // estén las imágenes en el lienzo: las conectadas se atraen, todas se
+    // repelen. Arranca de un círculo, así que siempre da el mismo resultado.
+    function fuerzas(ids, edges, iter = 400) {
+      const n = ids.length;
+      const idx = new Map(ids.map((id, i) => [id, i]));
+      const pares = edges
+        .map((e) => [idx.get(e.source), idx.get(e.target)])
+        .filter(([a, b]) => a != null && b != null && a !== b);
+      const p = ids.map((_, i) => ({
+        x: Math.cos((2 * Math.PI * i) / n),
+        y: Math.sin((2 * Math.PI * i) / n),
+      }));
+      const k = Math.sqrt(4 / Math.max(n, 1));
+      for (let it = 0; it < iter; it++) {
+        const temp = 0.1 * (1 - it / iter);
+        const d = p.map(() => ({ x: 0, y: 0 }));
+        for (let i = 0; i < n; i++)
+          for (let j = i + 1; j < n; j++) {
+            const dx = p[i].x - p[j].x;
+            const dy = p[i].y - p[j].y;
+            const dist = Math.hypot(dx, dy) || 1e-3;
+            const f = (k * k) / dist;
+            d[i].x += (dx / dist) * f; d[i].y += (dy / dist) * f;
+            d[j].x -= (dx / dist) * f; d[j].y -= (dy / dist) * f;
+          }
+        for (const [a, b] of pares) {
+          const dx = p[a].x - p[b].x;
+          const dy = p[a].y - p[b].y;
+          const dist = Math.hypot(dx, dy) || 1e-3;
+          const f = (dist * dist) / k;
+          d[a].x -= (dx / dist) * f; d[a].y -= (dy / dist) * f;
+          d[b].x += (dx / dist) * f; d[b].y += (dy / dist) * f;
+        }
+        for (let i = 0; i < n; i++) {
+          // Un poco de gravedad para que las sueltas no se alejen.
+          d[i].x -= p[i].x * k * 0.5;
+          d[i].y -= p[i].y * k * 0.5;
+          const m = Math.hypot(d[i].x, d[i].y) || 1;
+          p[i].x += (d[i].x / m) * Math.min(m, temp);
+          p[i].y += (d[i].y / m) * Math.min(m, temp);
+        }
+      }
+      return new Map(ids.map((id, i) => [id, p[i]]));
+    }
+
+    // Comparte la selección con el lienzo: clic en un punto la destaca en ambos;
+    // clic en el mismo punto o en el fondo la quita.
+    function Topologia({ items, edges, sel, setSel }) {
+      const L = 160;
+      const M = 10;
+      // Solo se recalcula si cambia la estructura, no el estilo (foco, etc.).
+      const clave = items.map((it) => it.id).join() + "|" + edges.map((e) => e.source + ">" + e.target).join();
+      const pos = useMemo(() => {
+        const crudo = fuerzas(items.map((it) => it.id), edges);
+        const xs = [...crudo.values()].map((q) => q.x);
+        const ys = [...crudo.values()].map((q) => q.y);
+        const [x0, y0] = [Math.min(...xs), Math.min(...ys)];
+        const esc = (L - 2 * M) / Math.max(Math.max(...xs) - x0, Math.max(...ys) - y0, 1e-6);
+        const dx = (L - 2 * M - (Math.max(...xs) - x0) * esc) / 2;
+        const dy = (L - 2 * M - (Math.max(...ys) - y0) * esc) / 2;
+        return new Map([...crudo].map(([id, q]) => [id, { x: M + dx + (q.x - x0) * esc, y: M + dy + (q.y - y0) * esc }]));
+      }, [clave]);
+      const vecinas = new Set(sel ? [sel] : []);
+      for (const e of edges) if (e.source === sel || e.target === sel) vecinas.add(e.source).add(e.target);
+      return html`
+        <svg
+          className="topologia"
+          viewBox=${"0 0 " + L + " " + L}
+          aria-label="diagrama topológico de las conexiones"
+          onClick=${() => setSel(null)}
+        >
+          ${edges.map((e) => {
+            const a = pos.get(e.source);
+            const b = pos.get(e.target);
+            if (!a || !b) return null;
+            const toca = e.source === sel || e.target === sel;
+            const base = e.style?.opacity ?? 0.8;
+            return html`<line key=${e.id} x1=${a.x} y1=${a.y} x2=${b.x} y2=${b.y}
+              stroke=${sel && toca && !e.data?.color ? "#fff" : e.data?.color ?? "#888"}
+              stroke-width=${sel && toca ? 1.5 : 1}
+              stroke-opacity=${sel ? (toca ? Math.max(base, 0.9) : 0.08) : base} />`;
+          })}
+          ${items.map((it) => {
+            const q = pos.get(it.id);
+            const origen = it.id === ORIGEN;
+            const elegido = it.id === sel;
+            const tenue = sel && !vecinas.has(it.id);
+            return html`<g key=${it.id}>
+              <circle cx=${q.x} cy=${q.y} r=${elegido ? 5 : origen ? 4 : 2.5}
+                fill=${elegido ? "#f6c445" : origen ? "#fff" : "#bbb"} opacity=${tenue ? 0.2 : 1} />
+              <circle className="punto" cx=${q.x} cy=${q.y} r="7" fill="transparent"
+                onClick=${(ev) => { ev.stopPropagation(); setSel(elegido ? null : it.id); }}>
+                <title>${it.titulo}</title>
+              </circle>
+            </g>`;
+          })}
+        </svg>
       `;
     }
 
@@ -949,6 +1070,7 @@
       const [n, setN] = useState(0);
       const [verLectura, setVerLectura] = useState(true);
       const [foco, setFoco] = useState(null);
+      const [sel, setSel] = useState(null); // imagen destacada, en el lienzo y en la topología
       const p = propuestas[id];
       const [nodes, setNodes] = useState(() => nodos(p, false));
 
@@ -956,6 +1078,7 @@
         history.replaceState(null, "", "#" + nuevo);
         setId(nuevo);
         setFoco(null);
+        setSel(null);
         setNodes(nodos(propuestas[nuevo], false));
         setN(n + 1);
       };
@@ -1006,8 +1129,9 @@
           `}
         </nav>
         <div className=${"lienzo" + (p.lectura && verLectura ? " con-lectura" : "")}>
-          <${Diagrama} key=${id + "-" + n + "-" + verLectura} nodes=${nodes} edges=${edges} />
+          <${Diagrama} key=${id + "-" + n + "-" + verLectura} nodes=${nodes} edges=${edges} sel=${sel} setSel=${setSel} />
         </div>
+        <${Topologia} items=${p.items} edges=${edges} sel=${sel} setSel=${setSel} />
         ${p.lectura && verLectura && html`
           <aside className="lectura">
             ${p.titulo && html`<h2>${p.titulo}</h2>`}
