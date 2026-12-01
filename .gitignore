@@ -433,3 +433,6 @@ FodyWeavers.xsd
 
 # ensayo local
 texto.md
+
+# PDFs de bibliografía (solo locales)
+biblio/*.pdf
