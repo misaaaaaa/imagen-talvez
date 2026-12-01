@@ -4,64 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body>
-  <a class="journal-link" href="bitacora.html">Bitácora</a>
-  <div class="mosaic" id="mosaic">
-    <img src="imagenes/bagatto.jpg" alt="The Magician card from a 15th-century tarot deck. Pierpont Morgan, Visconti Sforza">
-    <img src="imagenes/magoenmascarado.webp" alt="El mago enmascarado, personaje de TV del Siglo XXI, quien acostumbraba a revelar sus trucos posterior a comerciales.">
-    <img src="imagenes/mago.jpg" alt="Carta del tarot Rider-Waite con el número romano I." class="featured">
-    <img src="imagenes/heron.png" alt="Louis Figuier (1819–1894). Héron fait l’expérience de l’éolipyle devant les savants de l’École d’Alexandrie. Source Figuier - Les Merveilles de la science, 1867 - 1891, Tome 1.djvu https://commons.wikimedia.org/wiki/File:T1-_d011-_Fig._3_-_H%C3%A9ron_exp%C3%A9rimente_l_%C3%A9olipyle.png">
-    <img src="buscador-magos/magos-img/03-mago-renacimiento-el-prestidigitador-bosch.jpg" alt="Hieronymus Bosch (El Bosco) o seguidor, El prestidigitador (L&#x27;Escamoteur / The Conjurer), ca. 1496–1502. Óleo sobre tabla, Musée municipal de Saint-Germain-en-Laye, Francia. Obra emblemática del Renacimiento flamenco que retrata el ilusionismo profano y callejero: un prestidigitador realiza el truco de manos con cubiletes y bolitas ante la muchedumbre asombrada, mientras un cómplice aprovecha la distracción del público para sustraer la bolsa de monedas a un espectador embelesado. https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_(follower)_-_The_Conjurer_(Mus%C3%A9e_Saint-Germain-en-Laye).jpg">
-    <img src="imagenes/faraday.jpg" alt="Michael Faraday realiza una demostración ante un público numeroso en una sala de conferencias victoriana.">
-    <img src="imagenes/dascilio-magos.jpg" alt="Relieve de Dascilio (Daskyleion, hoy Ergili, Turquía), siglo V a.C., Museo Arqueológico de Estambul. Fragmento de una escena de sacrificio: un sacerdote persa (magus) con el tocado que le cubre la boca (paitidana, para que su aliento no contamine el fuego) sostiene un haz de varillas rituales (barsom) ante las cabezas de un carnero y un toro. Dascilio era la sede de una satrapía aqueménida en Anatolia, junto al mundo griego, uno de los lugares de contacto por donde la palabra magos llegó al griego. Foto de Jona Lendering, CC0. https://commons.wikimedia.org/wiki/File:Dascylium_magians_iam.jpg">
-    <img src="buscador-magos/magos-img/15-mago-tarot-marsella-le-bateleur-conver.jpg" alt="Nicolas Conver, Le Bateleur (El Mago / Prestidigitador, Arcano Mayor I del Tarot de Marsella), 1760. Xilografía iluminada con plantilla a mano, Bibliothèque nationale de France (BnF), Département des Estampes et de la photographie, París. El arquetipo fundacional del mago en la tradición cartomántica europea premoderna: un juglar y prestidigitador callejero ataviado con sombrero en forma de lemniscata infinita sostiene una varita mágica ante su mesa de tres patas, donde despliega los implementos clásicos del ilusionismo popular y los cuatro palos esotéricos (dados, monedas, copas y cuchillo). https://gallica.bnf.fr/ark:/12148/btv1b10537494x">
-    <img src="imagenes/programadora.avif" alt="Margaret Hamilton junto al software de navegación que ella y su equipo MIT produjeron para el Programa Apolo.  https://es.wikipedia.org/wiki/Archivo:Margaret_Hamilton_-_restoration.jpg">
-    <img src="buscador-magos/magos-img/02-mago-medieval-merlin-blaise.jpg" alt="Merlín dictando sus profecías a su escriba Blaise, ca. 1300. Miniatura medieval en témpera y pan de oro sobre pergamino, perteneciente al manuscrito en prosa del Roman de Merlin / Lancelot-Graal (Français 95, folio 113v), Bibliothèque nationale de France (BnF), París. El sabio y hechicero legendario Merlín, figura cumbre de la tradición artúrica y de la magia en la Edad Media, aparece como profeta y consejero dictando las crónicas secretas y revelaciones arcanas a su maestro, el ermitaño Blaise. https://gallica.bnf.fr/ark:/12148/btv1b10022284t">
-    <img src="imagenes/wirth.jpg" alt="Oswald Wirth, Le Bateleur (Arcano I), de Les 22 Arcanes du Tarot Kabbalistique, 1889. Bibliothèque nationale de France, Département des Estampes. Un joven de sombrero de ala ancha sostiene una varita en alto y apoya la otra mano sobre una mesa de cuatro patas con los cuatro palos: copa, espada y monedas. Abajo, el número 1, el nombre de la carta y la letra hebrea alef.">
-    <img src="buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg" alt="Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus">
-    <img src="buscador-magos/magos-img/34-mago-siglo-xviii-linda-maestra-goya.jpg" alt="Francisco de Goya y Lucientes, ¡Linda maestra! (Los Caprichos, estampa n.º 68), 1799. Aguafuerte, aguatinta bruñida y punta seca sobre papel (21,8 × 15,2 cm), Museo Nacional del Prado, Madrid (G02156). Estampa emblemática de la serie de Los Caprichos: una vieja hechicera adiestra a su joven discípula en el arte de volar sobre una escoba en la oscuridad de la noche, acompañada por el búho de la sabiduría oscura, en una sátira implacable contra la enseñanza de las falsas artes mágicas. https://www.museodelprado.es/coleccion/obra-de-arte/linda-maestra/3421d09e-a0e2-4912-9c90-0f2b31be5d91">
-    <img src="imagenes/cranach-melancolia.jpg" alt="en la melancolía de cranach, se ve una mujer trabajando en una mesa. hay diversas variaciones de este cuadro con la misma mujer">
-    <img src="imagenes/cangrejo-ermitano.webp" alt="cangrejo utilizando una tapa de lapiz bic como concha">
-    <img src="imagenes/varo.png" alt="Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307">
-    <img src="imagenes/cranach-melancolia-1528.jpg" alt="Lucas Cranach el Viejo, Melancolía (Melencolia), 1528. Óleo sobre tabla. Una mujer de vestido anaranjado, sentada en el suelo, talla una vara con un cuchillo, absorta; a sus pies, un compás, un taladro y una esfera. Junto a la mesa con frutas y copas, tres niños desnudos juegan sobre un perro tendido. Arriba a la izquierda, entre nubes oscuras, pasa la cacería salvaje: brujas y figuras desnudas montadas en jabalíes, cabras y caballos, imagen de las visiones que el temperamento saturnino deja entrar.">
-    <img src="buscador-magos/magos-img/32-mago-visionario-hecate-william-blake.jpg" alt="William Blake, La x|noche de la alegría de Enitharmon (anteriormente conocida como Hécate o La triple hechicera), 1795. Estampa en color con tinta y acuarela sobre papel (43,9 × 58,1 cm), Tate Britain, Londres (Catálogo: N05056). Visión mística y mitológica del romanticismo visionario británico: la triple diosa de la magia, Hécate, aparece sentada junto a las criaturas de la noche (búho, murciélago y asno fantástico) con la mano apoyada en un libro de encantamientos prohibidos. https://www.tate.org.uk/art/artworks/blake-the-night-of-enitharmons-joy-formerly-called-hecate-n05056">
-    <img src="buscador-magos/magos-img/31-mago-ilustracion-el-charlatan-pietro-longhi.jpg" alt="Pietro Longhi, El charlatán (Il Ciarlatano), 1757. Óleo sobre lienzo (62 × 50 cm), Ca&#x27; Rezzonico, Museo del Settecento Veneziano, Venecia. Documento pictórico del siglo XVIII veneciano que muestra la figura popular del embaucador y mago de plaza pública: subido a un estrado con máscara y capa, realiza pases de manos y ofrece remedios prodigiosos ante caballeros y damas con la tradicional _bauta_ veneciana. https://carezzonico.visitmuve.it/">
-    <img src="imagenes/pepito.jpg" alt="pepito paga doble">
-    <img src="imagenes/eusapia.png" alt="eusapia aplicando espiritismo con científicos">
-    <img src="buscador-magos/magos-img/12-mago-renacimiento-maga-melissa-dosso-dossi.jpg" alt="Dosso Dossi (Giovanni di Niccolò de Lutero), Melissa (o Circe), ca. 1518–1531. Óleo sobre lienzo (176 × 174 cm), Galleria Borghese, Roma (Inv. 217). Pintura cumbre del Renacimiento ferrarense inspirada en el Orlando Furioso de Ludovico Ariosto: representa a la maga benevolente Melissa sentada dentro de un círculo mágico de protección decorado con símbolos astrológicos y cabalísticos. Con una antorcha encendida en la mano y una tablilla de conjuros a sus pies, disuelve los encantamientos de la hechicera Alcina para restituir a los caballeros petrificados o convertidos en árboles a su forma humana original. https://collezionegalleriaborghese.it/opere/melissa">
-    <img src="buscador-magos/magos-img/28-mago-barroco-el-alquimista-david-teniers.jpg" alt="David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/">
-    <img src="buscador-magos/magos-img/91-mago-in-the-grotto-of-merlin-the-magician-nicolas-delaunay-french-17391792.jpg" alt="Nicolas Delaunay, In the Grotto of Merlin, the Magician, grabado y aguafuerte de 1771 según un diseño de Jean-Michel Moreau le Jeune. La inscripción remite al canto III de Orlando furioso: Bradamante visita la gruta y tumba de Merlin, donde recibe una profecía sobre sus descendientes y la casa de Este. Cleveland Museum of Art, registro 1941.133, CC0. https://clevelandart.org/art/1941.133">
-    <img src="buscador-magos/magos-img/29-mago-barroco-laboratorio-alquimista-jan-steen.jpg" alt="Jan Steen, El alquimista o la familia del astrólogo, 1668. Óleo sobre lienzo (73 × 58,5 cm), Ca&#x27; Rezzonico, Venecia / Wallace Collection, Londres. Escena barroca holandesa que retrata con ironía y dramatismo el costo existencial de las artes ocultas: un mago-alquimista continúa absorto ante sus matraces y reactivos mientras su ayudante lee un grimorio y su familia lamenta la ruina económica causada por sus experimentos. https://carezzonico.visitmuve.it/">
-    <img src="imagenes/simon-mago.jpg" alt="Peter&#x27;s conflict with Simon Magus by Avanzino Nucci, 1620. Simon is on the right, wearing black. En el texto cristiano apócrifo de los Hechos de Pedro se narra una de las fantasiosas leyendas más conocidas acerca de Simón el Mago. Allí se dice que Simón exhibía sus poderes mágicos en Roma, volando ante el emperador romano Nerón en el Foro Romano; para probar su condición divina, los apóstoles Pedro y Pablo rogaron a Dios que detuviese su vuelo: Simón paró en seco y cayó a tierra, donde fue apedreado.">
-    <img src="imagenes/houdin.jpeg" alt="Suspension aerienne du fils de Robert Houdin. Illustration for L&#x27;Illustration, Journal Universel, 16 October 1847.">
-    <img src="buscador-magos/magos-img/44-mago-prerrafaelismo-pocion-amor-de-morgan.jpg" alt="Evelyn De Morgan, La poción de amor (The Love Potion), 1903. Óleo sobre lienzo (104,1 × 52,1 cm), The De Morgan Centre / Wightwick Manor (National Trust), Reino Unido. Pintura simbolista victoriana que muestra a una hechicera y sabia con túnica dorada mezclando un filtro amoroso en un matraz de vidrio, rodeada de libros de invocación y un gato negro familiar a sus pies, mientras a través de la ventana se divisan caballeros que acuden al castillo. https://www.demorgan.org.uk/collection/the-love-potion/">
-    <img src="buscador-magos/magos-img/45-mago-simbolismo-aparicion-gustave-moreau.jpg" alt="Gustave Moreau, La aparición (L&#x27;Apparition), 1876. Óleo sobre lienzo (142 × 103 cm), Musée Gustave Moreau, París / Fogg Art Museum, Harvard University. Arquetipo del simbolismo decadente del siglo XIX: en un palacio oriental profusamente ornamentado con arquitectura mágica y columnas arcanas, Salomé danza semidesnuda ante la visión luminosa y espectral de la cabeza flotante de Juan el Bautista, irradiando halos sobrenaturales en una atmósfera de misticismo hierático. https://collections.louvre.fr/ark:/53355/cl010065261">
-    <img src="imagenes/next-world-tarot.jpeg" alt="carta del mago del &quot;tarot del nuevo mundo&quot;, creado pensado en le presente y con los preceptos éticos de nuestra época. La imagen muestra a una mujer con Hiyab investigando de diversas fuentes a la vez, consumiendo pócimas como café, y mirando hacia el horizonte.">
-    <img src="buscador-magos/magos-img/83-mago-illustrations-for-faust-mephistopheles-visits-faust-eugene-delacroix-french-17981863.jpg" alt="Eugène Delacroix, Méphistophélés visits Faust, litografía de 1828 para la edición francesa de Faust traducida por Albert Stapfer y publicada por Ch. Motte. Mephistopheles visita a Faust en su estudio, donde el erudito rodeado de libros escucha al ser demoníaco que cambiará el rumbo de su vida. Cleveland Museum of Art, registro 1933.145.6. CC0. https://clevelandart.org/art/1933.145.6">
-    <img src="imagenes/bateleur.png" alt="Le Bateleur, Court de Gébelin, Monde primitif, vol. VIII (1781)">
-    <img src="imagenes/gottfrid.webp" alt="Gottfrid Svartholm, one of the co-founders of the pirate bay website, at his work station">
-    <img src="imagenes/holmes.jpg" alt="elizabeth holmes posando con una cápsula de sangre">
-    <img src="buscador-magos/magos-img/14-mago-magia-ritual-john-dee-edward-kelley.jpg" alt="&quot;Edwḍ Kelly, a Magician. in the Act of invoking the Spirit of a Deceased Person.&quot;. Grabado calcográfico publicado en A New and Complete Illustration of the Celestial Science of Astrology, Londres (Bodleian Library / Wellcome Collection). Ilustra una de las leyendas más célebres de la magia ritual isabelina del siglo XVI: el matemático, cosmógrafo y astrólogo real de Isabel I, el Dr. John Dee, junto a su médium y alquimista Edward Kelley, pertrechados con grimorios, vara mágica y antorcha en el interior de un círculo consagrado con nombres divinos para conjurar la aparición de un espíritu en el cementerio de Walton-le-Dale. https://commons.wikimedia.org/wiki/File:Ebenezer_Sibly_-_Edw%E1%B8%8D_Kelly,_a_Magician._in_the_Act_of_invoking_the_Spirit_of_a_Deceased_Person.jpg">
-    <img src="imagenes/juandowney.jpg" alt="Juan Downey Juan Downey in his studio on East 20th Street. (Courtesy Bermudez) https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/">
-    <img src="buscador-magos/magos-img/47-mago-siglo-xix-kellar-toasts-the-devil.jpg" alt="The Strobridge Lithographing Co., Harry Kellar brinda con el diablo (Harry Kellar toasts the Devil), ca. 1899. Cartel litográfico en color (76 × 101 cm), Library of Congress, Prints and Photographs Division, Washington, D.C. (LCCN 2014636906). Icónico cartel de vodevil victoriano tardío: Harry Kellar, con copa en mano y sonrisa enigmática, intercambia un brindis con un diablo mefistofélico rojo sentado frente a él, sintetizando la fascinación del público de finales del siglo XIX por la ilusión y los espíritus traviesos del escenario. https://www.loc.gov/item/2014636906/">
-    <img src="buscador-magos/magos-img/65-mago-leaf-from-a-book-of-hours-adoration-of-the-magi-master-of-thomas-hoo-french.jpg" alt="Maestro de Thomas Hoo, Hoja de un Libro de Horas: Adoración de los Magos, c. 1440–50. Tinta, témpera y oro sobre vitela. Cleveland Museum of Art (2011.60), CC0. Bajo un establo de madera, María sostiene al Niño mientras tres reyes, en las tres edades del hombre, le ofrecen sus regalos; el más viejo, arrodillado, le tiende un cofre de oro en el que el Niño mete la mano. Arriba, la estrella lanza sus rayos dorados. Los márgenes se llenan de zarcillos, acantos y flores, y bajo la miniatura comienza el texto de la hora Sexta. https://clevelandart.org/art/2011.60">
-    <img src="buscador-magos/magos-img/16-mago-ilustracion-el-alquimista-wright-of-derby.jpg" alt="Joseph Wright of Derby, El alquimista en busca de la piedra filosofal descubre el fósforo (The Alchymist, In Search of the Philosopher&#x27;s Stone), 1771. Óleo sobre lienzo (127 × 101,6 cm), Derby Museum and Art Gallery, Derby, Reino Unido. Obra maestra del claroscuro en plena Ilustración que capta la encrucijada histórica entre el misticismo arcano del mago-alquimista y los albores de la química moderna: en su laboratorio gótico abovedado, el anciano adepto cae de rodillas asombrado al ver cómo su retorta destila una sustancia incandescente que emite una luz sobrenatural y pura. https://www.derbymuseums.org/collection/item/the-alchymist-in-search-of-the-philosophers-stone-1771">
-    <img src="buscador-magos/magos-img/18-mago-simbolismo-maga-medea-evelyn-de-morgan.jpg" alt="Evelyn De Morgan (nacida Evelyn Pickering), Medea, 1889. Óleo sobre lienzo (148 × 89 cm), Williamson Art Gallery and Museum, Birkenhead, Reino Unido. Destacada obra del simbolismo y prerrafaelismo victoriano tardío que aborda el mito clásico de la hechicera Medea: la princesa de Cólquida y sacerdotisa de Hécate aparece en los aposentos palaciegos vestida con túnica rosa y manto carmesí, sosteniendo en su mano un frasco de vidrio con una poción venenosa brillante mientras reflexiona sobre su trágico destino de magia, amor y venganza. https://victorianweb.org/painting/demorgan/paintings/11.html">
-    <img src="buscador-magos/magos-img/07-mago-siglo-xix-circulo-magico-waterhouse.jpg" alt="John William Waterhouse, El círculo mágico (The Magic Circle), 1886. Óleo sobre lienzo (183 × 127 cm), Tate Britain, Londres (Número de catálogo: N01572). Obra maestra del simbolismo y prerrafaelismo tardío del siglo XIX: una hechicera traza en la arena un círculo protector con su varita ardiente mientras sostiene una hoz lunar y cocina un brebaje en un caldero humeante bajo el vuelo de cuervos, evocando la fascinación romántica por la brujería ceremonial y los mitos clásicos. https://www.tate.org.uk/art/artworks/waterhouse-the-magic-circle-n01572">
-    <img src="imagenes/alquimista-brueghel.jpg" alt="Pieter Brueghel el Joven (atribuido), El alquimista, según el dibujo de Pieter Bruegel el Viejo (1558). Óleo sobre tabla. Escena flamenca y satírica sobre la ruina que trae la búsqueda del oro: el alquimista, con la ropa hecha jirones, alimenta el fuego del horno rodeado de alambiques, crisoles y fuelles, mientras su mujer sacude un monedero vacío y los niños buscan comida en una alacena vacía. A la derecha, un erudito señala un libro abierto que sostiene la empresa; en la hoja clavada en la pared se lee &quot;Al ghemist&quot;, juego de palabras con &quot;todo perdido&quot; en flamenco. Al fondo, por la ventana, la familia es conducida al hospicio.">
-    <img src="imagenes/belline.png" alt="Edmond (Edmond Billaudot), Le Mage (Arcano I), ca. 1863–1870. Carta dibujada a mano en tinta para su propio uso de cartomante, publicada por Grimaud como Grand Tarot Belline. Un mago barbado de túnica y tocado a la egipcia, con un bastón en la mano, apunta hacia abajo junto a una piedra cúbica sobre la que hay una copa, una espada y una moneda. Arriba se lee «la volonté» y abajo un consejo: «Une ferme volonté et la foi en toi-même, guidées par la raison et l&#x27;amour de la justice, te conduiront au but que tu veux atteindre et te préserveront du péril du chemin».">
-    <img src="imagenes/behistun-gaumata.jpg" alt="Relieve de Behistún (Bisotun, Irán), c. 520 a.C., detalle. Darío I, con la mano alzada, pisa a Gaumata, «el mago» (maguš), que yace de espaldas y levanta los brazos suplicando; detrás de él, en fila, los reyes rebeldes atados del cuello. La inscripción trilingüe (persa antiguo, elamita y babilonio) cuenta que Gaumata se hizo pasar por Bardiya, hermano de Cambises, y usurpó el trono; Heródoto (3.61–79) narra la misma historia como la del «falso Esmerdis» y la conspiración de los magos. Es una de las primeras imágenes de un mago: no aparece oficiando, sino como impostor derrotado. Foto de Patrick C. (dynamomosquito), CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Behistun_relief_Darius_and_Gaumata.jpg">
-    <img src="buscador-magos/magos-img/05-mago-barroco-fausto-rembrandt.jpg" alt="Rembrandt van Rijn, Un erudito en su estudio contemplando un disco mágico (conocido tradicionalmente como Fausto), ca. 1652. Aguafuerte, punta seca y buril, The Metropolitan Museum of Art, Nueva York (Accession Number: 23.31.21) / Rijksmuseum, Ámsterdam. Una de las cumbres del grabado barroco: un sabio, alquimista y ocultista se pone de pie junto a su mesa de trabajo al irrumpir en su aposento una misteriosa aparición luminosa en forma de disco con un anagrama cabalístico radiante en la ventana, sintetizando el mito fáustico y la búsqueda de la sabiduría esotérica universal. https://www.metmuseum.org/art/collection/search/387498">
-    <img src="buscador-magos/magos-img/26-mago-renacimiento-brujas-unguento-baldung-grien.jpg" alt="Hans Baldung Grien, Dos brujas preparando un ungüento mágico (Zwei Hexen), 1523. Óleo sobre tabla (65,4 × 46 cm), Museum Städel, Fráncfort del Meno. Expresión del Renacimiento alemán sobre la hechicería y las artes mágicas rituales: dos hechiceras desnudas preparan un filtro en una redoma humeante de la que emergen vapores y espíritus, acompañadas por un macho cabrío y un gato sobre un paisaje tormentoso. https://sammlung.staedelmuseum.de/en/work/two-witches">
-    <img src="imagenes/satin-bowerbird.jpg" alt="ave que recolecta objetos azules">
-    <img src="buscador-magos/magos-img/43-mago-prerrafaelismo-morgan-le-fay-sandys.jpg" alt="Frederick Sandys (Anthony Frederick Augustus Sandys), Morgan le Fay, 1864. Óleo sobre tabla (61,8 × 44,4 cm), Birmingham Museum and Art Gallery, Birmingham, Reino Unido (Accession: 1925P104). Pintura prerrafaelita que retrata a la hechicera artúrica Morgana: iluminada por el fuego ritual de su trípode mágico y ataviada con una piel de leopardo, vierte encantamientos sobre una capa tejida para su hermano, el rey Arturo, mientras consulta tablillas y pergaminos de brujería. https://www.birminghammuseums.org.uk/explore-art/items/1925P104/morgan-le-fay">
-    <img src="imagenes/cranach-melancolia-1532-copenhague.jpg" alt="Lucas Cranach el Viejo, Melancolía, 1532. Óleo sobre tabla, Statens Museum for Kunst, Copenhague. Versión apaisada: la mujer, ahora alada, sentada a la derecha, talla una vara con un cuchillo; frente a ella, cuatro niños juegan con una gran esfera y un aro, y dos perdices picotean el suelo. Un perro duerme sobre el muro, bajo la ventana que abre a un paisaje; arriba a la izquierda, la cacería salvaje cruza el cielo entre nubes.">
-    <img src="buscador-magos/magos-img/09-mago-siglo-xx-levitacion-kellar.jpg" alt="Harry Kellar, Kellar: The Levitation of Princess Karnac, 1900. Cartel litográfico en color impreso por The Strobridge Lithographing Co., Cincinnati &amp; New York. Library of Congress, Prints and Photographs Division, Washington, D.C. (LCCN 2014636900). Gran cartel publicitario de comienzos del siglo XX que promocionaba la célebre ilusión de levitación escénica desarrollada por Harry Kellar, decano de los magos estadounidenses en la Belle Époque, rodeado de demonios susurrantes en un ambiente de ilusionismo teatral a gran escala. https://www.loc.gov/item/2014636900/">
-    <img src="imagenes/kite-flying-00068.webp" alt="Katsushika Hokusai&#x27;s illustration of Tomowaka, son of Minamoto no Tametomo, escaping exile aboard a giant kite, from Kyokutei Bakin&#x27;s Chinsetsu Yumiharizuki (Strange Tales of the Crescent Moon), second part, vol. 3, ca. 1808–1809. In Takizawa Bakin’s sixty-eight-chapter serial novel, Chinsetsu Yumiharizuki (Strange Tales of the Crescent Moon, 1807–1811) — richly illustrated by Hokusai — the exiled samurai Minamoto no Tametomo sends his son Tomowaka back to the mainland on a giant kite, in order to become the adopted heir to a samurai leader. Other Japanese annals tell of archers mounted to kites who fire down upon their enemies, and of the bandit Ishikawa Goemon riding a kite to infiltrate Nayoga Castle. https://publicdomainreview.org/collection/art-of-kite-flying/">
-    <img src="buscador-magos/magos-img/42-mago-simbolismo-circe-invidiosa-waterhouse.jpg" alt="John William Waterhouse, Circe Invidiosa (Circe envenenando el mar), 1892. Óleo sobre lienzo (180,7 × 87,4 cm), Art Gallery of South Australia, Adelaida (Gift of Miss Sarah Elizabeth Roach). Representación de la metamorfosis mítica narrada por Ovidio: la maga Circe, movida por los celos hacia la ninfa Escila, camina sobre las aguas marinas mientras vierte un veneno de color verde intenso en la corriente que transformará a su rival en un monstruo marino aterrador. https://www.agsa.sa.gov.au/collection-publications/collection/works/circe-invidiosa/">
-    <img src="buscador-magos/magos-img/20-mago-siglo-xx-houdini-king-of-cards.jpg" alt="The Strobridge Lithographing Co., Harry Houdini, King of Cards, ca. 1900. Cartel litográfico en color, Library of Congress, Prints and Photographs Division, Washington, D.C. (LCCN 2014636910). Histórico cartel publicitario que documenta la primera etapa profesional de Harry Houdini (Erik Weisz, 1874–1926) como prodigioso prestidigitador e ilusionista antes de sus legendarias fugas: retratado de frac con mirada penetrante mientras despliega abanicos de cartas y naipes flotantes en plena época del vodevil americano de comienzos del siglo XX. https://www.loc.gov/item/2014636910/">
+  <nav class="nav-mosaico">
+    <a href="constelacion.html">Constelación</a>
+    <a href="todas.html">Todas las imágenes</a>
+    <a href="bitacora.html">Bitácora</a>
+  </nav>
+  <div class="mosaic justificado" id="mosaic">
+    <img src="imagenes/heron.png" alt="Louis Figuier (1819–1894). Héron fait l’expérience de l’éolipyle devant les savants de l’École d’Alexandrie. Source Figuier - Les Merveilles de la science, 1867 - 1891, Tome 1.djvu https://commons.wikimedia.org/wiki/File:T1-_d011-_Fig._3_-_H%C3%A9ron_exp%C3%A9rimente_l_%C3%A9olipyle.png" width="2742" height="2069">
+    <img src="buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg" alt="Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus" width="1500" height="1061">
+    <img src="imagenes/varo.png" alt="Remedios Varo, El juglar (El mago) [The Juggler (The Magician)], 1956. Óleo e incrustaciones de nácar sobre tabla (91 × 122 cm), The Museum of Modern Art (MoMA), Nueva York (n.º 736.2018, donación de Joan H. Tisch, por intercambio). Expuesta por primera vez en la muestra individual de Varo en la Galería Diana de Ciudad de México en 1956. En una plaza de arquitectura metafísica, un mago de sombrero cónico y capa roja despliega sus prodigios —esferas luminosas que flotan en el aire, polvo centelleante, frascos y amuletos— desde un carromato ambulante del que asoman un león, un búho, una cabra, palomas y una figura femenina en la ventana. Frente a él, una multitud de personajes idénticos, envueltos en una misma tela gris que los une como un solo cuerpo, contempla el espectáculo: una alegoría surrealista del ilusionista como figura que fascina y manipula a una masa uniforme y pasiva. https://www.moma.org/collection/works/291307" width="1898" height="1408">
+    <img src="buscador-magos/magos-img/31-mago-ilustracion-el-charlatan-pietro-longhi.jpg" alt="Pietro Longhi, El charlatán (Il Ciarlatano), 1757. Óleo sobre lienzo (62 × 50 cm), Ca&#x27; Rezzonico, Museo del Settecento Veneziano, Venecia. Documento pictórico del siglo XVIII veneciano que muestra la figura popular del embaucador y mago de plaza pública: subido a un estrado con máscara y capa, realiza pases de manos y ofrece remedios prodigiosos ante caballeros y damas con la tradicional _bauta_ veneciana. https://carezzonico.visitmuve.it/" width="1920" height="2452">
+    <img src="buscador-magos/magos-img/44-mago-prerrafaelismo-pocion-amor-de-morgan.jpg" alt="Evelyn De Morgan, La poción de amor (The Love Potion), 1903. Óleo sobre lienzo (104,1 × 52,1 cm), The De Morgan Centre / Wightwick Manor (National Trust), Reino Unido. Pintura simbolista victoriana que muestra a una hechicera y sabia con túnica dorada mezclando un filtro amoroso en un matraz de vidrio, rodeada de libros de invocación y un gato negro familiar a sus pies, mientras a través de la ventana se divisan caballeros que acuden al castillo. https://www.demorgan.org.uk/collection/the-love-potion/" width="1085" height="1680">
+    <img src="imagenes/belline.png" alt="Edmond (Edmond Billaudot), Le Mage (Arcano I), ca. 1863–1870. Carta dibujada a mano en tinta para su propio uso de cartomante, publicada por Grimaud como Grand Tarot Belline. Un mago barbado de túnica y tocado a la egipcia, con un bastón en la mano, apunta hacia abajo junto a una piedra cúbica sobre la que hay una copa, una espada y una moneda. Arriba se lee «la volonté» y abajo un consejo: «Une ferme volonté et la foi en toi-même, guidées par la raison et l&#x27;amour de la justice, te conduiront au but que tu veux atteindre et te préserveront du péril du chemin»." width="726" height="1518">
+    <img src="imagenes/wirth.jpg" alt="Oswald Wirth, Le Bateleur (Arcano I), de Les 22 Arcanes du Tarot Kabbalistique, 1889. Bibliothèque nationale de France, Département des Estampes. Un joven de sombrero de ala ancha sostiene una varita en alto y apoya la otra mano sobre una mesa de cuatro patas con los cuatro palos: copa, espada y monedas. Abajo, el número 1, el nombre de la carta y la letra hebrea alef." width="910" height="1536">
+    <img src="imagenes/eusapia.png" alt="eusapia aplicando espiritismo con científicos" width="1254" height="859">
+    <img src="imagenes/houdin.jpeg" alt="Suspension aerienne du fils de Robert Houdin. Illustration for L&#x27;Illustration, Journal Universel, 16 October 1847." width="1170" height="810">
+    <img src="imagenes/bateleur.png" alt="Le Bateleur, Court de Gébelin, Monde primitif, vol. VIII (1781)" width="1024" height="1568">
+    <img src="buscador-magos/magos-img/03-mago-renacimiento-el-prestidigitador-bosch.jpg" alt="Hieronymus Bosch (El Bosco) o seguidor, El prestidigitador (L&#x27;Escamoteur / The Conjurer), ca. 1496–1502. Óleo sobre tabla, Musée municipal de Saint-Germain-en-Laye, Francia. Obra emblemática del Renacimiento flamenco que retrata el ilusionismo profano y callejero: un prestidigitador realiza el truco de manos con cubiletes y bolitas ante la muchedumbre asombrada, mientras un cómplice aprovecha la distracción del público para sustraer la bolsa de monedas a un espectador embelesado. https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_(follower)_-_The_Conjurer_(Mus%C3%A9e_Saint-Germain-en-Laye).jpg" width="1920" height="1573">
+    <img src="imagenes/juandowney.jpg" alt="Juan Downey Juan Downey in his studio on East 20th Street. (Courtesy Bermudez) https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/" width="1000" height="1375">
+    <img src="imagenes/mago.jpg" alt="Carta del tarot Rider-Waite con el número romano I." width="1108" height="1920" class="featured">
+    <img src="imagenes/pepito.jpg" alt="pepito paga doble" width="708" height="419">
+    <img src="imagenes/holmes.jpg" alt="elizabeth holmes posando con una cápsula de sangre" width="1462" height="1920">
+    <img src="buscador-magos/magos-img/15-mago-tarot-marsella-le-bateleur-conver.jpg" alt="Nicolas Conver, Le Bateleur (El Mago / Prestidigitador, Arcano Mayor I del Tarot de Marsella), 1760. Xilografía iluminada con plantilla a mano, Bibliothèque nationale de France (BnF), Département des Estampes et de la photographie, París. El arquetipo fundacional del mago en la tradición cartomántica europea premoderna: un juglar y prestidigitador callejero ataviado con sombrero en forma de lemniscata infinita sostiene una varita mágica ante su mesa de tres patas, donde despliega los implementos clásicos del ilusionismo popular y los cuatro palos esotéricos (dados, monedas, copas y cuchillo). https://gallica.bnf.fr/ark:/12148/btv1b10537494x" width="862" height="1535">
+    <img src="imagenes/alquimista-brueghel.jpg" alt="Pieter Brueghel el Joven (atribuido), El alquimista, según el dibujo de Pieter Bruegel el Viejo (1558). Óleo sobre tabla. Escena flamenca y satírica sobre la ruina que trae la búsqueda del oro: el alquimista, con la ropa hecha jirones, alimenta el fuego del horno rodeado de alambiques, crisoles y fuelles, mientras su mujer sacude un monedero vacío y los niños buscan comida en una alacena vacía. A la derecha, un erudito señala un libro abierto que sostiene la empresa; en la hoja clavada en la pared se lee &quot;Al ghemist&quot;, juego de palabras con &quot;todo perdido&quot; en flamenco. Al fondo, por la ventana, la familia es conducida al hospicio." width="2500" height="1750">
+    <img src="imagenes/faraday.jpg" alt="Michael Faraday realiza una demostración ante un público numeroso en una sala de conferencias victoriana." width="512" height="361">
+    <img src="buscador-magos/magos-img/28-mago-barroco-el-alquimista-david-teniers.jpg" alt="David Teniers el Joven, El alquimista en su laboratorio, ca. 1650. Óleo sobre lienzo (71 × 89 cm), Mauritshuis, La Haya (Inv. 261). Pintura representativa de la Edad de Oro holandesa y flamenca que plasma la figura del alquimista-filósofo trabajando con fuelles, alambiques, crisoles y gruesos volúmenes manuscritos en la búsqueda incesante de la transmutación de los metales. https://www.mauritshuis.nl/en/our-collection/artworks/261-the-alchemist/" width="1920" height="1420">
+    <img src="buscador-magos/magos-img/12-mago-renacimiento-maga-melissa-dosso-dossi.jpg" alt="Dosso Dossi (Giovanni di Niccolò de Lutero), Melissa (o Circe), ca. 1518–1531. Óleo sobre lienzo (176 × 174 cm), Galleria Borghese, Roma (Inv. 217). Pintura cumbre del Renacimiento ferrarense inspirada en el Orlando Furioso de Ludovico Ariosto: representa a la maga benevolente Melissa sentada dentro de un círculo mágico de protección decorado con símbolos astrológicos y cabalísticos. Con una antorcha encendida en la mano y una tablilla de conjuros a sus pies, disuelve los encantamientos de la hechicera Alcina para restituir a los caballeros petrificados o convertidos en árboles a su forma humana original. https://collezionegalleriaborghese.it/opere/melissa" width="1800" height="1810">
+    <img src="imagenes/bagatto.jpg" alt="The Magician card from a 15th-century tarot deck. Pierpont Morgan, Visconti Sforza" width="354" height="678">
+    <img src="buscador-magos/magos-img/65-mago-leaf-from-a-book-of-hours-adoration-of-the-magi-master-of-thomas-hoo-french.jpg" alt="Maestro de Thomas Hoo, Hoja de un Libro de Horas: Adoración de los Magos, c. 1440–50. Tinta, témpera y oro sobre vitela. Cleveland Museum of Art (2011.60), CC0. Bajo un establo de madera, María sostiene al Niño mientras tres reyes, en las tres edades del hombre, le ofrecen sus regalos; el más viejo, arrodillado, le tiende un cofre de oro en el que el Niño mete la mano. Arriba, la estrella lanza sus rayos dorados. Los márgenes se llenan de zarcillos, acantos y flores, y bajo la miniatura comienza el texto de la hora Sexta. https://clevelandart.org/art/2011.60" width="2436" height="3400">
+    <img src="imagenes/gottfried-video.jpg" alt="Gottfrid Svartholm frente a un rack de servidores. Fotograma (2:14) del video &quot;Gottfrid Svartholm Warg on Freedom of Speech 2007&quot;, subido a YouTube por Eric Duguay Hastey en 2013. https://youtu.be/q_IGSZaO0X8" width="640" height="360">
   </div>
+
+  <script type="application/json" id="textos">{"imagenes/heron.png": "Héron fait l’expérience de l’éolipyle devant les savants de l’École d’Alexandrie (Louis Figuier, 1867)\n\nHerón de Alejandría fue un proto científico griego del siglo primero, interesado en las propiedades del aire. Tenían un interés particular en los aspectos materiales de la investigación de las fuerzas de la Naturaleza, como de su utilidad y de su estética: \"Pues, por la unión del aire, la tierra, el fuego y el agua, y por el concurso de tres o cuatro principios elementales, se producen diversas combinaciones, algunas de las cuales satisfacen las necesidades más apremiantes de la vida humana, mientras que otras provocan asombro y alarma.\" (Woodcroft, 1; traducción propia). En su labor así, vemos una intención pedagógica sobre lo posible en la naturaleza, con artefactos que invocan la sensación de asombro.", "buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg": "La caída de Simón el Mago (Benozzo Gozzoli, ca. 1461–1462)\n\nSimón se dedica a la magia, y según se dice, intentó hacer acciones de charlatanería, apelando incluso a intentar convertirse en un Dios. Simón, de manera hereje, reinterpretó la Ley de Moisés \"Dios es fuego que arde y consume\", por el lema de Heráclito: \"el fuego es el principio de todas las cosas\". (de Roma, p. 114-7). Simón vulneró la Ley en su reinterpretación, que apelaba a un fuego castigador y destructor del mal. Su fuego es vital, es creación, movimiento y potencia:\n\n\"La parte manifiesta del fuego contiene en sí misma todas aquellas cosas visibles que se piensan o que se omiten por escondidas;\nla parte oculta contiene todo lo inteligible que se piensa y que escapa a los sentidos aunque se prescinda de pensarlo\" (de Roma, 119).\n\nEn la escena narrada por Marcelo, Simón anuncia (de manera transgresora) su ascensión. Sube a una torre alta en el Capitolio, coronado de laurel, y vuela sostenido por demonios. Pablo le dice a Pedro que a él le toca rezar y a Pedro mandar. Pedro conjura a los \"ángeles de Satanás\" para que lo suelten. Simón cae y \"se rompió el cuello y la cabeza\", y muere en el acto. Nerón acusa a los apóstoles de traidores (de Voragine, 1900).", "imagenes/varo.png": "El juglar (El mago) (Remedios Varo, 1956)\n\nEl mago de Remedios Varo aparece realizando juegos de manos y manipulando pequeños orbes luminosos, sobre un estrado con ruedas donde traslada también sus objetos. Aparece también un muro que cerca la plaza del resto del territorio. Aparece también un animal acompañando. La masa de espectadores está indiferenciada, homogeneizada, atenta a la provocación de la iluminación. Varo sigue el misticismo de Georgii Giurdzhiev, quien sugería que las personas vivían dormidas hasta que eran despertadas por medio de la iluminación (Barbiero, 2023). El mago, sus materiales y el asombro que provoca produce una especie de hipnosis inversa, según la cual la masa uniforme es sacada del letargo.", "buscador-magos/magos-img/31-mago-ilustracion-el-charlatan-pietro-longhi.jpg": "El charlatán (Pietro Longhi, 1757)\n\nÓleo sobre lienzo (62 × 50 cm).\n\nEl charlatán se encuentra sobre una mesa: un saltimbanco, que salta sobre el mobiliario para transformarlo en escenario. Sostiene un frasquito, un pequeño elemento de medicina que ofrece al público presente, quizá prometiendo alguna clase de cura milagrosa a un malestar. La composición de la pintura es extraña, ya que traslada el punctum hacia las espectadoras. De éstas, un grupo vestida de color participa asombrada, el otro, de vestimenta aristocrática, no se deja atraer. La palabra viene del italiano, que alude tanto a un oficio de vendedor legalizado en Venecia, con la característica de ser una actividad eminentemente performática para mejorar la comercialización. (Gentilcore, p. 7)", "buscador-magos/magos-img/44-mago-prerrafaelismo-pocion-amor-de-morgan.jpg": "La poción de amor (Evelyn De Morgan, 1903)\n\nDurante la ilustración, la alquimia fue separada de su aspecto esotérico y reemplazado por la química (Gannon, p. 57). A finales del siglo XIX, era habitual la producción de imágenes de hechiceras. Las mujeres aquí representadas eran leídas como brujas, cuyo potencial como independencia material e intelectual era capaz de amenazar al poder de los hombres (Gannon, 59.). En esta pintura, y al contrario de los otros alquimistas de esta serie, la creadora es autónoma, no ocupando ni un lugar secundario en la imagen ni estando al servicio de otro tutor. Erudita, posee grandes obras de la ciencia alquímica en su librero. Esto es producto también de una época donde mujeres salieron a la disputa de los espacios masculinos, siendo De Morgan partícipe de movimientos sufragistas (Gannon, p. 73).", "imagenes/belline.png": "Le Mage, Grand Tarot Belline (Edmond Billaudot, ca. 1863–1870)\n\nMazo dibujado a mano, en tinta, por el cartomante parisino Edmond Billaudot para su propio uso. Lo encontró Marcel Belline, otro cartomante que trabajaba en la misma calle donde había vivido Edmond, y se lo pasó a Grimaud para que lo comercializara. Belline donó los originales al Musée des Arts et Traditions populaires (Decker et al., 1996, p. 162). Una carta extra afirma que Napoleón III mandó llamar a Edmond a las Tullerías para conocer su futuro, y que Edmond le leyó las cartas con este mazo. El mazo es posterior a 1863 y, si la historia de Napoleón es cierta, anterior a 1870 (Decker et al., 1996, pp. 202–203). El bateleur es reemplazado por \"le Mage\", y la carta se titula \"la volonté\".\n\nEl mago es una figura barbada y con túnica, con un tocado similar a lo egipcio. Sostiene un bastón y apunta hacia abajo con la otra mano. La mesa ed una piedra cúbica, y sobre ella hay una espada, una moneda y una copa (Decker et al., 1996, p. 203). La carta además le habla a quien consulta: \"une ferme volonté et la foi en toi-même… te conduiront au but que tu veux atteindre\" (Una voluntad firme y la fe en tí mismo… te conducirán a la meta que quieres alcanzar). Este mago tiene virtud de consejero y es asociado a la voluntad.", "imagenes/wirth.jpg": "Le Bateleur, Les 22 Arcanes du Tarot Kabbalistique (Oswald Wirth, 1889)\n\nWirth era un suizo que comenzó como sanador por hipnosis y era masón desde 1884. Stanislas de Guaita lo introdujo en el ocultismo y le encargó cumplir el proyecto que Eliphas Lévi había dejado pendiente: \"restituir los veintidós Arcanos del Tarot a su pureza jeroglífica\". Wirth no sabía nada de tarot y siguió las instrucciones de De Guaita. El mazo tenía solo los 22 arcanos mayores y se publicó en una edición de 350 ejemplares \"para uso de los iniciados\". Fue el primer tarot ocultista publicado que no derivaba de Etteilla (Decker et al., 1996, p. 238). Cada carta lleva su número, su nombre y una letra hebrea, según la atribución de Lévi. En su ensayo para Papus, Wirth sostiene que los arcanos mayores son \"reproducciones desfiguradas de un modelo primitivo\"; Decker et al. ironizan que, a juzgar por la restitución de Wirth, la desfiguración fue sorprendentemente leve para tanto tiempo (Decker et al., 1996, p. 239).\n\nEl dibujo sigue de cerca al de Marsella, pero con cambios para acomodar las ideas ocultistas: por primera vez aparecen sobre la mesa los cuatro palos (Decker et al., 1996, p. 239), copa, espada, monedas y la varita en la mano. La mesa vuelve a tener tres patas y aparece la letra alef. A sus pies crece una flor, quizás un anticipo del follaje que rodea al mago de Rider-Waite. La carta de Wirth es la que media entre Conver y Rider-Waite.", "imagenes/eusapia.png": "Eusapia Palladino en una sesión con científicos (Enrico Morselli, 1908)\n\nEn Psicologia e spiritismo: Impressioni e note critiche sui fenomeni medianici di Eusapia Paladino.\n\nGiovanni Damiani, espiritista, conoció a Eusapia Palladino en Nápoles, lo que le sirvió para llevar la historia de la médium a la revista espiritualista *Human Nature* y poder reingresar el debate por el espiritualismo en la ciencia. Para Damiani, era la candidata perfecta para ser la gran médium que comprobarías las teorías espiritistas: \"sin experiencia, acostumbrada aparentemente a la obediencia, sin lazos familiares, totalmente cruda, pero instintivamente inteligente, y sobre todo capaz corporalmente\". Su plan fue abandonado, cuando en las sesiones de Sapia Palladino (su nuevo nombre), comenzaron a desaparecer relojes y billeteras (Ceglia y Leporiere, p. 447; traducción propia).\n\nPara Roberto Bracco, periodista escéptico que participó de las *seánces*, la sesión tiene una parte activa (la médium), una cooperativa (los creyentes que interpretan) y una pasiva (los espectadores), y todos son cómplices. Además aparece el \"cómplice consciente de la broma\": escépticos que movían cosas en la oscuridad para reírse y terminaban haciendo crecer su fama (Ceglia y Leporiere, p. 449). Bracco también era dramaturgo, y se maravillaba con la performatividad de la situación. \n\nFue estudiada por muchos personajes, mayoritariamente hombres. El físico Oliver Lodge la veía como un medio tecnológico, una caja negra. Así como los telégrafos operan de manera desconocida, pero se sabe que funcionan, cabe la posibilidad de que lo que logra conectar Paladino sea de una dimensión aún desconocida, sobrenatural, pero real (p. 462). Pierre Curie, esposo de Marie (quien descubrió la radioactividad), fue \"extremadamente entusiasta\" sobre Sapia, y consideraba que lo que ella hacía podía \"contribuir a romper la estructura de la física clásica, del mismo modo que lo había hecho la radioactividad\", incluso a pesar de haberla pillado en fragancia en los trucos que usaba para manipular objetos alrededor (p. 465).", "imagenes/houdin.jpeg": "Suspension aérienne du fils de Robert-Houdin (L'Illustration, 1847)\n\nJean-Eugène Robert-Houdin (1805–1871), relojero de Blois convertido en ilusionista, es conocido como el \"padre de la magia moderna\". Su proyecto fue sacar al mago de la feria, y presentarse de frac, en un salón elegante mostrando autómatas que él mismo construía (Jones, p. 12). En *Les secrets de la prestidigitation et de la magie* (1868) escribió que \"el ilusionista no es un juglar, sino un actor que interpreta el papel de un mago\" (Jones, p. 29; traducción propia). La magia queda encerrada en el teatro, un espacio acotado donde la incredulidad se suspende sin que nadie tenga que creer de verdad.\n\nLa imagen muestra una suspensión. Su hijo, dormido, flota horizontal sostenido solo por un bastón bajo el codo. Es la levitación de Simón el Mago, pero que termina en aplauso y no en muerte o castigo. Como en Faraday, la escena es una sala con público burgués y lo que se ofrece es una demostración. La ciencia y la industria eran centrales en la idea de masculinidad burguesa en la Francia del siglo XIX, y Robert-Houdin buscó aparecer más como inventor y hombre de ciencia que como artista (Jones, p. 30).\n\nSu autoridad tuvo un uso político. En 1856 el ejército francés lo llevó a Argelia para desacreditar a los marabouts, líderes religiosos que, según la inteligencia colonial, usaban trucos para ganarse la veneración del pueblo y encabezar la resistencia contra la ocupación (Jones, p. 27). Con un electroimán escondido bajo el escenario, dejaba a un hombre fuerte sin poder levantar una pequeña caja, y luego le hacía pasar una corriente eléctrica por el asa que lo botaba al suelo (Jones, p. 33). En Europa el mismo truco se presentaba como una caja de seguridad para guardar valores, pero en Argelia como un embrujo.", "imagenes/bateleur.png": "Le Bateleur, Monde primitif, vol. VIII (Antoine Court de Gébelin, 1781)\n\nEn el mazo de Court de Gébelin, el bateleur, o el jugador de cubiletes (prestidigitador), sostiene una vara con la que sería utilizado para engañar a los crédulos. (Decker et al., 1996, p. 70) En este punto, se basan en la mitología egipcia para acercar al personaje al ocultismo. La palabra tarocci italiana fue traducida como tarot al francés. Hubo autores (como de Mellet) que intentaron darle una etimología basada en el egipcio, con palabras inventadas (Decker et al., 1996, p. 68). \n\nEn esta versión, el mago mira fuera de la mesa de 4 patas, aunque se eleva más una de sus manos. Su sombrero parece acercarse a una lemniscata", "buscador-magos/magos-img/03-mago-renacimiento-el-prestidigitador-bosch.jpg": "El prestidigitador (Hieronymus Bosch y taller, ca. 1496–1525)\n\nÓleo sobre tabla, Musée municipal de Saint-Germain-en-Laye, Francia.\n \nEn la época de realización de este cuadro, la idea de perspectiva y de horizonte lineal ya se encontraba presente (Steyerl, p. 19). El mago representado se encuentra en un lugar público, una plaza cercada por un muro, y hace brotar de la boca de una espectadora una rana. La situación es aprovechada por un sujeto para robarle la valija. El mago aquí presente, figura realizando rituales similares a la misa como la comunión a través de la hostia. Este personaje es analizado no solo como un ataque a los locos y tontos que caen en estas trampas, sino como un \"hechizero cuyas performances parodian el rito central [o perspectiva única] de la iglesia católica\" (Hamburger, p. 22). El mago es un ser profano, que al encontrar contacto con lo oculto de manera desautorizada corresponde a una figura negativa asociada a lo diabólico, cuyo único propósito puede ser el engaño y la manipulación del prójimo.", "imagenes/juandowney.jpg": "Juan Downey en su taller de East 20th Street (cortesía Bermudez, ca. 1980)\n\n\"Si me dieran a elegir, escogería la total inacción para mi vida entera. No obstante, persisto en la actividad de construir esculturas electrónicas, porque:\n[...]\nHacen a la gente consciente de la enorme cantidad de distintos tipos de energía en el universo.\n[...]\nCrean la ilusión de que el público puede participar en la obra de arte. De hecho seguimos siendo espectadores perplejos por el orden que hace crecer y moverse al mundo, aunque hacemos ver que determinamos lo que nos ocurre.\n[...]\nEl arte tiene más interés en pensar sobre las experiencias de la gente que en producir objetos.\n[...]\nA veces producen una inversión de los fenómenos naturales […]\"\n\n(Estrada Zúñiga, 2015, p. 33)\n\nJuan Downey, arquitecto y artista electrónico chileno en su taller. En la parte de atrás se alcanza a ver la obra \"Vento Caldo / And Breaths Stuffy Air on Them\" (1970). Este trabajo consistía en una estructura del tamaño de un refrigerador que emitía un hálito cálido a la altura del \"pecho\", y que circulaba en las inauguraciones de las exposiciones. En realidad, como un turco mecánico, dentro de la estructura se encontraba el propio Downey, respirando.", "imagenes/mago.jpg": "El Mago, tarot Rider-Waite (Pamela Colman Smith, 1909)\n\nGrado 0 de este proyecto. Carta del tarot del mazo Raider Waite, ilustrado por Pamela Colman Smith. \n\nVisualmente, presenta a una persona de mirada serena, con una mesa adelante con materiales a su disposición. Mira hacia el frente, con mirada serena. Apunta hacia la tierra y hacia al cielo, lo que en la lógica platónica dualista parece querer conectar lo inmanente con lo trascendental. En ese sentido, es una figura límite, que se mueve y recorre los bordes. En su cabeza está la lemniscata, sugiriendo que su imaginación es la que le permite ampliar el campo de lo posible. Lo posible, bajo mi lectura, se encuentra siempre encerrado por la flora, donde surge mi hipótesis: la Naturaleza como espacio de lo posible, y la figura del mago como agente que rompe la barrera entre lo que sabemos y lo que aún no tenemos certezas. Es un trabajo no solo de sabiduría, sino de exploración material, ya que no parece tener claridad inmediata sobre lo que está haciendo, pero lo está mostrando. Esto, que en términos virtuosos se puede ver como un ejercicio pedagógico, se puede utilizar también como acto de confusión, manipulación y engaño.\n\nMediado desde el dibujo de Conver por \"Les 22 Arcanes du Tarot Kabbalistique\" (1889) Fue publicado luego de que Aleister revelara secretos de la hermética orden \"Golden Dawn\" al público general, lo que entusiasmó a Waite. Fue la primera baraja de éxito comercial en Gran Bretaña. A la ilustradora, Pamela Colman Smith se le pagó un pequeño monto por las ilustraciones y nunca recibió royalties (Decker y Dummett, 2002, p. 176). Waite reemplazó, por error, los oros en \"pentacles\", que en realidad quería aludir a \"pantacle\", o talismán. (Decker et al., 1996, p. 47)", "imagenes/pepito.jpg": "Juego de pepito paga doble (BioBioChile, 2011)\n\nhttps://www.biobiochile.cl/noticias/2011/06/01/bicrim-de-rancagua-detiene-a-banda-dedicada-a-practicar-juego-pepito-paga-doble.shtml\n\nEn la calle, un hombre mueve tres fichas sobre una caja forrada en rojo, y un círculo de gente se cierra a su alrededor. Contra la pared, la mesa vuelve a aparecer: es portátil, se arma y se desarma en segundos, y basta para convertir la vereda en escenario. El pepito paga doble es un chilenismo para el juego de los cubiletes, conocido como trile en España y *tre campanelle* en Italia. Consiste en adivinar bajo qué ficha está el \"monito\" o la \"ranita\" (Diccionario Chileno). La ranita es el mismo animal que, en el cuadro del Bosco, sale de la boca de la espectadora. Cinco siglos después, el truco de mesa en la plaza pública sigue siendo el mismo.\n\nEl juego no es de azar, sino una puesta en escena colectiva. Igual que en las sesiones de Eusapia, hay una parte activa (quien mueve las fichas), una cooperativa (los \"palos blancos\", cómplices que apuestan y ganan para que otros se animen) y una pasiva (los transeúntes). Están también quienes vigilan si viene la policía y quienes aprovechan la distracción para robar, igual que el ladrón de la bolsa en el Bosco (BioBioChile, 2011). Se le deja ganar a la víctima al comienzo y después pierde todo. Por eso el nombre es irónico: Pepito promete pagar doble, pero en un juego así nadie gana salvo él.\n\nA diferencia del mago o del charlatán, aquí no hay remedio que vender ni saber que mostrar: no queda nada del acto pedagógico, solo la confusión. Aun así, es una figura que circula. Aparece en el Paseo Ahumada (Chilevisión), en fiestas religiosas como la Candelaria de Copiapó o los peregrinajes a Yumbel, y hace poco \"cruzó el Atlántico\" hacia Roma (BioBioChile, 2026). El nombre también se usa como metáfora política del engaño (La Tercera; Desenfoque, 2026). No encontré bibliografía académica sobre él: su archivo es la crónica policial, la televisión y los diccionarios de uso.", "imagenes/holmes.jpg": "Elizabeth Holmes en la portada de Forbes (Forbes, 2014)\n\nLa imagen aparece en Forbes, revista norteamericana de negocios cuyo lema es \"la herramienta del capitalista\" (\"The Capitalist Tool\"). En 2012 sumaron un nuevo eslogan, \"Change the World\" (McClellan, 2012), pero en 2023 seguían presentándose como \"The Capitalist Tool\" cuando publicaron un pequeño brief donde se invitaba a crear campañas a agencias para invitar a los jóvenes a reconsiderar su percepción del capitalismo (Matlins, 2023). La apariencia de la revista (en este caso la mesa) participa también de la performatividad de los relatos que quiere construir.\n\nEn esta portada aparece Elizabeth Holmes sosteniendo una cápsula. Su proyecto de simplificar el proceso de toma de sangre y diagnóstico por medio de una máquina sencilla gracias a su empresa llegó a acumular una fortuna de USD $ 45000 millones.. En sus charlas, impostaba una voz más grave y se vestía de cuello de tortuga negro como Steve Jobs. A sus nuevos empleados, les regalaba una copia de \"El alquimista\" de Paulo Coelho (Dundes et al., 2019, p. 9). La máquina que construyó nunca funcionó realmente, y fue demandada y encarcelada en 2023 por fraude a inversionistas.\n\nHolmes también es una mujer que no solo cometió fraude y fue castigada por ello, sino que su figura parece \"irrumpir y apropiarse del poder de los hombres\", y su castigo la volvió blanco del schadenfreude, el acoso público y festivo de ver caer a alguien (Dundes et al., 2019, p. 12).", "buscador-magos/magos-img/15-mago-tarot-marsella-le-bateleur-conver.jpg": "Le Bateleur, Tarot de Marsella (Nicolas Conver, 1760)\n\nCarta utilizada como juego. En esta baraja se comenzó a incluir el nombre de los \"triunfos\". Si bien el origen era italiano, el tarot de Marsella fue el más conocido fuera de ese país. La baraja fue sinónimo de tarot mucho tiempo, y cualquier mención a las características de esta baraja así, es herencia de la tradición ocultista francesa, que le dio el salto del juego a lo místico (Decker et al., 1996, pp. 36–37)\n\nLa carta aparece con tres patas, con otra variedad de objetos sobre la mesa que el de Raider Waite. El sombrero se comienza a asemejar a la lemniscata", "imagenes/alquimista-brueghel.jpg": "El alquimista (Pieter Brueghel el Joven, según Pieter Bruegel el Viejo, 1558)\n\nImagen hecha inicialmente como grabado, cuyo colorido es atribuido al hijo. El alquimista está descentrado de la imagen, vestido de negro guiando por medio de la interpretación de textos, mientras alrededor sus asistentes intervienen y combinan materiales para lograr el objetivo que les hará millonarios. Una escena desenfrenada, donde una mujer ocupa el centro de la escena, padeciendo la quiebra producto de los experimentos del alquimista (Gannon, p. 67). A Brueghel se le ha atribuido erróneamente un componente místico y hermético en su pintura, pero nuevas lecturas han llevado a comprender que el pintor producía cuadros como comedia, para poder ser vendidos en los mercados de Amberes, y que fueran contemplados y apreciados por personas sin erudición (Gibson, p. 7).", "imagenes/faraday.jpg": "Professor Faraday lecturing at the Royal Institution before HRH Prince Albert, the Prince of Wales, and Prince Alfred (Alexander Blaikley, 1856)\n\n<https://commons.wikimedia.org/wiki/File:Faraday_lecture_at_Royal_Institution_1856.jpg>\n\nLa actitud es similar a la del mago, en la postura, la mesa, los materiales, rodeado esta vez por una multitud en vez de la naturaleza. La ciencia del siglo XIX, en tanto descubría, también requería Para Faraday, la oratoria era un espacio tan importante como el laboratorio, y era un arte que para amaestrarse requería el mismo nivel de dedicación, y sus experimentos tenían relación con conocer las leyes de la naturalza (Finnegan, 196). La aproximación de Faraday es conocida por ser experimental, y lo que dio el marco a las posteriores teorías de Maxwell, donde la producción de imágenes desde las líneas de movimiento de los materiales magnéticos fue fundamental para la teoría del campo magnético (Gooding, 111)", "buscador-magos/magos-img/28-mago-barroco-el-alquimista-david-teniers.jpg": "El alquimista en su laboratorio (David Teniers el Joven, ca. 1650)\n\nAl contrario del alquimista que se ve en Brueghel, el personaje acá se ve templado. Si bien son materiales similares que tiene a disposición, y está también en un lugar parecido a un laboratorio, el ambiente lúgubre habla de cautela y cuidado. La mirada nos lleva primero al sabio y viejo como figura protagónica, que al mismo tiempo, y con aspecto casi melancólico, lee, mezcla y guía, construyendo una versión del alquimista/transmutador/mago que conecta conocimiento, lo practica y lo enseña.", "buscador-magos/magos-img/12-mago-renacimiento-maga-melissa-dosso-dossi.jpg": "Melissa (o Circe) (Dosso Dossi, ca. 1518)\n\nÓleo sobre lienzo, Galleria Borghese, Roma. https://collezionegalleriaborghese.it/opere/melissa\n\nUna mujer sentada dentro de un círculo inscrito con signos, una antorcha en la mano y una tablilla a sus pies. Alrededor, un perro, una armadura vacía en el suelo y pequeñas figuras humanas atrapadas en los árboles. Es la misma escena del mago: alguien frente a sus materiales, en el borde entre lo que se ve y lo que se conjura. Lo que cambia es el nombre.\n\nDurante un tiempo el cuadro se catalogó como Circe, la hechicera que convierte a los hombres en animales, mostrando su aspecto virtual. Desde 1900 se lee como Melissa, la maga buena del *Orlando furioso* de Ariosto, que deshace los encantamientos de Alcina liberando a los caballeros de su padecimiento (Scanu). Según la lectura, tanto Circe como Melissa son transmutadoras, pero mientras la revisión actual la ve como una hechicera virtuosa servil al poder de su época, en el mito griego es una figura autónoma e independiente y que habita de manera no servil en la isla de Eea. Posterior a su encuentro con Odiseo, quien logró resistir su encantamiento gracias a la ayuda de los dioses, éste es entendido como un igual a ella y lo deja ir, y ella se mantiene en la isla sin ver disminuido su poder (Yarnall, p. 52). Pero Yarnall, además, propone una tercera alternativa, y que correspondería a Alcina, personaje que actúa de manera siniestra y su aparente bondad en el rostro es solo una máscara (p. 118). La imagen aquí opera como relación para intereses específicos.", "imagenes/bagatto.jpg": "Il Bagatto, tarot Visconti-Sforza (Bonifacio Bembo, atribuido, ca. 1450)\n\nEn Italia el tarocci fue concebido como un juego de cartas, y el bagato era la carta de menor rango, el primero de los Trump (triunfos), lo que después serían llamados arcanos mayores. No corresponde a un mago, sino que a un comerciante. Se le considera una carta de bajo valor (bagatela), y si bien se puede considerar un prestigitador, no alcanza el estatus de mago o magus que conseguiría en el ocultismo posterior. (Decker et al., 1996, p. 44). Aparece la mesa de tres patas, objetos en la mesa, las manos manipulando materiales, pero se le ve sentado, ensimismado, en contraste a otras imágenes.", "buscador-magos/magos-img/65-mago-leaf-from-a-book-of-hours-adoration-of-the-magi-master-of-thomas-hoo-french.jpg": "Adoración de los Magos, hoja de un Libro de Horas (Maestro de Thomas Hoo, ca. 1440–1450)\n\nEn la biblia, hubo una época donde los magos estaban del lado correcto y permitido. Los visitantes son magoi de oriente: son de tres edades distintas, llevan objetos distintos. Melchor (el más viejo) entrega una ofrenda de oro que el recién nacido Jesús no duda en revisar. Aparece la típica iconografía del nacimiento: José, el establo, la aureola, la estrella. Fue pintado en época similar a Simón el mago, lo que nos marca la tensión entre el mago sumiso, autorizado y guiado su sabiduría, y su capacidad de leer la fuerza natural a través de la estrella, y al hereje que debe ser castigado por intentar poseer la potencia de Dios.", "imagenes/gottfried-video.jpg": "Gottfrid Svartholm frente a un rack de servidores (fotograma de \"Gottfrid Svartholm Warg on Freedom of Speech 2007\", 2:14)\n\nGottfrid Svartholm, conocido como *anakata*, trabajó siempre con lo oculto, entendido como lo que está cerrado, protegido o privatizado detrás de un precio. Con The Pirate Bay puso a circular libremente películas, música y libros que la industria cobraba. Después entró a los servidores de Logica, que administraba datos del fisco sueco, y de CSC, que guardaba registros de la policía danesa. Por las dos cosas fue juzgado, en Suecia y en Dinamarca, y estuvo preso hasta 2015.\n\nComo Simón, su falta no fue tener el saber sino apropiárselo sin autorización. Simón quiso la potencia de Dios y Gottfrid el acceso que el mercado y el Estado reservan para sí. Ambos quedan del lado de la magia castigada, la que no pidió permiso. Burkart lo nombra junto a Julian Assange y Aaron Swartz como \"nuevos mártires\" hechos a partir de viejos héroes: el castigo \"apaga su chispa y sirve de advertencia para otros\" (Burkart, p. 146). El juicio a The Pirate Bay, que muchos suecos vieron como un juicio-espectáculo, terminó dándole al sitio un \"estatus mitológico\" en la tecnocultura (Burkart, p. 8)."}</script>
 
   <div class="modal" id="modal">
     <figure class="modal-figure">
@@ -71,75 +48,146 @@
   </div>
 
   <script>
+    // Mosaico justificado: cada imagen con su propia relación de aspecto, sin
+    // recortes, en filas de igual ancho que llenan la pantalla. Se prueban varios
+    // órdenes (siempre los mismos, con semilla fija) y cantidades de filas, y se
+    // queda la disposición que cubre más pantalla. La carta va al centro.
+    const GAP = 4;
+    const MARGEN = { arriba: 48, lados: 8, abajo: 8 };
+    const PRUEBAS = 400;
+
+    function aspecto(img) {
+      const w = img.naturalWidth || +img.getAttribute('width');
+      const h = img.naturalHeight || +img.getAttribute('height');
+      return w && h ? w / h : 1;
+    }
+
+    // PRNG con semilla: la disposición no cambia entre visitas.
+    function azar(semilla) {
+      return () => {
+        semilla = (semilla * 1664525 + 1013904223) >>> 0;
+        return semilla / 4294967296;
+      };
+    }
+
+    // Parte `ars` (en orden) en k filas con sumas de aspecto parecidas.
+    function particion(ars, k) {
+      const n = ars.length;
+      const pre = [0];
+      for (const a of ars) pre.push(pre[pre.length - 1] + a);
+      const meta = pre[n] / k;
+      const costo = Array.from({ length: k + 1 }, () => new Array(n + 1).fill(Infinity));
+      const corte = Array.from({ length: k + 1 }, () => new Array(n + 1).fill(0));
+      costo[0][0] = 0;
+      for (let f = 1; f <= k; f++)
+        for (let i = f; i <= n; i++)
+          for (let j = f - 1; j < i; j++) {
+            const c = costo[f - 1][j] + (pre[i] - pre[j] - meta) ** 2;
+            if (c < costo[f][i]) { costo[f][i] = c; corte[f][i] = j; }
+          }
+      const filas = [];
+      for (let f = k, i = n; f > 0; f--) {
+        const j = corte[f][i];
+        filas.unshift([j, i]);
+        i = j;
+      }
+      return filas;
+    }
+
+    // Tamaños de una disposición; devuelve también qué fracción de pantalla cubre.
+    function medir(ars, filas, W, H) {
+      const alturas = filas.map(([a, b]) => {
+        let suma = 0;
+        for (let i = a; i < b; i++) suma += ars[i];
+        return (W - GAP * (b - a - 1)) / suma;
+      });
+      const total = alturas.reduce((x, y) => x + y, 0) + GAP * (filas.length - 1);
+      const esc = Math.min(1, (H - GAP * (filas.length - 1)) / (total - GAP * (filas.length - 1)));
+      let area = 0;
+      filas.forEach(([a, b], f) => {
+        for (let i = a; i < b; i++) area += (alturas[f] * esc) ** 2 * ars[i];
+      });
+      return { alturas, esc, cubre: area / (W * H) };
+    }
+
     function updateMosaic() {
       const mosaic = document.getElementById('mosaic');
       if (!mosaic) return;
+      const todas = Array.from(mosaic.querySelectorAll('img'));
+      if (!todas.length) return;
+      const W = window.innerWidth - 2 * MARGEN.lados;
+      const H = window.innerHeight - MARGEN.arriba - MARGEN.abajo;
+      const carta = mosaic.querySelector('.featured');
+      const resto = todas.filter((img) => img !== carta);
 
-      const items = Array.from(mosaic.querySelectorAll('img'));
-      const count = items.length;
-      if (!count) return;
-
-      const w = window.innerWidth;
-      const h = window.innerHeight;
-
-      // Find the optimal number of columns and rows to fill the screen
-      // targeting a balanced cell aspect ratio (~1.2 - 1.4)
-      let bestCols = 1;
-      let bestRows = count;
-      let bestScore = Infinity;
-      const targetAspect = 1.33;
-
-      const hasFeatured = !!mosaic.querySelector('.featured');
-
-      for (let cols = 1; cols <= count; cols++) {
-        // La carta destacada ocupa 2 celdas por lado cuando columnas/filas son pares:
-        // hay que contarlas, o las imágenes sobrantes caen en una fila extra sin tamaño.
-        const cellsFor = r => count + (hasFeatured
-          ? (cols % 2 === 0 ? 2 : 1) * (r % 2 === 0 ? 2 : 1) - 1
-          : 0);
-        let rows = Math.ceil(count / cols);
-        while (cols * rows < cellsFor(rows)) rows++;
-        const cells = cellsFor(rows);
-        const cellW = w / cols;
-        const cellH = h / rows;
-        const aspect = cellW / cellH;
-
-        // Balance aspect ratio close to target and minimize empty slots
-        const aspectScore = Math.abs(Math.log(aspect / targetAspect));
-        const emptySlots = (cols * rows) - cells;
-        const emptyScore = (emptySlots / count) * 0.4;
-        const score = aspectScore + emptyScore;
-
-        if (score < bestScore) {
-          bestScore = score;
-          bestCols = cols;
-          bestRows = rows;
+      const rnd = azar(7);
+      let mejor = null;
+      for (let p = 0; p < PRUEBAS; p++) {
+        const orden = [...resto];
+        if (p > 0)
+          for (let i = orden.length - 1; i > 0; i--) {
+            const j = Math.floor(rnd() * (i + 1));
+            [orden[i], orden[j]] = [orden[j], orden[i]];
+          }
+        if (carta) orden.splice(Math.floor(rnd() * (orden.length + 1)), 0, carta);
+        const ars = orden.map(aspecto);
+        const ic = carta ? orden.indexOf(carta) : -1;
+        const kMax = Math.min(orden.length, 10);
+        for (let k = 1; k <= kMax; k++) {
+          const filas = particion(ars, k);
+          const m = medir(ars, filas, W, H);
+          // Puntaje: cuánta pantalla cubre, menos qué tan lejos del centro queda la carta.
+          let puntaje = m.cubre;
+          if (ic >= 0) {
+            const f = filas.findIndex(([a, b]) => ic >= a && ic < b);
+            const [a, b] = filas[f];
+            const h = m.alturas[f];
+            let x = 0, ancho = 0;
+            for (let i = a; i < b; i++) {
+              if (i < ic) x += h * ars[i] + GAP;
+              ancho += h * ars[i] + GAP;
+            }
+            let y = 0, alto = 0;
+            filas.forEach((_, g) => {
+              if (g < f) y += m.alturas[g] + GAP;
+              alto += m.alturas[g] + GAP;
+            });
+            const dx = (x + (h * ars[ic]) / 2) / ancho - 0.5;
+            const dy = (y + h / 2) / alto - 0.5;
+            puntaje -= 0.6 * Math.hypot(dx, dy);
+          }
+          if (!mejor || puntaje > mejor.puntaje) mejor = { orden, ars, filas, puntaje, ...m };
         }
       }
 
-      mosaic.style.gridTemplateColumns = `repeat(${bestCols}, minmax(0, 1fr))`;
-      mosaic.style.gridTemplateRows = `repeat(${bestRows}, minmax(0, 1fr))`;
-
-      // Keep the Rider-Waite Magician in the central grid cell.
-      items.forEach(item => {
-        item.style.gridColumn = '';
-        item.style.gridRow = '';
+      const { orden, ars, filas, alturas, esc } = mejor;
+      const altoTotal = alturas.reduce((x, y) => x + y * esc, 0) + GAP * (filas.length - 1);
+      let y = MARGEN.arriba + (H - altoTotal) / 2;
+      filas.forEach(([a, b], f) => {
+        const h = alturas[f] * esc;
+        let ancho = GAP * (b - a - 1);
+        for (let i = a; i < b; i++) ancho += h * ars[i];
+        let x = MARGEN.lados + (W - ancho) / 2;
+        for (let i = a; i < b; i++) {
+          const img = orden[i];
+          const w = h * ars[i];
+          Object.assign(img.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+          x += w + GAP;
+        }
+        y += h + GAP;
       });
-      const featured = mosaic.querySelector('.featured');
-      if (featured) {
-        const centerColumn = Math.ceil(bestCols / 2);
-        const centerRow = Math.ceil(bestRows / 2);
-        featured.style.gridColumn = bestCols % 2 === 0
-          ? `${centerColumn} / span 2`
-          : String(centerColumn);
-        featured.style.gridRow = bestRows % 2 === 0
-          ? `${centerRow} / span 2`
-          : String(centerRow);
-      }
+      window.ordenMosaico = orden;
+      mosaic.classList.add('listo');
     }
 
+    // Recalcular cuando llegue cada imagen (por si falta su tamaño en el HTML).
+    document.querySelectorAll('#mosaic img').forEach((img) => {
+      if (!img.getAttribute('width') && !img.complete) img.addEventListener('load', updateMosaic, { once: true });
+    });
+
     // Auto-update on resize
-    window.addEventListener('resize', updateMosaic);
+    let espera;
+    window.addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(updateMosaic, 120); });
 
     // Auto-update when DOM is ready
     window.addEventListener('DOMContentLoaded', updateMosaic);
@@ -151,37 +199,59 @@
       observer.observe(mosaicEl, { childList: true });
     }
 
-    // Modal interactions
+    // Modal: clic en una imagen la abre; flechas izquierda/derecha recorren
+    // las imágenes en el orden en que se ven; Escape o clic cierran.
     const modal = document.getElementById('modal');
     const modalImg = document.getElementById('modal-img');
     const modalCaption = document.getElementById('modal-caption');
+    const textos = JSON.parse(document.getElementById('textos')?.textContent || '{}');
+    const escapar = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    // Texto de la constelación (markdown); si no hay, la descripción.
+    function texto(img) {
+      const md = textos[img.getAttribute('src')];
+      if (md) return window.marked ? marked.parse(md) : '<p>' + escapar(md) + '</p>';
+      return img.alt ? '<p>' + escapar(img.alt) + '</p>' : '';
+    }
+    // El orden en que se ven: filas de arriba abajo, de izquierda a derecha.
+    const orden = () => window.ordenMosaico || Array.from(mosaicEl.querySelectorAll('img'));
+    let actual = null;
+
+    function mostrar(img) {
+      actual = img;
+      modalImg.src = img.getAttribute('src');
+      modalImg.alt = img.alt || '';
+      const contenido = texto(img);
+      modalCaption.innerHTML = contenido;
+      modalCaption.style.display = contenido ? 'block' : 'none';
+      modalCaption.scrollTop = 0;
+      modal.classList.add('active');
+    }
+
+    function cerrar() {
+      modal.classList.remove('active');
+      modalImg.src = '';
+      modalCaption.innerHTML = '';
+      actual = null;
+    }
+
+    function pasar(paso) {
+      const lista = orden();
+      const i = lista.indexOf(actual);
+      if (i < 0) return;
+      mostrar(lista[(i + paso + lista.length) % lista.length]);
+    }
 
     if (mosaicEl && modal && modalImg) {
       mosaicEl.addEventListener('click', (e) => {
-        const targetImg = e.target.closest('img');
-        if (targetImg) {
-          modalImg.src = targetImg.src;
-          modalImg.alt = targetImg.alt || '';
-          if (modalCaption) {
-            modalCaption.textContent = targetImg.alt || '';
-            modalCaption.style.display = targetImg.alt ? 'block' : 'none';
-          }
-          modal.classList.add('active');
-        }
+        const img = e.target.closest('img');
+        if (img) mostrar(img);
       });
-
-      modal.addEventListener('click', () => {
-        modal.classList.remove('active');
-        modalImg.src = '';
-        if (modalCaption) modalCaption.textContent = '';
-      });
-
+      modal.addEventListener('click', cerrar);
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('active')) {
-          modal.classList.remove('active');
-          modalImg.src = '';
-          if (modalCaption) modalCaption.textContent = '';
-        }
+        if (!modal.classList.contains('active')) return;
+        if (e.key === 'Escape') cerrar();
+        else if (e.key === 'ArrowRight') { e.preventDefault(); pasar(1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); pasar(-1); }
       });
     }
 

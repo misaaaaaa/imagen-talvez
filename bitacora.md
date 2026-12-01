@@ -1,5 +1,7 @@
 # Bitácora
 
+[Constelación](constelacion.html) · [Mosaico](index.html) · [Todas las imágenes](todas.html)
+
 Bitácora del curso dictado por Cynthia Shuffer en Doctorado Artes y Humanidades: "una imagen, tal vez. genealogías críticas fuera de norma".
 
 web con ejercicios de imágenes disponible en [https://misaaaaaa.github.io/imagen-talvez/](https://misaaaaaa.github.io/imagen-talvez/)

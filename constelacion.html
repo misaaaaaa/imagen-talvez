@@ -214,6 +214,65 @@
       border-radius: 50%;
     }
 
+    /* Bibliografía: enlace arriba a la derecha y popup simple. */
+    .derecha {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      z-index: 20;
+      display: flex;
+      gap: 6px;
+    }
+
+    .biblio-enlace {
+      padding: 6px 9px;
+      border: 0;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.7);
+      font: 14px/1.2 system-ui, sans-serif;
+      cursor: pointer;
+    }
+
+    a.biblio-enlace {
+      text-decoration: none;
+    }
+
+    .biblio-enlace:hover {
+      text-decoration: underline;
+    }
+
+    .biblio-popup {
+      position: fixed;
+      top: 48px;
+      right: 12px;
+      z-index: 20;
+      width: min(460px, calc(100vw - 24px));
+      max-height: 70vh;
+      overflow-y: auto;
+      padding: 14px 18px 18px;
+      color: #e0e0e0;
+      background: #0b0b0b;
+      border: 1px solid #444;
+      font: 13px/1.5 system-ui, sans-serif;
+    }
+
+    .biblio-popup h1 { font-size: 16px; color: #fff; margin-bottom: 4px; }
+    .biblio-popup h2 { font-size: 13px; color: #fff; margin: 14px 0 6px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .biblio-popup p { margin: 0 0 8px; padding-left: 1.5em; text-indent: -1.5em; overflow-wrap: anywhere; }
+    .biblio-popup ul { margin: 0 0 8px 1.2em; }
+    .biblio-popup a { color: #ccc; }
+
+    .biblio-cerrar {
+      position: sticky;
+      top: 0;
+      float: right;
+      border: 0;
+      color: #aaa;
+      background: transparent;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
     /* Diagrama topológico: solo quién se conecta con quién. */
     .topologia {
       position: fixed;
@@ -302,16 +361,22 @@
     const ORIGEN = "mago"; // toda constelación parte de la carta de Rider-Waite
 
     // Propuestas de constelación. "constelacion.md" es la de trabajo.
-    const PROPUESTAS = [
-      { id: "inicial", nombre: "Inicial", archivo: "constelacion.md" },
-      { id: "manos", nombre: "Manos (AI)", archivo: "constelaciones/manos.md" },
-      { id: "castigo", nombre: "Castigo (AI)", archivo: "constelaciones/castigo.md" },
-      { id: "genero", nombre: "Género (AI)", archivo: "constelaciones/genero.md" },
-      { id: "virtud", nombre: "Virtud y vicio (AI)", archivo: "constelaciones/virtud.md" },
-      { id: "aparecer", nombre: "Contra la línea (AI)", archivo: "constelaciones/aparecer.md" },
-      { id: "mesa", nombre: "Mesa (AI)", archivo: "constelaciones/mesa.md" },
-      { id: "todas", nombre: "Todas", archivo: "constelaciones/todas.md" },
+    // `oculta`: no aparece, no se carga y no se puede abrir (ni por #enlace).
+    // Las hechas con AI están ocultas, y también "Todas", que las superpone.
+    const TODAS_LAS_PROPUESTAS = [
+      { id: "inicial", nombre: "Constelación", archivo: "constelacion.md" },
+      { id: "manos", nombre: "Manos (AI)", archivo: "constelaciones/manos.md", oculta: true },
+      { id: "castigo", nombre: "Castigo (AI)", archivo: "constelaciones/castigo.md", oculta: true },
+      { id: "genero", nombre: "Género (AI)", archivo: "constelaciones/genero.md", oculta: true },
+      { id: "virtud", nombre: "Virtud y vicio (AI)", archivo: "constelaciones/virtud.md", oculta: true },
+      { id: "aparecer", nombre: "Contra la línea (AI)", archivo: "constelaciones/aparecer.md", oculta: true },
+      { id: "mesa", nombre: "Mesa (AI)", archivo: "constelaciones/mesa.md", oculta: true },
+      { id: "todas", nombre: "Todas", archivo: "constelaciones/todas.md", oculta: true },
     ];
+    const PROPUESTAS = TODAS_LAS_PROPUESTAS.filter((q) => !q.oculta);
+
+    const TEXTOS_EN_CONEXIONES = false; // los textos de las conexiones, ocultos
+    const PUNTAS_DE_FLECHA = false; // por ahora todas las líneas son planas
 
     // Color de cada mirada en la constelación que las superpone.
     const COLORES = {
@@ -398,7 +463,7 @@
     // grupos se buscan en imagenes.md.
     function parsear(md, catalogo) {
       let posiciones = {};
-      const pc = md.match(/<!--\s*posiciones:\s*([\s\S]*?)-->/);
+      const pc = md.match(/<[!]--\s*posiciones:\s*([\s\S]*?)-->/);
       if (pc) try { posiciones = JSON.parse(pc[1]); } catch {}
       md = md.replace(/<[!]--[\s\S]*?-->/g, "");
       const preambulo = md.split(/^## /m)[0];
@@ -685,19 +750,34 @@
     // Desvío del arco (fracción del largo, en el punto medio): apenas se arquea.
     const formaAleatoria = () => (Math.random() * 2 - 1) * CURVA;
 
-    // Una línea por cada tag que comparten los extremos (al menos una). Las
-    // líneas forman un haz: salen juntas de cada extremo (donde va la flecha),
-    // se abren y vuelven a juntarse.
-    const SEPARACION_LINEAS = 4; // px entre líneas en la parte abierta del haz
-    const TRAMO_COMUN = 22; // px junto a cada extremo en que van todas juntas
-    const APERTURA = 0.14; // fracción del largo que tarda el haz en abrirse
+    // Una línea por cada tag que comparten los extremos (al menos una). Van
+    // paralelas de borde a borde, sin juntarse en los extremos.
+    const SEPARACION_LINEAS = 4; // px entre líneas paralelas
 
-    // Puntos de una línea del haz, corrida `k` px de la central.
-    function haz(arco, k, d) {
-      const e = Math.min(TRAMO_COMUN / d, 0.18);
-      const a = Math.min(APERTURA, 0.45 - e);
-      const p = (t, k) => ({ t, off: arco * 4 * t * (1 - t) + k / d });
-      return [p(e, 0), p(e + a, k), p(0.5, k), p(1 - e - a, k), p(1 - e, 0)];
+    const centroDe = (n) => ({
+      x: n.internals.positionAbsolute.x + n.measured.width / 2,
+      y: n.internals.positionAbsolute.y + n.measured.height / 2,
+    });
+
+    // Donde sale del nodo un rayo que parte de `a` (dentro) en dirección `u`
+    // (unitaria): borde del círculo o del rectángulo.
+    function salida(nodo, a, u) {
+      const c = centroDe(nodo);
+      const rx = a.x - c.x;
+      const ry = a.y - c.y;
+      let t;
+      if (nodo.data?.forma === "original") {
+        const w = nodo.measured.width / 2;
+        const h = nodo.measured.height / 2;
+        const tx = u.x ? ((Math.sign(u.x) * w - rx) / u.x) : Infinity;
+        const ty = u.y ? ((Math.sign(u.y) * h - ry) / u.y) : Infinity;
+        t = Math.min(tx, ty);
+      } else {
+        const r = nodo.measured.width / 2;
+        const b = rx * u.x + ry * u.y;
+        t = -b + Math.sqrt(Math.max(0, b * b - (rx * rx + ry * ry - r * r)));
+      }
+      return { x: a.x + u.x * t, y: a.y + u.y * t };
     }
 
     // Curva suave (Catmull-Rom convertida a bézier cúbico) por todos los puntos.
@@ -740,50 +820,36 @@
       return [path, mid("x"), mid("y")];
     }
 
-    // Punto del borde del círculo `nodo` en dirección a `otro`.
-    function borde(nodo, otro) {
-      const centro = (n) => ({
-        x: n.internals.positionAbsolute.x + n.measured.width / 2,
-        y: n.internals.positionAbsolute.y + n.measured.height / 2,
-      });
-      const a = centro(nodo);
-      const b = centro(otro);
-      const dx = b.x - a.x;
-      const dy = b.y - a.y;
-      if (nodo.data?.forma === "original") {
-        const k = Math.min(nodo.measured.width / 2 / (Math.abs(dx) || 1e-9), nodo.measured.height / 2 / (Math.abs(dy) || 1e-9));
-        return { x: a.x + dx * k, y: a.y + dy * k };
-      }
-      const r = nodo.measured.width / 2;
-      const d = Math.hypot(dx, dy) || 1;
-      return { x: a.x + (dx / d) * r, y: a.y + (dy / d) * r };
-    }
-
     function Arista({ id, source, target, markerStart, markerEnd, label, style, data }) {
       const [forma] = useState(formaAleatoria);
       const s = useInternalNode(source);
       const t = useInternalNode(target);
       if (!s?.measured?.width || !t?.measured?.width) return null;
-      const p1 = borde(s, t);
-      const p2 = borde(t, s);
-      // La central es la arista (flechas, texto y clic); las demás solo se dibujan.
+      const c1 = centroDe(s);
+      const c2 = centroDe(t);
+      const d = Math.hypot(c2.x - c1.x, c2.y - c1.y) || 1;
+      const u = { x: (c2.x - c1.x) / d, y: (c2.y - c1.y) / d };
+      const nrm = { x: -u.y, y: u.x };
       const n = Math.max(1, data?.comunes ?? 0);
-      const d = Math.hypot(p2.x - p1.x, p2.y - p1.y) || 1;
-      const [path, lx, ly] = curva(p1, p2, haz(forma, 0, d));
-      const paralelas = [];
+      const lineas = [];
       for (let i = 0; i < n; i++) {
         const k = (i - (n - 1) / 2) * SEPARACION_LINEAS;
-        if (Math.abs(k) < 1e-6) continue;
-        paralelas.push(curva(p1, p2, haz(forma, k, d))[0]);
+        const a1 = { x: c1.x + nrm.x * k, y: c1.y + nrm.y * k };
+        const a2 = { x: c2.x + nrm.x * k, y: c2.y + nrm.y * k };
+        lineas.push(curva(salida(s, a1, u), salida(t, a2, { x: -u.x, y: -u.y }), [{ t: 0.5, off: forma }]));
       }
-      const ancho = style?.strokeWidth ?? 1;
-      const estilo = { ...style, strokeWidth: ancho };
-      // Con n par no hay línea en el centro: la arista va invisible por el medio.
-      const central = n % 2 ? estilo : { ...estilo, strokeOpacity: 0 };
+      const [path, lx, ly] = lineas[Math.floor((n - 1) / 2)];
+      const estilo = { ...style, strokeWidth: style?.strokeWidth ?? 1 };
       return html`
-        ${paralelas.map((d, i) => html`<path key=${i} d=${d} className="react-flow__edge-path" style=${estilo} fill="none" />`)}
-        <${BaseEdge} id=${id} path=${path} markerStart=${markerStart} markerEnd=${markerEnd} style=${central} />
-        ${label && !data?.sinTexto && html`
+        ${lineas.map(([d], i) => html`<path key=${i} d=${d} className="react-flow__edge-path" style=${estilo} fill="none" />`)}
+        <${BaseEdge}
+          id=${id}
+          path=${path}
+          markerStart=${PUNTAS_DE_FLECHA ? markerStart : undefined}
+          markerEnd=${PUNTAS_DE_FLECHA ? markerEnd : undefined}
+          style=${{ ...estilo, strokeOpacity: 0 }}
+        />
+        ${TEXTOS_EN_CONEXIONES && label && !data?.sinTexto && html`
           <${EdgeLabelRenderer}>
             <div
               className="arista-texto"
@@ -1005,6 +1071,32 @@
       `;
     }
 
+    // --- Bibliografía ---
+
+    function Bibliografia() {
+      const [abierta, setAbierta] = useState(false);
+      const [md, setMd] = useState(null);
+      const abrir = () => {
+        setAbierta(!abierta);
+        if (md === null)
+          fetch("bibliografia.md", { cache: "no-store" })
+            .then((r) => (r.ok ? r.text() : "No se encontró bibliografia.md"))
+            .then(setMd);
+      };
+      return html`
+        <div className="derecha">
+          <a className="biblio-enlace" href="bitacora.html">Bitácora</a>
+          <button type="button" className="biblio-enlace" onClick=${abrir}>Bibliografía</button>
+        </div>
+        ${abierta && html`
+          <div className="biblio-popup" role="dialog" aria-label="Bibliografía">
+            <button type="button" className="biblio-cerrar" aria-label="Cerrar" onClick=${() => setAbierta(false)}>×</button>
+            <div dangerouslySetInnerHTML=${{ __html: md === null ? "Cargando…" : marked.parse(md) }} />
+          </div>
+        `}
+      `;
+    }
+
     // --- Modal ---
 
     const modal = document.getElementById("modal");
@@ -1082,10 +1174,6 @@
         setNodes(nodos(propuestas[nuevo], false));
         setN(n + 1);
       };
-      const otra = () => {
-        setNodes(nodos(p, true));
-        setN(n + 1);
-      };
 
       // En la superposición: color por mirada; con una mirada en foco, el resto
       // se apaga y solo ella muestra sus textos.
@@ -1108,7 +1196,6 @@
         ${foco && html`<style>${".lienzo .burbuja:not(.m-" + foco + "):not(.origen) { opacity: 0.15; }"}</style>`}
         <nav className="controles">
           <a href="index.html">Mosaico</a>
-          <a href="bitacora.html">Bitácora</a>
           <span className="sep"></span>
           ${PROPUESTAS.map(
             (q) => html`
@@ -1121,7 +1208,6 @@
             `
           )}
           <span className="sep"></span>
-          <button type="button" onClick=${otra}>Otra disposición</button>
           ${p.lectura && html`
             <button type="button" onClick=${() => setVerLectura(!verLectura)}>
               ${verLectura ? "Ocultar lectura" : "Lectura"}
@@ -1132,6 +1218,7 @@
           <${Diagrama} key=${id + "-" + n + "-" + verLectura} nodes=${nodes} edges=${edges} sel=${sel} setSel=${setSel} />
         </div>
         <${Topologia} items=${p.items} edges=${edges} sel=${sel} setSel=${setSel} />
+        <${Bibliografia} />
         ${p.lectura && verLectura && html`
           <aside className="lectura">
             ${p.titulo && html`<h2>${p.titulo}</h2>`}

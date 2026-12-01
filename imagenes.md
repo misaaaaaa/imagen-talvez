@@ -18,7 +18,7 @@ fecha: 1856
 
 *tarot* *s-xx* *mesa* *cosas* *manos*
 
-fecha: 1910
+fecha: 1909
 
 ## mago-faraday
 
@@ -64,7 +64,7 @@ fecha: 1910
 
 *s-xxi* *s-xx* *charlatan* *mesa* *cosas* *vicioso* *manos* *circulo* *pared* *mercado*
 
-fecha: ca. 2000
+fecha: S. XX - XXI
 
 ## prestidigitador
 
@@ -148,7 +148,7 @@ fecha: 1760
 
 ![Benozzo Gozzoli, La caída de Simón el Mago (The Fall of Simon Magus), 1461–1462. Temple y oro sobre tabla de álamo (24 × 35,5 cm), Royal Collection Trust, Reino Unido (RCIN 403372). Tabla de la predela del retablo de la Compañía de la Purificación de Florencia: narra el enfrentamiento legendario en Roma entre los apóstoles Pedro y Pablo y el mago samaritano Simón el Mago, quien intentó demostrar su poder sobrenatural elevándose por los aires con ayuda de demonios antes de precipitarse al vacío ante el emperador Nerón. https://www.rct.uk/collection/403372/the-fall-of-simon-magus](./buscador-magos/magos-img/25-mago-medieval-caida-simon-mago-benozzo-gozzoli.jpg)
 
-*s-xv* *transgresor* *sobrenatural* *2plano* *mito* *charlatan* *biblia* *pared*
+*s-xv* *transgresor* *sobrenatural* *2plano* *mito* *charlatan* *biblia* *pared* *espectaculo*
 
 fecha: 1461
 
@@ -270,9 +270,11 @@ fecha: ca. 1980
 
 ## gottfrid
 
-![Gottfrid Svartholm, one of the co-founders of the pirate bay website, at his work station ](./imagenes/gottfrid.webp)
+![Gottfrid Svartholm frente a un rack de servidores. Fotograma (2:14) del video "Gottfrid Svartholm Warg on Freedom of Speech 2007", subido a YouTube por Eric Duguay Hastey en 2013. https://youtu.be/q_IGSZaO0X8](./imagenes/gottfried-video.jpg)
 
-*s-xxi* *hacker* *mesa*
+*s-xxi* *hacker* *mesa* *cosas* *educacion* *libro*
+
+fecha: 2007
 
 ## heron
 
@@ -364,7 +366,7 @@ fecha: S. XX-XXI
 
 ![elizabeth holmes posando con una cápsula de sangre](./imagenes/holmes.jpg)
 
-*mujer* *cosas* *charlatan* *mercado* *libro* *ciencia* *manos* 
+*mujer* *cosas* *charlatan* *mercado* *libro* *ciencia* *manos* *vicioso* 
 
 fecha: 2014
 
@@ -372,7 +374,7 @@ fecha: 2014
 
 ![eusapia aplicando espiritismo con científicos](./imagenes/eusapia.png)
 
-*mujer* *mesa* *asombro* *ciencia* *charlatan* *sobrenatural* *ocultismo* *manos* *cosas*
+*mujer* *mesa* *asombro* *ciencia* *charlatan* *sobrenatural* *ocultismo* *manos* *cosas* *hacker*
 
 fecha: 1908
 
@@ -394,9 +396,9 @@ fecha: 1847
 
 ![The Magician card from a 15th-century tarot deck. Pierpont Morgan, Visconti Sforza](./imagenes/bagatto.jpg)
 
-*s-xvi* *charlatan* *tarot* *cosas* *mesa* *manos* *mercado*
+*s-xv* *charlatan* *tarot* *cosas* *mesa* *manos* *mercado*
 
-fecha: S. XVI
+fecha: ca. 1450
 
 ## le-bateleur
 
@@ -434,6 +436,6 @@ fecha: 1558
 
 ![Maestro de Thomas Hoo, Hoja de un Libro de Horas: Adoración de los Magos, c. 1440–50. Tinta, témpera y oro sobre vitela. Cleveland Museum of Art (2011.60), CC0. Bajo un establo de madera, María sostiene al Niño mientras tres reyes, en las tres edades del hombre, le ofrecen sus regalos; el más viejo, arrodillado, le tiende un cofre de oro en el que el Niño mete la mano. Arriba, la estrella lanza sus rayos dorados. Los márgenes se llenan de zarcillos, acantos y flores, y bajo la miniatura comienza el texto de la hora Sexta. https://clevelandart.org/art/2011.60](./buscador-magos/magos-img/65-mago-leaf-from-a-book-of-hours-adoration-of-the-magi-master-of-thomas-hoo-french.jpg)
 
-*s-xv* *biblia* *oriente* *cosas* *manos* *libro*
+*s-xv* *biblia* *oriente* *cosas* *manos* *libro* *mito*
 
 fecha: ca. 1440–1450

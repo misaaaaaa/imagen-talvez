@@ -54,6 +54,44 @@ body {
   text-decoration: underline;
 }
 
+/* Barra de enlaces de los mosaicos (index.html y todas.html). */
+.nav-mosaico {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  display: flex;
+  gap: 6px;
+}
+
+.nav-mosaico a {
+  padding: 6px 9px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.7);
+  font: 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.nav-mosaico a:hover {
+  text-decoration: underline;
+}
+
+/* Mosaico justificado (index.html): posiciones y tamaños los calcula el script. */
+.mosaic.justificado {
+  display: block;
+  position: relative;
+}
+
+.mosaic.justificado img {
+  position: absolute;
+  object-fit: contain;
+  opacity: 0;
+}
+
+.mosaic.justificado.listo img {
+  opacity: 1;
+}
+
 .mosaic img:hover {
   opacity: 0.85;
 }
@@ -115,6 +153,16 @@ body {
   cursor: default;
 }
 
+
+/* Textos de la constelación (markdown) y referencias en el modal. */
+.modal-figure figcaption p + p {
+  margin-top: 0.7em;
+}
+
+.modal-figure figcaption a {
+  color: #bbb;
+  overflow-wrap: anywhere;
+}
 
 /* pantalla ancha: imagen a la izquierda, texto a la derecha con todo el alto */
 @media (min-width: 900px) {
