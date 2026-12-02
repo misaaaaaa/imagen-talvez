@@ -104,9 +104,9 @@ La carta aparece con tres patas, con otra variedad de objetos sobre la mesa que 
 
 Le Mage, Grand Tarot Belline (Edmond Billaudot, ca. 1863–1870)
 
-Mazo dibujado a mano, en tinta, por el cartomante parisino Edmond Billaudot para su propio uso. Lo encontró Marcel Belline, otro cartomante que trabajaba en la misma calle donde había vivido Edmond, y se lo pasó a Grimaud para que lo comercializara. Belline donó los originales al Musée des Arts et Traditions populaires (Decker et al., 1996, p. 162). Una carta extra afirma que Napoleón III mandó llamar a Edmond a las Tullerías para conocer su futuro, y que Edmond le leyó las cartas con este mazo. El mazo es posterior a 1863 y, si la historia de Napoleón es cierta, anterior a 1870 (Decker et al., 1996, pp. 202–203). El bateleur es reemplazado por "le Mage", y la carta se titula "la volonté".
+Mazo dibujado a mano, en tinta, por el cartomante parisino Edmond Billaudot para su propio uso. Lo encontró Marcel Belline, otro cartomante que trabajaba en la misma calle donde había vivido Edmond, y se lo pasó a Grimaud para que lo comercializara. Belline donó los originales al Musée des Arts et Traditions populaires (Decker et al., 1996, p. 162). Una carta extra afirma que Napoleón III mandó llamar a Edmond a las Tullerías para conocer su futuro, y que Edmond le leyó las cartas con este mazo. El bateleur es reemplazado por "le Mage", y la carta se titula "la volonté".
 
-El mago es una figura barbada y con túnica, con un tocado similar a lo egipcio. Sostiene un bastón y apunta hacia abajo con la otra mano. La mesa ed una piedra cúbica, y sobre ella hay una espada, una moneda y una copa (Decker et al., 1996, p. 203). La carta además le habla a quien consulta: "une ferme volonté et la foi en toi-même… te conduiront au but que tu veux atteindre" (Una voluntad firme y la fe en tí mismo… te conducirán a la meta que quieres alcanzar). Este mago tiene virtud de consejero y es asociado a la voluntad.
+El mago es una figura barbada y con túnica, con un tocado similar a lo egipcio. Sostiene un bastón y apunta hacia abajo con la otra mano. La mesa es una piedra cúbica, y sobre ella hay una espada, una moneda y una copa (Decker et al., 1996, p. 203). La carta además le habla a quien consulta: "une ferme volonté et la foi en toi-même… te conduiront au but que tu veux atteindre" (Una voluntad firme y la fe en tí mismo… te conducirán a la meta que quieres alcanzar). Este mago tiene virtud de consejero y es asociado a la voluntad.
 
 ## wirth
 
@@ -114,17 +114,15 @@ El mago es una figura barbada y con túnica, con un tocado similar a lo egipcio.
 
 Le Bateleur, Les 22 Arcanes du Tarot Kabbalistique (Oswald Wirth, 1889)
 
-Wirth era un suizo que comenzó como sanador por hipnosis y era masón desde 1884. Stanislas de Guaita lo introdujo en el ocultismo y le encargó cumplir el proyecto que Eliphas Lévi había dejado pendiente: "restituir los veintidós Arcanos del Tarot a su pureza jeroglífica". Wirth no sabía nada de tarot y siguió las instrucciones de De Guaita. El mazo tenía solo los 22 arcanos mayores y se publicó en una edición de 350 ejemplares "para uso de los iniciados". Fue el primer tarot ocultista publicado que no derivaba de Etteilla (Decker et al., 1996, p. 238). Cada carta lleva su número, su nombre y una letra hebrea, según la atribución de Lévi. En su ensayo para Papus, Wirth sostiene que los arcanos mayores son "reproducciones desfiguradas de un modelo primitivo"; Decker et al. ironizan que, a juzgar por la restitución de Wirth, la desfiguración fue sorprendentemente leve para tanto tiempo (Decker et al., 1996, p. 239).
+Wirth, suizo, comenzó como sanador por hipnosis y era masón desde 1884. Stanislas de Guaita lo introdujo en el ocultismo y le encargó cumplir el proyecto que Eliphas Lévi había dejado pendiente: "restituir los veintidós Arcanos del Tarot a su pureza jeroglífica". Wirth no sabía nada de tarot y siguió las instrucciones de De Guaita. El mazo tenía solo los 22 arcanos mayores y se publicó en una edición de 350 ejemplares "para uso de los iniciados". Fue el primer tarot ocultista publicado que no derivaba de Etteilla (Decker et al., 1996, p. 238). Cada carta lleva su número, su nombre y una letra hebrea, según la atribución de Lévi. En su ensayo para Papus, Wirth sostiene que los arcanos mayores son "reproducciones desfiguradas de un modelo primitivo"; Decker et al. ironizan que, a juzgar por la restitución de Wirth, la desfiguración fue sorprendentemente leve para tanto tiempo (1996, p. 239).
 
-El dibujo sigue de cerca al de Marsella, pero con cambios para acomodar las ideas ocultistas: por primera vez aparecen sobre la mesa los cuatro palos (Decker et al., 1996, p. 239), copa, espada, monedas y la varita en la mano. La mesa vuelve a tener tres patas y aparece la letra alef. A sus pies crece una flor, quizás un anticipo del follaje que rodea al mago de Rider-Waite. La carta de Wirth es la que media entre Conver y Rider-Waite.
+El dibujo sigue de cerca al de Marsella, pero con cambios para acomodar las ideas ocultistas: por primera vez aparecen sobre la mesa los cuatro palos (Decker et al., 1996, p. 239), copa, espada, monedas y la varita en la mano. La mesa vuelve a tener tres patas y aparece la letra alef. A sus pies crece una flor, quizás un anticipo del follaje que rodea al mago de Raider-Waite. La carta de Wirth es la que media entre Conver y Raider-Waite.
 
 ## faraday
 
 ![Michael Faraday realiza una demostración ante un público numeroso en una sala de conferencias victoriana.](./imagenes/faraday.jpg)
 
 Professor Faraday lecturing at the Royal Institution before HRH Prince Albert, the Prince of Wales, and Prince Alfred (Alexander Blaikley, 1856)
-
-<https://commons.wikimedia.org/wiki/File:Faraday_lecture_at_Royal_Institution_1856.jpg>
 
 La actitud es similar a la del mago, en la postura, la mesa, los materiales, rodeado esta vez por una multitud en vez de la naturaleza. La ciencia del siglo XIX, en tanto descubría, también requería Para Faraday, la oratoria era un espacio tan importante como el laboratorio, y era un arte que para amaestrarse requería el mismo nivel de dedicación, y sus experimentos tenían relación con conocer las leyes de la naturalza (Finnegan, 196). La aproximación de Faraday es conocida por ser experimental, y lo que dio el marco a las posteriores teorías de Maxwell, donde la producción de imágenes desde las líneas de movimiento de los materiales magnéticos fue fundamental para la teoría del campo magnético (Gooding, 111)
 
@@ -133,8 +131,6 @@ La actitud es similar a la del mago, en la postura, la mesa, los materiales, rod
 ![Hieronymus Bosch (El Bosco) y taller, El prestidigitador (L'Escamoteur / The Conjurer), ca. 1496–1525. Óleo sobre tabla de roble (53 × 65 cm), Musée municipal Ducastel-Vera, Saint-Germain-en-Laye, Francia. Obra emblemática del Renacimiento flamenco que retrata el ilusionismo profano y callejero: un prestidigitador realiza el truco de manos con cubiletes y bolitas ante la muchedumbre asombrada, mientras un cómplice aprovecha la distracción del público para sustraer la bolsa de monedas a un espectador embelesado. https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_(follower)_-_The_Conjurer_(Mus%C3%A9e_Saint-Germain-en-Laye).jpg](./buscador-magos/magos-img/03-mago-renacimiento-el-prestidigitador-bosch.jpg)
 
 El prestidigitador (Hieronymus Bosch y taller, ca. 1496–1525)
-
-Óleo sobre tabla, Musée municipal de Saint-Germain-en-Laye, Francia.
  
 En la época de realización de este cuadro, la idea de perspectiva y de horizonte lineal ya se encontraba presente (Steyerl, p. 19). El mago representado se encuentra en un lugar público, una plaza cercada por un muro, y hace brotar de la boca de una espectadora una rana. La situación es aprovechada por un sujeto para robarle la valija. El mago aquí presente, figura realizando rituales similares a la misa como la comunión a través de la hostia. Este personaje es analizado no solo como un ataque a los locos y tontos que caen en estas trampas, sino como un "hechizero cuyas performances parodian el rito central [o perspectiva única] de la iglesia católica" (Hamburger, p. 22). El mago es un ser profano, que al encontrar contacto con lo oculto de manera desautorizada corresponde a una figura negativa asociada a lo diabólico, cuyo único propósito puede ser el engaño y la manipulación del prójimo.
 
@@ -144,13 +140,11 @@ En la época de realización de este cuadro, la idea de perspectiva y de horizon
 
 Juego de pepito paga doble (BioBioChile, 2011)
 
-https://www.biobiochile.cl/noticias/2011/06/01/bicrim-de-rancagua-detiene-a-banda-dedicada-a-practicar-juego-pepito-paga-doble.shtml
+"Este hábil juego de manos consiste en movimientos rápidos de tres fichas, las cuales son mostradas a la gente, una de ellas marcada, moviéndolas sobre una base que no entorpezca la operación. En el intertanto, en una de las manos del hábil estafador cambia una ficha sin que el observador ser percate, eligiendo la equivocada. En conclusión, jamás se gana" (BioBioChile, 2011)
 
-En la calle, un hombre mueve tres fichas sobre una caja forrada en rojo, y un círculo de gente se cierra a su alrededor. Contra la pared, la mesa vuelve a aparecer: es portátil, se arma y se desarma en segundos, y basta para convertir la vereda en escenario. El pepito paga doble es un chilenismo para el juego de los cubiletes, conocido como trile en España y *tre campanelle* en Italia. Consiste en adivinar bajo qué ficha está el "monito" o la "ranita" (Diccionario Chileno). La ranita es el mismo animal que, en el cuadro del Bosco, sale de la boca de la espectadora. Cinco siglos después, el truco de mesa en la plaza pública sigue siendo el mismo.
+Contra la pared, la mesa iterante adquiere una dimensión hechiza, ensamblándose rápidamente desde una mesa de cartón. El pepito paga doble es conocido como trile en España y *tre campanelle* en Italia. Consiste en adivinar bajo qué ficha está el "monito" o la "ranita" (Diccionario Chileno). 
 
-El juego no es de azar, sino una puesta en escena colectiva. Igual que en las sesiones de Eusapia, hay una parte activa (quien mueve las fichas), una cooperativa (los "palos blancos", cómplices que apuestan y ganan para que otros se animen) y una pasiva (los transeúntes). Están también quienes vigilan si viene la policía y quienes aprovechan la distracción para robar, igual que el ladrón de la bolsa en el Bosco (BioBioChile, 2011). Se le deja ganar a la víctima al comienzo y después pierde todo. Por eso el nombre es irónico: Pepito promete pagar doble, pero en un juego así nadie gana salvo él.
-
-A diferencia del mago o del charlatán, aquí no hay remedio que vender ni saber que mostrar: no queda nada del acto pedagógico, solo la confusión. Aun así, es una figura que circula. Aparece en el Paseo Ahumada (Chilevisión), en fiestas religiosas como la Candelaria de Copiapó o los peregrinajes a Yumbel, y hace poco "cruzó el Atlántico" hacia Roma (BioBioChile, 2026). El nombre también se usa como metáfora política del engaño (La Tercera; Desenfoque, 2026). No encontré bibliografía académica sobre él: su archivo es la crónica policial, la televisión y los diccionarios de uso.
+El juego no es de azar, sino una puesta en escena colectiva donde el mago siempre cumple con su juego de manos y el apostador pierde. Igual que en las sesiones de Eusapia, hay una parte activa (quien mueve las fichas), una cooperativa (los "palos blancos", cómplices que apuestan y ganan para que otros se animen) y una pasiva (los transeúntes). Aunque acá, hay una víctima específica, cuya melancolía y desesperación es aprovechada. Desconozco desde cuando se usa este truco en Chile, y no se encuentra investigación académica al respecto, solo comentarios policiales y de crónica roja.
 
 ## charlatan
 
@@ -160,7 +154,7 @@ El charlatán (Pietro Longhi, 1757)
 
 Óleo sobre lienzo (62 × 50 cm).
 
-El charlatán se encuentra sobre una mesa: un saltimbanco, que salta sobre el mobiliario para transformarlo en escenario. Sostiene un frasquito, un pequeño elemento de medicina que ofrece al público presente, quizá prometiendo alguna clase de cura milagrosa a un malestar. La composición de la pintura es extraña, ya que traslada el punctum hacia las espectadoras. De éstas, un grupo vestida de color participa asombrada, el otro, de vestimenta aristocrática, no se deja atraer. La palabra viene del italiano, que alude tanto a un oficio de vendedor legalizado en Venecia, con la característica de ser una actividad eminentemente performática para mejorar la comercialización. (Gentilcore, p. 7)
+El charlatán se encuentra sobre una mesa: un saltimbanco, que salta sobre el mobiliario para transformarlo en escenario. Sostiene un frasquito, un pequeño elemento de medicina que ofrece al público presente, quizá prometiendo alguna clase de cura milagrosa a un malestar. La composición de la pintura es extraña, ya que traslada el punctum hacia las espectadoras. De éstas, un grupo vestida de color participa asombrada, el otro, de vestimenta aristocrática, no se deja atraer. La palabra viene del italiano (ciarlatano), que alude tanto a un oficio de vendedor legalizado en Venecia, con la característica de ser una actividad eminentemente performática para mejorar la comercialización. (Gentilcore, p. 7)
 
 ## heron
 
@@ -175,8 +169,6 @@ Herón de Alejandría fue un proto científico griego del siglo primero, interes
 ![eusapia aplicando espiritismo con científicos](./imagenes/eusapia.png)
 
 Eusapia Palladino en una sesión con científicos (Enrico Morselli, 1908)
-
-En Psicologia e spiritismo: Impressioni e note critiche sui fenomeni medianici di Eusapia Paladino.
 
 Giovanni Damiani, espiritista, conoció a Eusapia Palladino en Nápoles, lo que le sirvió para llevar la historia de la médium a la revista espiritualista *Human Nature* y poder reingresar el debate por el espiritualismo en la ciencia. Para Damiani, era la candidata perfecta para ser la gran médium que comprobarías las teorías espiritistas: "sin experiencia, acostumbrada aparentemente a la obediencia, sin lazos familiares, totalmente cruda, pero instintivamente inteligente, y sobre todo capaz corporalmente". Su plan fue abandonado, cuando en las sesiones de Sapia Palladino (su nuevo nombre), comenzaron a desaparecer relojes y billeteras (Ceglia y Leporiere, p. 447; traducción propia).
 
@@ -239,9 +231,9 @@ Al contrario del alquimista que se ve en Brueghel, el personaje acá se ve templ
 
 Suspension aérienne du fils de Robert-Houdin (L'Illustration, 1847)
 
-Jean-Eugène Robert-Houdin (1805–1871), relojero de Blois convertido en ilusionista, es conocido como el "padre de la magia moderna". Su proyecto fue sacar al mago de la feria, y presentarse de frac, en un salón elegante mostrando autómatas que él mismo construía (Jones, p. 12). En *Les secrets de la prestidigitation et de la magie* (1868) escribió que "el ilusionista no es un juglar, sino un actor que interpreta el papel de un mago" (Jones, p. 29; traducción propia). La magia queda encerrada en el teatro, un espacio acotado donde la incredulidad se suspende sin que nadie tenga que creer de verdad.
+Jean-Eugène Robert-Houdin (1805–1871), relojero convertido en ilusionista, es conocido como el "padre de la magia moderna". Su proyecto fue sacar al mago de la feria, y performear vestido de frac en salones elegantes mostrando autómatas que él mismo construía (Jones, p. 12). En *Les secrets de la prestidigitation et de la magie* (1868) escribió que "el ilusionista no es un juglar, sino un actor que interpreta el papel de un mago" (Jones, p. 29; traducción propia). La magia queda encerrada en el teatro, un espacio acotado para las apariencias donde la incredulidad se suspende.
 
-La imagen muestra una suspensión. Su hijo, dormido, flota horizontal sostenido solo por un bastón bajo el codo. Es la levitación de Simón el Mago, pero que termina en aplauso y no en muerte o castigo. Como en Faraday, la escena es una sala con público burgués y lo que se ofrece es una demostración. La ciencia y la industria eran centrales en la idea de masculinidad burguesa en la Francia del siglo XIX, y Robert-Houdin buscó aparecer más como inventor y hombre de ciencia que como artista (Jones, p. 30).
+La imagen muestra una suspensión. Su hijo, dormido, flota horizontal sostenido solo por un bastón bajo el codo. La secularización de la sociedad permitió que el acto de levitación no fuera castigado, como en Simón el Mago. Al igual que en Faraday, la escena es una sala con público burgués y lo que se ofrece es una demostración. La ciencia y la industria eran centrales en la idea de masculinidad burguesa en la Francia del siglo XIX, y Robert-Houdin buscó aparecer más como inventor y hombre de ciencia que como artista (Jones, p. 30).
 
 Su autoridad tuvo un uso político. En 1856 el ejército francés lo llevó a Argelia para desacreditar a los marabouts, líderes religiosos que, según la inteligencia colonial, usaban trucos para ganarse la veneración del pueblo y encabezar la resistencia contra la ocupación (Jones, p. 27). Con un electroimán escondido bajo el escenario, dejaba a un hombre fuerte sin poder levantar una pequeña caja, y luego le hacía pasar una corriente eléctrica por el asa que lo botaba al suelo (Jones, p. 33). En Europa el mismo truco se presentaba como una caja de seguridad para guardar valores, pero en Argelia como un embrujo.
 
@@ -279,11 +271,7 @@ El mago de Remedios Varo aparece realizando juegos de manos y manipulando peque�
 
 Melissa (o Circe) (Dosso Dossi, ca. 1518)
 
-Óleo sobre lienzo, Galleria Borghese, Roma. https://collezionegalleriaborghese.it/opere/melissa
-
-Una mujer sentada dentro de un círculo inscrito con signos, una antorcha en la mano y una tablilla a sus pies. Alrededor, un perro, una armadura vacía en el suelo y pequeñas figuras humanas atrapadas en los árboles. Es la misma escena del mago: alguien frente a sus materiales, en el borde entre lo que se ve y lo que se conjura. Lo que cambia es el nombre.
-
-Durante un tiempo el cuadro se catalogó como Circe, la hechicera que convierte a los hombres en animales, mostrando su aspecto virtual. Desde 1900 se lee como Melissa, la maga buena del *Orlando furioso* de Ariosto, que deshace los encantamientos de Alcina liberando a los caballeros de su padecimiento (Scanu). Según la lectura, tanto Circe como Melissa son transmutadoras, pero mientras la revisión actual la ve como una hechicera virtuosa servil al poder de su época, en el mito griego es una figura autónoma e independiente y que habita de manera no servil en la isla de Eea. Posterior a su encuentro con Odiseo, quien logró resistir su encantamiento gracias a la ayuda de los dioses, éste es entendido como un igual a ella y lo deja ir, y ella se mantiene en la isla sin ver disminuido su poder (Yarnall, p. 52). Pero Yarnall, además, propone una tercera alternativa, y que correspondería a Alcina, personaje que actúa de manera siniestra y su aparente bondad en el rostro es solo una máscara (p. 118). La imagen aquí opera como relación para intereses específicos.
+Durante un tiempo el cuadro se catalogó como Circe, la hechicera que convierte a los hombres en animales, mostrando su aspecto virtual. Desde 1900 se lee como Melissa, la maga buena del *Orlando furioso* de Ariosto, que deshace los encantamientos de Alcina liberando a los caballeros de su padecimiento (Scanu, 2022). Según la lectura, tanto Circe como Melissa son transmutadoras, pero mientras la revisión actual la ve como una hechicera virtuosa servil al poder de su época, en el mito griego es una figura autónoma e independiente y que habita de manera no servil en la isla de Eea. Posterior a su encuentro con Odiseo, quien logró resistir su encantamiento gracias a la ayuda de los dioses, éste es entendido como un igual a ella y lo deja ir, y ella se mantiene en la isla sin ver disminuido su poder (Yarnall, p. 52). Pero Yarnall, además, propone una tercera alternativa, y que correspondería a Alcina, personaje que actúa de manera siniestra y su aparente bondad en el rostro es solo una máscara (p. 118). La imagen aquí opera como relación para intereses específicos.
 
 ## adoracion-hoo
 
@@ -291,7 +279,9 @@ Durante un tiempo el cuadro se catalogó como Circe, la hechicera que convierte 
 
 Adoración de los Magos, hoja de un Libro de Horas (Maestro de Thomas Hoo, ca. 1440–1450)
 
-En la biblia, hubo una época donde los magos estaban del lado correcto y permitido. Los visitantes son magoi de oriente: son de tres edades distintas, llevan objetos distintos. Melchor (el más viejo) entrega una ofrenda de oro que el recién nacido Jesús no duda en revisar. Aparece la típica iconografía del nacimiento: José, el establo, la aureola, la estrella. Fue pintado en época similar a Simón el mago, lo que nos marca la tensión entre el mago sumiso, autorizado y guiado su sabiduría, y su capacidad de leer la fuerza natural a través de la estrella, y al hereje que debe ser castigado por intentar poseer la potencia de Dios.
+En la biblia, hubo una época donde los magos estaban del lado correcto y permitido. Los visitantes son magoi de oriente. Los tres reyes magos tienen edades distintas y llevan objetos diferenciados. Melchor (el más viejo) entrega una ofrenda de oro que el recién nacido Jesús no duda en revisar ¿Tendrán estos magos el poder de los alquimistas? 
+
+Aparece la típica iconografía del nacimiento: José, el establo, la aureola, la estrella. Esta imagen fue producida en el siglo XV, en cercanía a la de Simón el mago, lo que nos marca la tensión entre el mago sumiso, autorizado y guiado su sabiduría, y su capacidad de leer la fuerza natural a través de la estrella, y al hereje que debe ser castigado por intentar poseer la potencia de Dios.
 
 ## gottfrid
 

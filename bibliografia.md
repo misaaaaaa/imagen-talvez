@@ -1,10 +1,14 @@
-# Bibliografía
+# Referencias bibliográficas
 
-Textos citados en la constelación (constelacion.md).
-
-## Libros y artículos
+## Textos
 
 Barbiero, D. (2023). Remedios Varo's *The Juggler (The Magician)*. *Arteidolia*. https://www.arteidolia.com/remedios-varos-the-juggler-the-magician-by-daniel-barbiero/
+
+BioBioChile. (2011, 1 de junio). Bicrim de Rancagua detiene a banda dedicada a practicar juego "pepito paga doble". https://www.biobiochile.cl/noticias/2011/06/01/bicrim-de-rancagua-detiene-a-banda-dedicada-a-practicar-juego-pepito-paga-doble.shtml
+
+Burkart, P. (2014). *Pirate politics: The new information policy contests*. MIT Press.
+
+Court de Gébelin, A. (1781). *Monde primitif, analysé et comparé avec le monde moderne* (Vol. 8). Chez l'auteur.
 
 de Ceglia, F. P. y Leporiere, L. (2020). Becoming Eusapia: The rise of the "Diva of Scientists". *Science in Context, 33*, 441–471. https://doi.org/10.1017/S026988972100020X
 
@@ -12,11 +16,15 @@ Decker, R., Depaulis, T. y Dummett, M. (1996). *A wicked pack of cards: The orig
 
 Decker, R. y Dummett, M. (2002). *A history of the occult tarot, 1870–1970*. Duckworth.
 
+Diccionario Chileno. (s. f.). Pepito paga doble. https://diccionariochileno.cl/term/Pepito+paga+doble
+
 Dundes, L., Streiff Buitelaar, M. y Streiff, Z. (2019). Bad witches: Gender and the downfall of Elizabeth Holmes of Theranos and Disney's Maleficent. *Social Sciences, 8*(6), Artículo 175. https://doi.org/10.3390/socsci8060175
 
 Estrada Zúñiga, A. M. (2015). *Tra(ns)ducciones invisibles: Hacia una lectura del arte sonoro a través de la obra de Juan Downey*.
 
 Ferreira da Silva, D. (2023). *La deuda impagable* (F. Carrizo, Trad.). Tinta Limón.
+
+Figuier, L. (1867). *Les merveilles de la science* (Vol. 1). Furne, Jouvet et Cie.
 
 Finnegan, D. A. (2017). Finding a scientific voice: Performing science, space and speech in the 19th century. *Transactions of the Institute of British Geographers, 42*(2), 192–205. https://doi.org/10.1111/tran.12159
 
@@ -36,23 +44,25 @@ Hipólito de Roma. (1983). Refutación de todas las herejías. En J. Montserrat 
 
 Jones, G. M. (2017). *Magic's reason: An anthropology of analogy*. University of Chicago Press.
 
+Matlins, S. (2023, 14 de junio). Rebranding capitalism: The brief. *Forbes*. https://www.forbes.com/sites/sethmatlins/2023/06/14/rebranding-capitalism-the-brief/
+
+McClellan, S. (2012, 25 de octubre). Forbes launches new tagline, brand campaign. *MediaPost*. https://www.mediapost.com/publications/article/185898/forbes-launches-new-tagline-brand-campaign.html
+
+Morselli, E. (1908). *Psicologia e "spiritismo": Impressioni e note critiche sui fenomeni medianici di Eusapia Paladino*. Fratelli Bocca.
+
 Santiago de la Vorágine. (1900). *The golden legend* (W. Caxton, Trad.; F. S. Ellis, Ed.). J. M. Dent.
+
+Scanu, L. (2022, julio). *Melissa* [Ficha de catálogo]. Galleria Borghese. https://www.collezionegalleriaborghese.it/en/opere/melissa
 
 Steyerl, H. (2020). *Los condenados de la pantalla* (M. Expósito, Trad.). Caja Negra.
 
 Yarnall, J. (1989). *The transformations of Circe: The history of an archetypal character* [Tesis doctoral, McGill University].
 
-## Libros de donde vienen imágenes
-
-Court de Gébelin, A. (1781). *Monde primitif, analysé et comparé avec le monde moderne* (Vol. 8). Chez l'auteur.
-
-Figuier, L. (1867). *Les merveilles de la science* (Vol. 1). Furne, Jouvet et Cie.
-
-Morselli, E. (1908). *Psicologia e "spiritismo": Impressioni e note critiche sui fenomeni medianici di Eusapia Paladino*. Fratelli Bocca.
-
-## Obras de arte e imágenes
+## Imágenes 
 
 Bembo, B. (atribuido). (ca. 1450–1480). *The juggler (Bagatto)* [Carta iluminada del tarot Visconti-Sforza, MS M.630, n.º 1]. Morgan Library & Museum, Nueva York, Estados Unidos. https://www.themorgan.org/manuscript/158525
+
+Bermudez (cortesía). (ca. 1980). Juan Downey in his studio on East 20th Street [Fotografía]. En M. Pollack (2012, 24 de abril), Artist as explorer, with video camera: 'Juan Downey: The invisible architect' at the Bronx Museum. *Observer*. https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/
 
 Blaikley, A. (1856, 16 de febrero). Professor Faraday lecturing at the Royal Institution before H.R.H. Prince Albert, the Prince of Wales and Prince Alfred [Grabado en madera]. *The Illustrated London News*. https://wellcomecollection.org/works/h5thrnzb
 
@@ -87,21 +97,3 @@ Teniers, D., el Joven. (ca. 1650). *The alchemist* [Óleo sobre tabla]. Mauritsh
 Varo, R. (1956). *The juggler (The magician)* [Óleo e incrustaciones de nácar sobre tabla]. The Museum of Modern Art, Nueva York, Estados Unidos. https://www.moma.org/collection/works/291307
 
 Wirth, O. (1889). *Les 22 arcanes du tarot kabbalistique* [Baraja de 22 cartas]. Bibliothèque nationale de France, París, Francia.
-
-## Prensa y medios
-
-BioBioChile. (2011, 1 de junio). Bicrim de Rancagua detiene a banda dedicada a practicar juego "pepito paga doble". https://www.biobiochile.cl/noticias/2011/06/01/bicrim-de-rancagua-detiene-a-banda-dedicada-a-practicar-juego-pepito-paga-doble.shtml
-
-BioBioChile. (2026). [Nota sobre el pepito paga doble en Roma: datos por completar].
-
-Chilevisión. (s. f.). "Pepito paga doble": La estafa callejera que sigue haciendo caer a cientos de transeúntes [Fotografía]. Facebook. https://www.facebook.com/chilevision/photos/pepito-paga-doble-la-estafa-callejera-que-sigue-haciendo-caer-a-cientos-de-trans/1100990066620353/
-
-Desenfoque. (2026). [Datos por completar].
-
-La Tercera. [Datos por completar].
-
-Matlins, S. (2023, 14 de junio). Rebranding capitalism: The brief. *Forbes*. https://www.forbes.com/sites/sethmatlins/2023/06/14/rebranding-capitalism-the-brief/
-
-McClellan, S. (2012, 25 de octubre). Forbes launches new tagline, brand campaign. *MediaPost*. https://www.mediapost.com/publications/article/185898/forbes-launches-new-tagline-brand-campaign.html
-
-Pollack, M. (2012, 24 de abril). Artist as explorer, with video camera: 'Juan Downey: The invisible architect' at the Bronx Museum. *Observer*. https://observer.com/2012/04/artist-as-explorer-with-video-camera-juan-downey-the-invisible-architect-at-the-bronx-museum/
