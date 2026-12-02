@@ -1,27 +1,57 @@
-# imagen-elixir
+# una imagen, tal vez
 
-bitácora en <https://misaaaaaa.github.io/imagen-talvez/bitacora.html>
+Trabajo para el curso de Cynthia Shuffer **"una imagen, tal vez. genealogías críticas fuera de norma"**, en el Doctorado en Artes y Humanidades.
 
-visualziador en <https://misaaaaaa.github.io/>
+Sitio: <https://misaaaaaa.github.io/imagen-talvez/>
 
----
+## Secciones
 
-bitácora del curso dictado por cynthia shuffer en doctorado artes y humanidades: "una imagen, tal vez. genealogías críticas fuera de norma".
+### Constelación
 
----
+[constelacion.html](https://misaaaaaa.github.io/imagen-talvez/constelacion.html) · fuente: [constelacion.md](./constelacion.md)
 
-## Instrucciones: Actualizar el mosaico web
+Las fuentes citadas están en [bibliografia.md](./bibliografia.md).
 
-Para actualizar las imágenes desplegadas en [index.html](./index.html):
+### Mosaico
 
-1. Edita el archivo [imagenes.md](./imagenes.md) agregando, quitando o comentando las imágenes que deseas mostrar.
-   - Las imágenes deben estar guardadas localmente dentro del repositorio; puedes usar rutas relativas desde la raíz, como `./imagenes/archivo.jpg` o `./buscador-magos/magos-img/archivo.jpg`.
-   - El texto alternativo entre corchetes `![descripción](./imagenes/archivo.ext)` se usará como pie de foto en el modal.
-   - Para ocultar una imagen sin borrarla, coméntala usando `<!-- ![...](./imagenes/archivo.ext) -->`.
-2. Ejecuta el script de actualización en la terminal:
+[index.html](https://misaaaaaa.github.io/imagen-talvez/) · también [todas.html](https://misaaaaaa.github.io/imagen-talvez/todas.html)
+
+### Bitácora
+
+[bitacora.html](https://misaaaaaa.github.io/imagen-talvez/bitacora.html) · fuente: [bitacora.md](./bitacora.md)
+
+El registro del curso, encargo por encargo: el problema de investigación (el sonido, la naturaleza, la emergencia), la elección de la imagen, las primeras asociaciones, las reuniones y los avances hasta llegar a la constelación.
+
+## Cómo está hecho
+
+Todo el contenido se escribe en Markdown y las páginas lo leen o se regeneran a partir de él.
+
+| Archivo | Qué contiene |
+| --- | --- |
+| [constelacion.md](./constelacion.md) | Conexiones (`- a -> b : palabra`), un `## nombre` por imagen con su texto, y las posiciones guardadas desde el editor |
+| [imagenes.md](./imagenes.md) | Catálogo de imágenes: archivo, descripción, tags y fecha |
+| [tags.md](./tags.md) | Vocabulario de tags |
+| [bitacora.md](./bitacora.md) | Texto de la bitácora |
+| [bibliografia.md](./bibliografia.md) | Textos citados, e imágenes e ilustraciones aparte |
+| [constelaciones/](./constelaciones/) | Constelaciones alternativas (ocultas en el sitio) |
+| [imagenes/](./imagenes/), [buscador-magos/](./buscador-magos/) | Archivos de imagen |
+
+### Editar la constelación
+
+```bash
+python3 editor.py
+```
+
+Abre `http://127.0.0.1:8765/editor.html`, donde se pueden mover los nodos, editar conexiones y tags. Guarda directamente en `constelacion.md`, `imagenes.md` y `tags.md`.
+
+### Actualizar el mosaico
+
+Después de cambiar la constelación o el catálogo:
 
 ```bash
 python3 grid-update.py
 ```
 
-El script leerá [imagenes.md](./imagenes.md), ignorará las comentadas y regenerará automáticamente el mosaico en [index.html](./index.html).
+El script toma las imágenes que aparecen en [constelacion.md](./constelacion.md) (buscándolas en [imagenes.md](./imagenes.md)), regenera la grilla de [index.html](./index.html) con sus textos, y rehace [todas.html](./todas.html) con todas las imágenes de las carpetas.
+
+En [imagenes.md](./imagenes.md), el texto entre corchetes de `![descripción](./imagenes/archivo.jpg)` es el pie de foto. Para ocultar una imagen sin borrarla, se comenta con `<!-- ... -->`.
