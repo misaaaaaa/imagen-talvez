@@ -72,6 +72,7 @@
     .barra .espacio { flex: 1; }
     .barra .estado { color: #888; font-size: 12px; }
     .barra .estado.error { color: #ef476f; }
+    .barra .demo { padding: 3px 8px; color: #000; background: #f6c445; font-size: 12px; }
 
     /* --- catálogo --- */
 
@@ -620,7 +621,26 @@
       `;
     }
 
-    const leer = (url) => fetch(url, { cache: "no-store" }).then((r) => (r.ok ? r.text() : ""));
+    // Demo (sin editor.py, p. ej. en GitHub Pages): lo guardado queda en memoria
+    // mientras dure la visita y no se escribe ningún archivo.
+    const memoria = new Map();
+    const leer = (url) =>
+      memoria.has(url) ? Promise.resolve(memoria.get(url)) : fetch(url, { cache: "no-store" }).then((r) => (r.ok ? r.text() : ""));
+
+    const TAG_VALIDO = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+    function respuestaDemo(ruta, datos) {
+      if (ruta === "api/tags/imagen") {
+        const tags = [...new Set(datos.tags ?? [])];
+        if (!tags.every((t) => TAG_VALIDO.test(t))) throw new Error("tag inválido");
+        return { ok: true, tags };
+      }
+      if (ruta === "api/fecha") return { ok: true, fecha: (datos.fecha ?? "").split(/\s+/).filter(Boolean).join(" ") };
+      if (ruta === "api/tags/nuevo") {
+        if (!TAG_VALIDO.test(datos.tag ?? "")) throw new Error("tag inválido: " + datos.tag);
+        return { ok: true, tag: datos.tag };
+      }
+      throw new Error("no existe");
+    }
 
     // --- editor ---
 
@@ -683,11 +703,14 @@
       }, [sucio]);
 
       async function guardar() {
+        const md = serializar(meta, nodes, edges);
         if (!servidor) {
-          setEstado({ texto: "para guardar, abre el editor con: python3 editor.py", error: true });
+          memoria.set(archivo, md);
+          setSucio(false);
+          if (!archivos.includes(archivo)) setArchivos([...archivos, archivo].sort());
+          setEstado({ texto: "guardado en la demo (no se escribe " + archivo + ")", error: false });
           return;
         }
-        const md = serializar(meta, nodes, edges);
         try {
           const r = await fetch("api/guardar?archivo=" + encodeURIComponent(archivo), { method: "POST", body: md });
           const j = await r.json();
@@ -729,7 +752,7 @@
       // --- tags: se guardan al instante en imagenes.md y tags.md ---
 
       async function api(ruta, datos) {
-        if (!servidor) throw new Error("abre el editor con: python3 editor.py");
+        if (!servidor) return respuestaDemo(ruta, datos);
         const r = await fetch(ruta, { method: "POST", body: JSON.stringify(datos) });
         const j = await r.json();
         if (!r.ok) throw new Error(j.error);
@@ -740,7 +763,7 @@
         try {
           const j = await api("api/tags/imagen", { slug, tags });
           setCatalogo((cs) => cs.map((c) => (c.slug === slug ? { ...c, tags: j.tags } : c)));
-          setEstado({ texto: "tags de " + slug + " guardados en imagenes.md", error: false });
+          setEstado({ texto: "tags de " + slug + " guardados " + (servidor ? "en imagenes.md" : "en la demo"), error: false });
         } catch (err) {
           setEstado({ texto: "no se pudieron guardar los tags: " + err.message, error: true });
         }
@@ -750,7 +773,7 @@
         try {
           const j = await api("api/fecha", { slug, fecha });
           setCatalogo((cs) => cs.map((c) => (c.slug === slug ? { ...c, fecha: j.fecha } : c)));
-          setEstado({ texto: "fecha de " + slug + " guardada en imagenes.md", error: false });
+          setEstado({ texto: "fecha de " + slug + " guardada " + (servidor ? "en imagenes.md" : "en la demo"), error: false });
         } catch (err) {
           setEstado({ texto: "no se pudo guardar la fecha: " + err.message, error: true });
         }
@@ -763,7 +786,7 @@
           if (!vocab.some((v) => v.tag === t)) {
             await api("api/tags/nuevo", { tag: t });
             setVocab((vs) => [...vs, { tag: t, grupo: vs.at(-1)?.grupo ?? "" }]);
-            setEstado({ texto: "tag nuevo en tags.md: " + t, error: false });
+            setEstado({ texto: "tag nuevo " + (servidor ? "en tags.md" : "en la demo") + ": " + t, error: false });
           }
           const it = slug && catalogo.find((c) => c.slug === slug);
           if (it && !it.tags.includes(t)) await ponerTags(slug, [...it.tags, t]);
@@ -950,6 +973,7 @@
             ${estado.texto || (sucio ? "cambios sin guardar" : "")}
           </span>
           <span className="espacio"></span>
+          ${!servidor && html`<span className="demo" title="sin editor.py no se escribe ningún archivo">demo · los cambios se pierden al recargar</span>`}
           <a href=${"constelacion.html#" + idVista} target="_blank">ver constelación ↗</a>
           <a href="index.html">mosaico</a>
         </header>
