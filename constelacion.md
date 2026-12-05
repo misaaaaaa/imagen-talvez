@@ -90,7 +90,7 @@ En esta versión, el mago mira fuera de la mesa de 4 patas, aunque se eleva más
 
 ## bateleur
 
-![Nicolas Conver, Le Bateleur (El Mago / Prestidigitador, Arcano Mayor I del Tarot de Marsella), 1760. Xilografía iluminada con plantilla a mano, Bibliothèque nationale de France (BnF), Département des Estampes et de la photographie, París. El arquetipo fundacional del mago en la tradición cartomántica europea premoderna: un juglar y prestidigitador callejero ataviado con sombrero en forma de lemniscata infinita sostiene una varita mágica ante su mesa de tres patas, donde despliega los implementos clásicos del ilusionismo popular y los cuatro palos esotéricos (dados, monedas, copas y cuchillo). https://gallica.bnf.fr/ark:/12148/btv1b10537494x](./buscador-magos/magos-img/15-mago-tarot-marsella-le-bateleur-conver.jpg)
+![Nicolas Conver, Le Bateleur (El Mago / Prestidigitador, Arcano Mayor I del Tarot de Marsella), 1760. Xilografía iluminada con plantilla a mano, Bibliothèque nationale de France (BnF), Département des Estampes et de la photographie, París. El arquetipo fundacional del mago en la tradición cartomántica europea premoderna: un juglar y prestidigitador callejero ataviado con sombrero en forma de lemniscata infinita sostiene una varita mágica ante su mesa de tres patas, donde despliega los implementos del ilusionismo popular (cubiletes, dados, monedas y un cuchillo); los cuatro palos del tarot solo aparecerán reunidos sobre la mesa con Oswald Wirth (1889). https://gallica.bnf.fr/ark:/12148/btv1b10537494x](./buscador-magos/magos-img/15-mago-tarot-marsella-le-bateleur-conver.jpg)
 
 Le Bateleur, Tarot de Marsella (Nicolas Conver, 1760)
 
